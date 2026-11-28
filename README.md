@@ -4,14 +4,16 @@
 
 **仓库描述**：`翁法罗斯：种子驱动的《崩坏：星穹铁道》世界模拟，附零图片「如我所书」Web 复刻，全 MIT 开源 | A seed-driven Honkai: Star Rail world simulation with a zero-image Tarot Book web recreation, fully MIT-licensed.`
 
-**话题标签**：`python` `simulation` `worldbuilding` `honkai-star-rail` `fan-project` `css-art` `zero-dependency` `sqlite` `deterministic` `procedural-generation` `narrative` `local-first` `web-ui` `vanilla-javascript` `creative-coding` `generative-art` `offline` `mit-license` `text-ui` `data-visualization`
+**话题标签**（20 个，仅英文）：`creative-coding`、`css-art`、`deterministic`、`deterministic-simulation`、`fan-project`、`game-simulation`、`generative-art`、`honkai-star-rail`、`local-first`、`narrative`、`offline`、`procedural-generation`、`python`、`reproducible`、`seed-based`、`simulation`、`tarot-book`、`vanilla-javascript`、`world-simulation`、`worldbuilding`
 
 ![Status](https://img.shields.io/badge/status-开发中-orange?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab?style=flat-square&logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/runtime%20deps-0-2ea44f?style=flat-square)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](./LICENSE)
 
-一个由种子驱动、只可观看的翁法罗斯世界模拟器，附一套零图片、纯 CSS 绘制的「如我所书」网页复刻。
+按公开设定与解包素材重建《崩坏：星穹铁道》中翁法罗斯的「如我所书」——一个可自行运转的模拟世界：任意一个种子，十二泰坦、十三位黄金裔与火种就会演算出不同的历史，同一种子必得同一结局。配套网页不用一张位图，全部图形由 CSS 绘制。
+
+> **同人声明**：本项目是非官方玩家二创，与米哈游及《崩坏：星穹铁道》权利方无任何关联，亦未获授权或合作。仓库不分发游戏原始素材，复刻所需的解包素材需使用者自行准备（见 [docs/ASSET_EXTRACTION.md](docs/ASSET_EXTRACTION.md)），仓库内仅保留少量形状取证记录（`docs/assets/extracted/`）。
 
 > **全 MIT 开源**：本仓库全部原创代码、文档与构建脚本统一采用 MIT 许可证，不设 Apache-2.0 或其他许可分区。可自由使用、修改、分发与再发布，仅需保留版权声明与许可声明。同人素材边界见 [NOTICE](./NOTICE)。
 
@@ -130,6 +132,8 @@
 
 环境要求：Python 3.11+（推荐 3.13）；macOS / Linux / Windows 均可运行服务端，验证脚本需要 Node.js。
 
+`app/assets/`、`app/css/clips/`、`dump/`、`web/assets/codex/` 不入库：页面运行只依赖 `web/` 下已提交的 HTML/CSS/JS 与字体，克隆后 `/` 与 `/book` 均可直接打开；重新描摹素材时才需按 [docs/ASSET_EXTRACTION.md](docs/ASSET_EXTRACTION.md) 自行解包。
+
 ```bash
 git clone https://github.com/ntars/Amphoreus.git
 cd Amphoreus
@@ -211,35 +215,48 @@ python3 main.py start
 
 ## API 或模块说明
 
-内置 HTTP 服务提供页面与只读接口，非稳定 API。
+内置 HTTP 服务提供页面与只读接口，非稳定 API；接口与字段以 `amphoreus/server.py` 为准。
 
 | 路径 | 方法 | 说明 |
 | --- | --- | --- |
-| `/` | GET | 世界仪表盘 |
-| `/book` | GET | 「如我所书」只读书册 |
-| `/api/status` | GET | 返回当前年份、拍数与火种进度 |
+| `/` | GET | 世界仪表盘（`web/index.html`） |
+| `/book` | GET | 「如我所书」只读书册，服务端映射到 `web/codex.html` |
+| `/api/state` | GET | 世界全量状态：`meta`（种子、拍数、轮回、黑潮、熵、等式、火种数）、`moment`（光历）、`calendar_rules`、`counts`、`cities`、`titans`、`scions` |
+| `/api/events` | GET | 最近事件；`limit` 取值 1–400，默认 60 |
+| `/api/ledger` | GET | 编年史条目；`limit` 取值 1–60（默认 12），或用 `chapter` 取单卷（0–13） |
+| `/api/canon` | GET | 设定表：城邦、泰坦、黄金裔与火种 |
+| `/api/archive` | GET | 档案索引 |
+| `/api/archive/volume` | GET | 单卷档案；`chapter` 取值 1–13 |
+| `/api/warden` | GET | 帝皇权杖 δ-me13 的台词、话题与写作提示 |
 
-返回值示例：
+`/api/state` 的响应顶层结构如下，各字段的值随世界状态变化：
 
 ```json
-{"year": 42, "tick": 8064, "seeds": 3, "cycle": 1}
+{
+  "ok": true,
+  "meta": {"seed": "...", "tick": "...", "cycle": "...", "black_tide": "...", "entropy": "...", "equation": "...", "sparks": "...", "epoch_zh": "...", "stage_zh": "..."},
+  "moment": {"...": "光历换算结果"},
+  "counts": {"...": "各表计数"},
+  "cities": [], "titans": [], "scions": []
+}
 ```
 
 调用示例：
 
 ```bash
-curl -s http://127.0.0.1:8760/api/status
+curl -s http://127.0.0.1:8760/api/state
 ```
 
-错误码：服务未启动返回连接拒绝；路径不存在返回 `404`。无限流。
+错误码：服务未启动返回连接拒绝；未登记的 `/api/` 路径返回 `404`「没有这个接口」，静态文件缺失返回 `404`「没有这个文件」，接口内部异常返回 `500`。无限流。
 
 ## 目录结构
 
 ```text
 Amphoreus/
-├── main.py              # CLI 入口：start/daemon/stop/status/check
-├── amphoreus/           # 世界模拟包：engine、db、narrate、server、config
-├── app/                 # 「如我所书」网页：HTML/CSS/JS，运行时零图片
+├── main.py              # CLI 入口：start/daemon/stop/status/reset/once/install/uninstall/check
+├── amphoreus/           # 世界模拟包：engine、db、narrate、server、config、canon、archive、log、sim/
+├── web/                 # 页面与前端资源：index.html、codex.html（/book）、app.js、样式与生成脚本
+├── app/                 # 开发期素材（精灵、Spine、字体、CSS 裁切片段）：不入库，仅供 tools/ 读写，运行时不引用
 ├── tools/               # 开发期校验脚本：几何、素材、截图、像素比对
 ├── docs/                # 验收、决策、素材取证与阶段记录
 ├── data/                # 运行时数据库与日志（不入库）
