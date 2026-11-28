@@ -2,7 +2,7 @@
 
 # Amphoreus
 
-**Description**: `翁法罗斯：按公开设定与解包素材重建《崩坏：星穹铁道》中翁法罗斯的「如我所书」——一个可自行运转的模拟世界，任意种子演算出不同历史，同种子必得同一结局。 | Amphoreus: a reconstruction, from public lore and extracted assets, of the Tarot Book in Amphoreus from Honkai: Star Rail — a self-running simulated world where any seed yields a different history and the same seed always the same one.`
+**Description**: `翁法罗斯：种子驱动的《崩坏：星穹铁道》世界模拟，附零图片「如我所书」Web 复刻，全 MIT 开源 | A seed-driven Honkai: Star Rail world simulation with a zero-image Tarot Book web recreation, fully MIT-licensed.`
 
 **Topics** (20, English only): `creative-coding` `css-art` `deterministic` `deterministic-simulation` `fan-project` `game-simulation` `generative-art` `honkai-star-rail` `local-first` `narrative` `offline` `procedural-generation` `python` `reproducible` `seed-based` `simulation` `tarot-book` `vanilla-javascript` `world-simulation` `worldbuilding`
 
