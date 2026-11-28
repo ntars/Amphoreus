@@ -2,9 +2,9 @@
 
 # Amphoreus
 
-**Description**: `翁法罗斯：一个只可观看、由种子驱动的《崩坏：星穹铁道》世界模拟，附零图片的「如我所书」Web 复刻 | A watch-only, seed-driven simulation of the Honkai: Star Rail world, with a zero-image web recreation of the in-game Tarot Book.`
+**Description**: `翁法罗斯：按公开设定与解包素材重建《崩坏：星穹铁道》中翁法罗斯的「如我所书」——一个可自行运转的模拟世界，任意种子演算出不同历史，同种子必得同一结局。 | Amphoreus: a reconstruction, from public lore and extracted assets, of the Tarot Book in Amphoreus from Honkai: Star Rail — a self-running simulated world where any seed yields a different history and the same seed always the same one.`
 
-**Topics**: `python` `simulation` `worldbuilding` `honkai-star-rail` `fan-project` `css-art` `zero-dependency` `sqlite` `deterministic` `procedural-generation` `narrative` `local-first` `web-ui` `vanilla-javascript` `creative-coding` `generative-art` `offline` `mit-license` `text-ui` `data-visualization`
+**Topics** (20, English only): `creative-coding` `css-art` `deterministic` `deterministic-simulation` `fan-project` `game-simulation` `generative-art` `honkai-star-rail` `local-first` `narrative` `offline` `procedural-generation` `python` `reproducible` `seed-based` `simulation` `tarot-book` `vanilla-javascript` `world-simulation` `worldbuilding`
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange?style=flat-square)
 ![Python](https://img.shields.io/badge/python-3.11%2B-3776ab?style=flat-square&logo=python&logoColor=white)
@@ -128,6 +128,8 @@ No third-party runtime packages; Node scripts under `tools/` are development-onl
 
 Requirements: Python 3.11+ (3.13 recommended); the server runs on macOS/Linux/Windows; verification scripts need Node.js.
 
+`app/assets/`, `app/css/clips/`, `dump/` and `web/assets/codex/` are not tracked: the pages depend only on the committed HTML/CSS/JS and fonts under `web/`, so both `/` and `/book` open straight after cloning. Extracting assets yourself (see [docs/ASSET_EXTRACTION.md](docs/ASSET_EXTRACTION.md)) is only needed to re-trace artwork.
+
 ```bash
 git clone https://github.com/ntars/Amphoreus.git
 cd Amphoreus
@@ -183,35 +185,48 @@ Precedence: `config.toml` over built-in defaults. Hot reload: restart with `pyth
 
 ## API and Modules
 
-The built-in HTTP server exposes pages and read-only endpoints; this is not a stable API.
+The built-in HTTP server exposes pages and read-only endpoints; this is not a stable API. Endpoints and fields follow `amphoreus/server.py`.
 
 | Path | Method | Purpose |
 | --- | --- | --- |
-| `/` | GET | World dashboard |
-| `/book` | GET | Read-only "As I Have Written" booklet |
-| `/api/status` | GET | Current year, tick, and Kindling progress |
+| `/` | GET | World dashboard (`web/index.html`) |
+| `/book` | GET | Read-only "As I Have Written" booklet; the server maps it to `web/codex.html` |
+| `/api/state` | GET | Full world state: `meta` (seed, tick, cycle, black tide, entropy, equation, Kindling count), `moment` (light calendar), `calendar_rules`, `counts`, `cities`, `titans`, `scions` |
+| `/api/events` | GET | Recent events; `limit` 1–400, default 60 |
+| `/api/ledger` | GET | Chronicle entries; `limit` 1–60 (default 12), or `chapter` for a single volume (0–13) |
+| `/api/canon` | GET | Reference tables: city-states, Titans, scions and Kindling |
+| `/api/archive` | GET | Archive index |
+| `/api/archive/volume` | GET | Single archive volume; `chapter` 1–13 |
+| `/api/warden` | GET | Lines, topics and writing hints of the Emperor's Scepter δ-me13 |
 
-Example response:
+Top-level structure of an `/api/state` response; values change with world state:
 
 ```json
-{"year": 42, "tick": 8064, "seeds": 3, "cycle": 1}
+{
+  "ok": true,
+  "meta": {"seed": "...", "tick": "...", "cycle": "...", "black_tide": "...", "entropy": "...", "equation": "...", "sparks": "...", "epoch_zh": "...", "stage_zh": "..."},
+  "moment": {"...": "light-calendar conversion"},
+  "counts": {"...": "per-table counts"},
+  "cities": [], "titans": [], "scions": []
+}
 ```
 
 Example call:
 
 ```bash
-curl -s http://127.0.0.1:8760/api/status
+curl -s http://127.0.0.1:8760/api/state
 ```
 
-Errors: connection refused when the server is down; `404` for unknown paths. No rate limits.
+Errors: connection refused when the server is down; an unregistered `/api/` path returns `404` "no such endpoint", a missing static file returns `404` "no such file", and an internal failure returns `500`. No rate limits.
 
 ## Project Layout
 
 ```text
 Amphoreus/
-├── main.py              # CLI entry: start/daemon/stop/status/check
-├── amphoreus/           # Simulation package: engine, db, narrate, server, config
-├── app/                 # Booklet web UI: HTML/CSS/JS, zero images at runtime
+├── main.py              # CLI entry: start/daemon/stop/status/reset/once/install/uninstall/check
+├── amphoreus/           # Simulation package: engine, db, narrate, server, config, canon, archive, log, sim/
+├── web/                 # Pages and front-end assets: index.html, codex.html (/book), app.js, styles, generators
+├── app/                 # Dev-time assets (sprites, Spine, fonts, CSS clip fragments): not tracked, read only by tools/, never at runtime
 ├── tools/               # Dev-only checks: geometry, assets, screenshots, pixel diff
 ├── docs/                # Acceptance, decisions, asset evidence, rollout notes
 ├── data/                # Runtime database and logs (not tracked)
