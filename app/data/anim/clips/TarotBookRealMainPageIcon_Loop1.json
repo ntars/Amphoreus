@@ -1,0 +1,256 @@
+{
+ "name": "TarotBookRealMainPageIcon_Loop1",
+ "source": "TarotBookRealMainPageIcon_Loop1.anim",
+ "duration": 3.266667,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 1.45,
+     "v": -6.5016265
+    },
+    {
+     "t": 3.2666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon1",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -9.19
+    },
+    {
+     "t": 1.45,
+     "v": -9.8
+    },
+    {
+     "t": 3.2666667,
+     "v": -9.19
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon1",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -2.94
+    },
+    {
+     "t": 1.45,
+     "v": -2.800003
+    },
+    {
+     "t": 3.2666667,
+     "v": -2.94
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon2",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -32
+    },
+    {
+     "t": 1.45,
+     "v": -28.9
+    },
+    {
+     "t": 3.2666667,
+     "v": -32
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon2",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 67.3
+    },
+    {
+     "t": 1.45,
+     "v": 66.5
+    },
+    {
+     "t": 3.2666667,
+     "v": 67.3
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon3",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 9.7
+    },
+    {
+     "t": 1.45,
+     "v": 7.5
+    },
+    {
+     "t": 3.2666667,
+     "v": 9.7
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon3",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1.1
+    },
+    {
+     "t": 1.45,
+     "v": 2.8
+    },
+    {
+     "t": 3.2666667,
+     "v": 1.1
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon4",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -26.12
+    },
+    {
+     "t": 1.45,
+     "v": -23.89
+    },
+    {
+     "t": 3.2666667,
+     "v": -26.12
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon4",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 18.01
+    },
+    {
+     "t": 1.45,
+     "v": 16.86
+    },
+    {
+     "t": 3.2666667,
+     "v": 18.01
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon5",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -14.55
+    },
+    {
+     "t": 1.45,
+     "v": -15.66
+    },
+    {
+     "t": 3.2666667,
+     "v": -14.55
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon5",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 20.619995
+    },
+    {
+     "t": 1.45,
+     "v": 18.69
+    },
+    {
+     "t": 3.2666667,
+     "v": 20.619995
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon6",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -4.4299927
+    },
+    {
+     "t": 1.45,
+     "v": -7.98
+    },
+    {
+     "t": 3.2666667,
+     "v": -4.4299927
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon6",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 20.309998
+    },
+    {
+     "t": 1.45,
+     "v": 19.17
+    },
+    {
+     "t": 3.2666667,
+     "v": 20.309998
+    }
+   ]
+  }
+ ]
+}

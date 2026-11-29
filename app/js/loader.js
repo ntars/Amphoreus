@@ -1,18 +1,37 @@
-export async function loadJson(path) {
-  const response = await fetch(path);
-  if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
-  return response.json();
+// 状态数据加载器 (T4.7) - loadState
+import { STAGE_W, STAGE_H } from './stage.js';
+
+const STATES_DIR = './data/states/';
+const ASSETS_JSON = './data/assets.json';
+
+export async function loadState(stateName) {
+  const res = await fetch(`${STATES_DIR}${stateName}.json`);
+  if (!res.ok) throw new Error(`State ${stateName} not found`);
+  return res.json();
 }
 
-export async function loadAssets() {
-  const [manifest, assets] = await Promise.all([loadJson('./data/manifest.json'), loadJson('./data/assets.json')]);
-  if (manifest.version !== assets.version) throw new Error('manifest/assets version mismatch');
-  return assets;
+export async function loadSprites() {
+  try {
+    const res = await fetch(ASSETS_JSON, { cache: 'no-cache' });
+    if (!res.ok) return {};
+    const data = await res.json();
+    // assets.json 的 sprites 以 sprite 名为键，file 为 app/assets 下的相对路径
+    const map = {};
+    for (const [name, entry] of Object.entries(data.sprites || {})) {
+      if (entry && entry.file) map[name] = `./assets/${entry.file}`;
+    }
+    // SmoothMask(Texture) 的 sprite 以 pathId 序列化，反查成资产键给 mask.js 用
+    map.srcByPathId = {};
+    for (const [pathId, name] of Object.entries(data.spritePathIds || {})) {
+      if (map[name]) map.srcByPathId[pathId] = name;
+    }
+    return map;
+  } catch {
+    return {};
+  }
 }
 
-export async function loadState(state) {
-  const data = await loadJson(`./data/states/${state}.json`);
-  const manifest = await loadJson('./data/manifest.json');
-  if (data.schema !== 1 || manifest.version == null) throw new Error('state/manifest schema mismatch');
-  return data;
+export function getURLState() {
+  const params = new URLSearchParams(window.location.search);
+  return params.get('state');
 }

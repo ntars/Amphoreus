@@ -131,3 +131,60 @@
 - `app/js/text.js` 已实现手册 10.5 的路 2：按 TMP `FaceInfo` 的 `pointSize/lineHeight/ascent` 缩放，逐字从 `_fonts.json` 取 `bearing/advance/atlas rect`，用 alpha 图集作 `mask-image`，不依赖截图或逐像素试错。
 - `tools/probe_text.mjs` 独立验证 `RPG_CN_SDF_TarotBook_300` 的“之”字形：1 个 SDF quad、字体来源、宽高、bearing、遮罩尺寸与位置均与图集记录一致；无显式 `sdfFont` 的节点必须落到源 `RPG_CN.ttf`。
 - 绑定边界：目标 Text 原始序列化的 `m_Font` 为空，且目标 CAB 中没有 8 个 SDF 资产路径指针。因此生产状态不会按字符覆盖率猜图集；只有 dump 明确给出 `sdfFont` 时才启用 SDF。当前 P0 文本仍是 TTF 降级，不能宣称 SDF 文本逐像素完成。
+
+## 第 11 轮实测（2026-11-29，全部 E1）
+
+| 项 | 命令 | 结果 |
+| --- | --- | --- |
+| L1 几何 | `node tools/verify_geometry.mjs --all --strict` | 10/10 state 通过，`worst=0.18px`（容差 1.0px / 旋转 1.5px） |
+| 状态与交互 | `node tools/verify_states.mjs` | 10/10 可打开，主链 20 步闭环，72 项断言，控制台 0 error |
+| PWA | `node tools/verify_pwa.mjs` | manifest/sw/注册语句/受控/断网 10/10 渲染/无占位文案，6 条全过 |
+| 性能 1920×1080 | `node tools/perf.mjs --state=catalog` | fps=60，p95=17.3ms，dom=507，heap=4MB，longTasks=0 |
+| 性能 1280×720 | `node tools/perf.mjs --state=catalog --mobile` | fps=60，p95=17.1ms |
+| 构建 | `node tools/build.mjs --out /tmp/b1` ×2 | 0.15s，两次产物 `diff -r` 一致 |
+| 全量门禁 | `node tools/run_all.mjs` | `PASS: 10/10 checks passed` / `ALL GATES PASSED` |
+
+逐态的 `nodes/compared/maxAabb`：entrance 342/198/0.03、catalog 457/285/0.18、
+bookletCover 410/274/0.03、bookletPage 410/274/0.03、talk 271/166/0.11、
+wikiDialog 246/153/0.02、wikiError 246/153/0.02、mail 118/99/0.02、star 147/106/0.03、
+reward 336/184/0.02。
+
+命中层：每个 `hit:true` 节点生成一张子树并集 `hitplane`；真实鼠标点不到的 5 处
+（上层按钮层叠、无可见区域、视口外）在门禁里记为 NOTE，不当作通过。
+
+交付：2026-11-29 / Star Rail 2019.4.34f1 / dirty-worktree（122 项未提交变更，未建 commit）
+
+## 第 12 轮实测（2026-11-29，Spine 与纯色 Graphic 补齐）
+
+| 项 | 命令 | 结果 |
+| --- | --- | --- |
+| 渲染覆盖 | `node tools/verify_render_coverage.mjs` | 10 态 Image/Graphic/Text/Spine/Button 全部落到编译字段，0 缺失 |
+| Spine 引用 | `node tools/verify_spine_state_refs.mjs` | 3 态 2 个 PathID 齐全，源布局元数据一致；已知缺口 1 个 skeleton |
+| L1 几何 | `node tools/verify_geometry.mjs --all --strict` | 10/10，`worst=0.18px`（新增字段不改 box） |
+| 状态与交互 | `node tools/verify_states.mjs` | 72 项断言通过，主链 20 步闭环 |
+| 全量门禁 | `node tools/run_all.mjs` | `PASS: 12/12 checks passed` / `ALL GATES PASSED` |
+| 性能 | `node tools/perf.mjs --state=wikiDialog` | fps=60 p95=17.5ms dom=287 heap=3MB |
+
+补齐内容：
+
+- `build_layout.mjs` 新增 `Spine` 与 `Graphic` 分支：前者写 `spine.skeletonDataPathId` + `source.{layoutScaleMode,referenceSize,referenceScale}`，后者把无 sprite 的 Unity Graphic 记为 `img.plain=true`。
+- `app/js/spine_render.js` 的挂载点从 `.node[data-id] > .a > .art` 改为扁平结构下的 `.n[data-id]`；`main.js` 在动画之后 `await mountSpine(...)`，支持 `?t=` 定帧。
+- `app/js/image.js` 对无 sprite 的纯色 Graphic 输出 `background-color`，不再落 `data-missing`。
+
+浏览器侧实测（`?t=0`）：bookletPage/bookletCover 各 2 个 canvas（右页有像素，左页因 `FadeIn@0` 缩放为 0 而空白，属源动画起始帧）；talk 3 个 canvas，左页与 MimiDeco 空白——前者同为 `FadeIn@0`，后者缺 skeleton 数据。
+
+交付：2026-11-29 / Star Rail 2019.4.34f1 / dirty-worktree（未提交变更，未建 commit）
+
+## 第 13 轮实测（bookletPage 渲染链）
+
+| 项 | 修前 | 修后 | 依据 |
+|---|---|---|---|
+| `PagePanel/PageFrame` alpha | 0（整本书不可见） | 1（`alphaRest`） | `TarotBookBookletPage_FadeIn` m_Alpha t=2.85→1 |
+| 全屏背景 | 只剩 1651x929 边框，其余全黑 | 星空通铺 1922x1081 | 实机帧内外像素 (83,87,148) / (38,44,56)，贴图中心 alpha 255 |
+| `Bg` 与 `PagePanel` 层序 | Bg order 360 > PagePanel 56，星空盖书 | layer 1 vs 3 | 实机书页必须在背景之上 |
+| aabb 坐标系 | CSS 直读 → 整屏上下镜像 | `screen.h - aabb[3]` 翻转 | `BtnClose` 实机在右上、`FunctionPanel` 在底部 |
+| 左页纸 | 空白 | 遮罩贴图当底板，双页完整 | `PageFrame/Left` 仅 SmoothMask；`.skel` 缺失 |
+| 几何最大误差 | 0.17px | 0.17px（翻转后复测） | `verify_geometry --all --strict` |
+| 可见性 | 无门禁 | 10 态 top-6 节点有效 opacity ≥0.05 | `verify_visibility` 新增 |
+| 「回到目录」/书签羽毛 | 被纸面盖住 | hit 层提到 layer 顶部 | 手册 13.2 命中必须可点（D016） |
+| 底部两个饱和橙块 | `Mask/Bg` 红纹裸露 | 无底装饰整枝隐藏 | `Frame/Bg` active=false（D017） |

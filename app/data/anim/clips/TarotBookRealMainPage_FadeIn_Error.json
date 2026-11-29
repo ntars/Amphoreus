@@ -1,0 +1,4089 @@
+{
+ "name": "TarotBookRealMainPage_FadeIn_Error",
+ "source": "TarotBookRealMainPage_FadeIn_Error.anim",
+ "duration": 13,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.21666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Bg/EffOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.15,
+     "v": 1
+    },
+    {
+     "t": 1.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.21666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/BottomBar",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "_TargetAlpha",
+   "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.13333334,
+     "v": 0
+    },
+    {
+     "t": 0.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/BtnClose",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/PageInfo",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.33333334,
+     "v": 0
+    },
+    {
+     "t": 0.73333335,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Outside/PageInfo",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.33333334,
+     "v": -59
+    },
+    {
+     "t": 0.76666665,
+     "v": -6.8379517
+    },
+    {
+     "t": 1.4166666,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/RewardPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Outside/RewardPanel",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.68333334,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.33333334,
+     "v": 0
+    },
+    {
+     "t": 0.48333332,
+     "v": 1
+    },
+    {
+     "t": 0.5833333,
+     "v": 0.3
+    },
+    {
+     "t": 0.71666664,
+     "v": 1
+    },
+    {
+     "t": 0.8833333,
+     "v": 0.6
+    },
+    {
+     "t": 1.1833333,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.41666666,
+     "v": 0
+    },
+    {
+     "t": 0.5833333,
+     "v": 1
+    },
+    {
+     "t": 11.733334,
+     "v": 1
+    },
+    {
+     "t": 12,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 11.083333,
+     "v": 0
+    },
+    {
+     "t": 11.233334,
+     "v": 1
+    },
+    {
+     "t": 11.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 11.083333,
+     "v": 0
+    },
+    {
+     "t": 11.2,
+     "v": 1
+    },
+    {
+     "t": 11.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 11.083333,
+     "v": 0
+    },
+    {
+     "t": 11.366667,
+     "v": 1
+    },
+    {
+     "t": 12.133333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 10.95,
+     "v": 0
+    },
+    {
+     "t": 11.233334,
+     "v": 1
+    },
+    {
+     "t": 11.933333,
+     "v": 1
+    },
+    {
+     "t": 12.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 10.95,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/EffErrorIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 11.216666,
+     "v": 0
+    },
+    {
+     "t": 11.283334,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 12.416667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": -1
+    },
+    {
+     "t": 12.416667,
+     "v": -1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0
+    },
+    {
+     "t": 12.416667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 2.19
+    },
+    {
+     "t": 12.416667,
+     "v": 0.17
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 11.233334,
+     "v": 0.11894803
+    },
+    {
+     "t": 11.633333,
+     "v": 0.759
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 11.233334,
+     "v": 0.13186125
+    },
+    {
+     "t": 11.633333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 11.233334,
+     "v": 0.254717
+    },
+    {
+     "t": 11.633333,
+     "v": 0.043371335
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 11.233334,
+     "v": 0.5294118
+    },
+    {
+     "t": 11.633333,
+     "v": 0.57254905
+    },
+    {
+     "t": 12.233334,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.6666667,
+     "v": 0
+    },
+    {
+     "t": 0.8333333,
+     "v": 1
+    },
+    {
+     "t": 3.05,
+     "v": 1
+    },
+    {
+     "t": 3.3333333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.4166667,
+     "v": 0
+    },
+    {
+     "t": 2.5666666,
+     "v": 1
+    },
+    {
+     "t": 3.0833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.4166667,
+     "v": 0
+    },
+    {
+     "t": 2.5333333,
+     "v": 1
+    },
+    {
+     "t": 3.0833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.4166667,
+     "v": 0
+    },
+    {
+     "t": 2.7,
+     "v": 1
+    },
+    {
+     "t": 3.4666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 2.2666667,
+     "v": 0
+    },
+    {
+     "t": 2.5666666,
+     "v": 1
+    },
+    {
+     "t": 3.25,
+     "v": 1
+    },
+    {
+     "t": 3.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 2.2666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/EffErrorIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 2.55,
+     "v": 0
+    },
+    {
+     "t": 2.6,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": 1
+    },
+    {
+     "t": 3.75,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": -1
+    },
+    {
+     "t": 3.75,
+     "v": -1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": 0
+    },
+    {
+     "t": 3.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": 2.19
+    },
+    {
+     "t": 3.75,
+     "v": 0.17
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": 0.71
+    },
+    {
+     "t": 3.75,
+     "v": 0.71
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": -0.8
+    },
+    {
+     "t": 3.75,
+     "v": -0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": 0.18
+    },
+    {
+     "t": 3.75,
+     "v": 0.18
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 2.2333333,
+     "v": 1.45
+    },
+    {
+     "t": 3.75,
+     "v": 0.54
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.5,
+     "v": 0.11894803
+    },
+    {
+     "t": 2.9833333,
+     "v": 0.759
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.5,
+     "v": 0.13186125
+    },
+    {
+     "t": 2.9833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.5,
+     "v": 0.254717
+    },
+    {
+     "t": 2.9833333,
+     "v": 0.043371335
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.5,
+     "v": 0.5294118
+    },
+    {
+     "t": 2.9833333,
+     "v": 0.57254905
+    },
+    {
+     "t": 3.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.53333336,
+     "v": 0
+    },
+    {
+     "t": 0.7,
+     "v": 1
+    },
+    {
+     "t": 7.733333,
+     "v": 1
+    },
+    {
+     "t": 8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 7.0833335,
+     "v": 0
+    },
+    {
+     "t": 7.233333,
+     "v": 1
+    },
+    {
+     "t": 7.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 7.0833335,
+     "v": 0
+    },
+    {
+     "t": 7.2,
+     "v": 1
+    },
+    {
+     "t": 7.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 7.0833335,
+     "v": 0
+    },
+    {
+     "t": 7.366667,
+     "v": 1
+    },
+    {
+     "t": 8.133333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 6.95,
+     "v": 0
+    },
+    {
+     "t": 7.25,
+     "v": 1
+    },
+    {
+     "t": 7.9166665,
+     "v": 1
+    },
+    {
+     "t": 8.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 6.95,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/EffErrorIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 7.2166667,
+     "v": 0
+    },
+    {
+     "t": 7.2833333,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 8.416667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": -1
+    },
+    {
+     "t": 8.416667,
+     "v": -1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0
+    },
+    {
+     "t": 8.416667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 2.19
+    },
+    {
+     "t": 8.416667,
+     "v": 0.17
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.71
+    },
+    {
+     "t": 8.416667,
+     "v": 0.71
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": -0.8
+    },
+    {
+     "t": 8.416667,
+     "v": -0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.18
+    },
+    {
+     "t": 8.416667,
+     "v": 0.18
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1.45
+    },
+    {
+     "t": 8.416667,
+     "v": 0.54
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 7.133333,
+     "v": 0.11894803
+    },
+    {
+     "t": 7.5666666,
+     "v": 0.759
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 7.133333,
+     "v": 0.13186125
+    },
+    {
+     "t": 7.5666666,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 7.133333,
+     "v": 0.254717
+    },
+    {
+     "t": 7.5666666,
+     "v": 0.043371335
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 7.133333,
+     "v": 0.5294118
+    },
+    {
+     "t": 7.5666666,
+     "v": 0.57254905
+    },
+    {
+     "t": 8.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.56666666,
+     "v": 0
+    },
+    {
+     "t": 0.73333335,
+     "v": 1
+    },
+    {
+     "t": 6.0666666,
+     "v": 1
+    },
+    {
+     "t": 6.3333335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.4166665,
+     "v": 0
+    },
+    {
+     "t": 5.5666666,
+     "v": 1
+    },
+    {
+     "t": 6.0833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.4166665,
+     "v": 0
+    },
+    {
+     "t": 5.5333333,
+     "v": 1
+    },
+    {
+     "t": 6.0833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.4166665,
+     "v": 0
+    },
+    {
+     "t": 5.7,
+     "v": 1
+    },
+    {
+     "t": 6.4666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 5.2833333,
+     "v": 0
+    },
+    {
+     "t": 5.5833335,
+     "v": 1
+    },
+    {
+     "t": 6.25,
+     "v": 1
+    },
+    {
+     "t": 6.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 5.2833333,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/EffErrorIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 5.55,
+     "v": 0
+    },
+    {
+     "t": 5.616667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 6.75,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": -1
+    },
+    {
+     "t": 6.75,
+     "v": -1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0
+    },
+    {
+     "t": 6.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 2.19
+    },
+    {
+     "t": 6.75,
+     "v": 0.17
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.71
+    },
+    {
+     "t": 6.75,
+     "v": 0.71
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": -0.8
+    },
+    {
+     "t": 6.75,
+     "v": -0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.18
+    },
+    {
+     "t": 6.75,
+     "v": 0.18
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1.45
+    },
+    {
+     "t": 6.75,
+     "v": 0.54
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.5333333,
+     "v": 0.11894803
+    },
+    {
+     "t": 5.95,
+     "v": 0.759
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.5333333,
+     "v": 0.13186125
+    },
+    {
+     "t": 5.95,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.5333333,
+     "v": 0.254717
+    },
+    {
+     "t": 5.95,
+     "v": 0.043371335
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.5333333,
+     "v": 0.5294118
+    },
+    {
+     "t": 5.95,
+     "v": 0.57254905
+    },
+    {
+     "t": 6.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.48333332,
+     "v": 0
+    },
+    {
+     "t": 0.65,
+     "v": 1
+    },
+    {
+     "t": 9.566667,
+     "v": 1
+    },
+    {
+     "t": 9.833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.916667,
+     "v": 0
+    },
+    {
+     "t": 9.066667,
+     "v": 1
+    },
+    {
+     "t": 9.583333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.916667,
+     "v": 0
+    },
+    {
+     "t": 9.033334,
+     "v": 1
+    },
+    {
+     "t": 9.583333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.916667,
+     "v": 0
+    },
+    {
+     "t": 9.2,
+     "v": 1
+    },
+    {
+     "t": 9.966666,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 8.783334,
+     "v": 0
+    },
+    {
+     "t": 9.083333,
+     "v": 1
+    },
+    {
+     "t": 9.75,
+     "v": 1
+    },
+    {
+     "t": 10.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 8.783334,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/EffErrorIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 9.05,
+     "v": 0
+    },
+    {
+     "t": 9.116667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 10.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": -1
+    },
+    {
+     "t": 10.25,
+     "v": -1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0
+    },
+    {
+     "t": 10.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 2.19
+    },
+    {
+     "t": 10.25,
+     "v": 0.17
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.71
+    },
+    {
+     "t": 10.25,
+     "v": 0.71
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": -0.8
+    },
+    {
+     "t": 10.25,
+     "v": -0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.18
+    },
+    {
+     "t": 10.25,
+     "v": 0.18
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1.45
+    },
+    {
+     "t": 10.25,
+     "v": 0.54
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.916667,
+     "v": 0.11894803
+    },
+    {
+     "t": 9.416667,
+     "v": 0.759
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.916667,
+     "v": 0.13186125
+    },
+    {
+     "t": 9.416667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.916667,
+     "v": 0.254717
+    },
+    {
+     "t": 9.416667,
+     "v": 0.043371335
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.916667,
+     "v": 0.5294118
+    },
+    {
+     "t": 9.416667,
+     "v": 0.57254905
+    },
+    {
+     "t": 10.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.6166667,
+     "v": 0
+    },
+    {
+     "t": 0.78333336,
+     "v": 1
+    },
+    {
+     "t": 4.2833333,
+     "v": 1
+    },
+    {
+     "t": 4.55,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.6333334,
+     "v": 0
+    },
+    {
+     "t": 3.7833333,
+     "v": 1
+    },
+    {
+     "t": 4.3,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.6333334,
+     "v": 0
+    },
+    {
+     "t": 3.75,
+     "v": 1
+    },
+    {
+     "t": 4.3,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.6333334,
+     "v": 0
+    },
+    {
+     "t": 3.9166667,
+     "v": 1
+    },
+    {
+     "t": 4.6833334,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 3.5,
+     "v": 0
+    },
+    {
+     "t": 3.8,
+     "v": 1
+    },
+    {
+     "t": 4.4666667,
+     "v": 1
+    },
+    {
+     "t": 4.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 3.5,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/EffErrorIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 3.7666667,
+     "v": 0
+    },
+    {
+     "t": 3.8333333,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    },
+    {
+     "t": 4.9666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": -1
+    },
+    {
+     "t": 4.9666667,
+     "v": -1
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0
+    },
+    {
+     "t": 4.9666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 2.19
+    },
+    {
+     "t": 4.9666667,
+     "v": 0.17
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.71
+    },
+    {
+     "t": 4.9666667,
+     "v": 0.71
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": -0.8
+    },
+    {
+     "t": 4.9666667,
+     "v": -0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.18
+    },
+    {
+     "t": 4.9666667,
+     "v": 0.18
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1.45
+    },
+    {
+     "t": 4.9666667,
+     "v": 0.54
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.6833334,
+     "v": 0.11894803
+    },
+    {
+     "t": 4.2166667,
+     "v": 0.759
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.6833334,
+     "v": 0.13186125
+    },
+    {
+     "t": 4.2166667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.6833334,
+     "v": 0.254717
+    },
+    {
+     "t": 4.2166667,
+     "v": 0.043371335
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.6833334,
+     "v": 0.5294118
+    },
+    {
+     "t": 4.2166667,
+     "v": 0.57254905
+    },
+    {
+     "t": 4.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/GoToPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 1.0833334,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0
+    },
+    {
+     "t": 2.4166667,
+     "v": 1
+    },
+    {
+     "t": 3.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.8113208
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.3099858
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.3141635
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.3819367
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.36320752
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.8490566
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.37977257
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 0.33241364
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.3819367
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.36320752
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.8490566
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.37977257
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.33241364
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.8113208
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.3099858
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0.3141635
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 0
+    },
+    {
+     "t": 3.6333334,
+     "v": 1
+    },
+    {
+     "t": 4.4666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0
+    },
+    {
+     "t": 5.4166665,
+     "v": 1
+    },
+    {
+     "t": 6.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.3819367
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.36320752
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.8490566
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.37977257
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.33241364
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.8113208
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.3099858
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 0.3141635
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0
+    },
+    {
+     "t": 7.0833335,
+     "v": 1
+    },
+    {
+     "t": 7.9166665,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.8113208
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.3099858
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.3141635
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.3819367
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.36320752
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.8490566
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.37977257
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 0.33241364
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0
+    },
+    {
+     "t": 8.916667,
+     "v": 1
+    },
+    {
+     "t": 9.75,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.8113208
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.3099858
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.3141635
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.3819367
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.36320752
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.8490566
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.37977257
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 0.33241364
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0
+    },
+    {
+     "t": 11.083333,
+     "v": 1
+    },
+    {
+     "t": 11.916667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.8113208
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.3099858
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.3141635
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.3819367
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.36320752
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.8490566
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.37977257
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.33241364
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 2.25,
+     "v": 1
+    },
+    {
+     "t": 2.5833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    },
+    {
+     "t": 3.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    },
+    {
+     "t": 3.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    },
+    {
+     "t": 3.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    },
+    {
+     "t": 3.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    },
+    {
+     "t": 3.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 3.4666667,
+     "v": 1
+    },
+    {
+     "t": 3.8,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 5.25,
+     "v": 1
+    },
+    {
+     "t": 5.5833335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 6.9166665,
+     "v": 1
+    },
+    {
+     "t": 7.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 8.75,
+     "v": 1
+    },
+    {
+     "t": 9.083333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1
+    },
+    {
+     "t": 11.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Bg/ScreenBg/RevertMask/ErrorBg",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.016666668,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/ErrorBg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 4,
+     "v": 0
+    },
+    {
+     "t": 12.5,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/ErrorBg",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 4,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/ErrorBg/EffErrorOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 12.016666,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.x",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.71
+    },
+    {
+     "t": 12.416667,
+     "v": 0.71
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.y",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": -0.8
+    },
+    {
+     "t": 12.416667,
+     "v": -0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.z",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 0.18
+    },
+    {
+     "t": 12.416667,
+     "v": 0.18
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.w",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 10.916667,
+     "v": 1.45
+    },
+    {
+     "t": 12.416667,
+     "v": 0.54
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.x",
+   "path": "Root/ErrorBg/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 12.016666,
+     "v": 0.71
+    },
+    {
+     "t": 13,
+     "v": 0.71
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.y",
+   "path": "Root/ErrorBg/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 12.016666,
+     "v": -0.8
+    },
+    {
+     "t": 13,
+     "v": -0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.z",
+   "path": "Root/ErrorBg/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 12.016666,
+     "v": 0.18
+    },
+    {
+     "t": 13,
+     "v": 0.18
+    }
+   ]
+  },
+  {
+   "attribute": "material._MaskTex_ST.w",
+   "path": "Root/ErrorBg/Scanline",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 12.016666,
+     "v": 1.45
+    },
+    {
+     "t": 12.433333,
+     "v": 0.67177474
+    },
+    {
+     "t": 13,
+     "v": 0.54
+    }
+   ]
+  }
+ ]
+}

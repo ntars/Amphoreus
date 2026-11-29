@@ -1,0 +1,79 @@
+{
+ "name": "TarotBookRealMainPageIcon_Loop5",
+ "source": "TarotBookRealMainPageIcon_Loop5.anim",
+ "duration": 5.5,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon2",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 2.7398639
+    },
+    {
+     "t": 1.1666666,
+     "v": -1.0936584
+    },
+    {
+     "t": 1.9,
+     "v": -4.7748375
+    },
+    {
+     "t": 2.6833334,
+     "v": 4.7105436
+    },
+    {
+     "t": 2.7666667,
+     "v": 5.5
+    },
+    {
+     "t": 3.7,
+     "v": 5.4036365
+    },
+    {
+     "t": 5.5,
+     "v": 2.7398639
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon2",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -0.57768303
+    },
+    {
+     "t": 1.1666666,
+     "v": -3.3
+    },
+    {
+     "t": 1.9,
+     "v": 1.8896224
+    },
+    {
+     "t": 2.6833334,
+     "v": 2.2689314
+    },
+    {
+     "t": 2.7666667,
+     "v": 2.1
+    },
+    {
+     "t": 3.7,
+     "v": 0.64039457
+    },
+    {
+     "t": 5.5,
+     "v": -0.57768303
+    }
+   ]
+  }
+ ]
+}

@@ -3,17 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>如我所书 · Amphoreus</title>
-<link rel="stylesheet" href="./css/app.css">
-<link rel="stylesheet" href="./css/clips.css">
-<link rel="stylesheet" href="./css/booklet.css">
-<link rel="stylesheet" href="./css/booklet3d.css">
+<title>书册</title>
+<link rel="stylesheet" href="./css/tokens.css">
+<link rel="stylesheet" href="./css/base.css">
+<link rel="stylesheet" href="./css/stage.css">
+<link rel="stylesheet" href="./css/node.css">
 <link rel="stylesheet" href="./css/effects.css">
-<link rel="stylesheet" href="./css/spine.css">
+<link rel="manifest" href="./manifest.webmanifest">
 </head>
 <body>
-<div id="viewport"><div id="app" aria-live="polite"></div></div>
-<noscript>需要启用 JavaScript 才能查看「如我所书」复刻。</noscript>
+  <div id="viewport">
+    <div id="stage" aria-live="polite"></div>
+  </div>
+  <div id="boot" hidden>加载中…</div>
+  <script type="module" src="./js/devnav.js"></script>
 <script type="module" src="./js/main.js"></script>
+  <script>
+  // 23.4A：注册语句必须在 index.html 内可见
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('./sw.js').catch((e) => console.warn('sw register failed', e));
+    });
+  }
+  </script>
 </body>
 </html>

@@ -1,0 +1,62 @@
+{
+ "name": "TarotBookBookletTopBtn_FadeIn",
+ "source": "TarotBookBookletTopBtn_FadeIn.anim",
+ "duration": 1,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "LeftTabArea",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -30
+    },
+    {
+     "t": 0.43333334,
+     "v": -15
+    },
+    {
+     "t": 0.9166667,
+     "v": -12
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "RightTabArea",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -60
+    },
+    {
+     "t": 0.31666666,
+     "v": -31.328003
+    },
+    {
+     "t": 0.9166667,
+     "v": -28
+    }
+   ]
+  }
+ ]
+}

@@ -64,3 +64,80 @@ M0–M7 的可验证静态/动画/交互链已落地：原始 block → 10 态 d
 
 - 文本路 2 已接入并可独立验证：`probe_text.mjs` 校验 SDF quad 的源字体度量、bearing/advance、遮罩 UV；Text 的 `m_Font` 为空，未伪造组件→图集绑定，P0 仍使用 TTF 降级。
 - 已从现有完整游戏目录生成 `out/il2cpp/dump.cs`（HSRGlobalMetadata，178 MB），但其中只有 `TarotBookWikiManager`，没有 `class TarotBookWikiDialog`；`T1.2` 不改为 done，`out/` 已加入忽略规则，避免生成源码入库。
+
+## 第 11 轮交接（2026-11-29）
+
+已完成并有 E1 证据：T0.8 CDP、T4.9/T4.10 几何 10 态 ≤0.18px、T7.1–T7.7 交互与状态门禁、
+T9.3 PWA、T10.2 性能判据、T8.1/T8.4/T8.5 门禁自审与文档门禁、T2.3 素材门禁路径。
+
+未完成（阻挡项）：
+
+1. M1 采集环境不可复现（手册 7.8，游戏本体已删）→ T1.1/T1.4/T1.6/T1.7/T1.8 保持 blocked。
+2. Spine 7 节点 / Graphic 35 节点未渲染；2 张遮罩贴图缺失（ComCircle30、RoundCornerFrame）。
+3. `git status` 仍有 122 项变更（39 未跟踪 / 51 删除 / 42 修改），未建 commit；
+   签字六条里的「`git status` 干净」需人工决定是否提交后再签。
+
+复跑入口：`node tools/run_all.mjs`（应为 `ALL GATES PASSED`）、`node tools/perf.mjs --state=catalog`。
+
+## 第 12 轮交接（2026-11-29 21:20）
+
+### 本轮完成
+1. `SkeletonGraphic` 进入编译态：`build_layout.mjs` 记录 `skeletonDataPathId` + 源布局元数据；`spine_render.js` 挂载选择器修正为 `.n[data-id]`；`main.js` 在动画之后 `mountSpine`。9/10 态共 11 个 Spine 节点可画。
+2. 无 sprite 的 Unity `Graphic` 按顶点色画纯色矩形（85 个组件，wiki 的 Scanline/BgGlow、mail 的 ScanEff 从「不可见」变为可见）。
+3. 新增两条门禁：`tools/verify_render_coverage.mjs`（视觉组件是否落到编译字段）、`tools/verify_spine_state_refs.mjs` 的已知缺口白名单。`run_all.mjs` 现为 12 步。
+
+### 验证（可复跑）
+```
+node tools/run_all.mjs                      # PASS: 12/12 checks passed / ALL GATES PASSED
+node tools/verify_geometry.mjs --all --strict   # worst=0.18px
+node tools/verify_render_coverage.mjs       # 10 态 0 缺失
+node tools/perf.mjs --state=wikiDialog      # fps=60 p95=17.5ms
+```
+
+### 仍阻挡（3 条，均需外部数据）
+1. **M1 不可复现**：游戏本体已删，`dump/` 是唯一事实源；T1.1–T1.9 保持 `blocked`。
+2. **Spine 缺 1 套**：`talk` 的 `MimiDeco/Fill/Spine` 引用 `2396551397568449043`，真源 `spine/` 只有 `ui_tarobook_page`、`ui_tarobook_pager`。补齐后 `verify_spine_state_refs` 会主动报错。
+3. **两张遮罩贴图缺失**：`ComCircle30`、`RoundCornerFrame`（解包目录中不存在）。
+
+### 已知非缺陷
+- `supportRoots` 不渲染：prefab 模板采集，多个图标共用同一 AABB，无实例坐标（手册 9.3）。
+- bookletPage/bookletCover 左页在 `?t=0` 空白：`FadeIn@0` 缩放为 0，属源动画起始帧；`t=0.2` 起有像素。
+
+### 待决
+`git status` 仍有未提交变更（本轮新增 `app/js/router.js`、`app/js/spine_render.js`、`tools/verify_render_coverage.mjs`、PWA 文件等）。手册 15.10 第六条要求工作区干净才能签字，但建 commit 需用户明确指示。
+
+## 第 12 轮附录交接（2026-11-29 21:20）— 塔罗卡复现实验
+
+- 新增 `experiments/tarot-cards/`：`index.html` / `cards.css` / `cards.js` / `README.md` / `assets/{geo.js,layers/*.webp×45,sparkle.png}` / `shots/{full,top,explode,tilt}.jpg`。**不属于交付物**，不进 `app/`，不进 `run_all.mjs`。
+- 新增 `docs/REFS.md`：外部四源 + 参数映射表 + 已知偏差 + 接入主应用的前提与步骤。
+- 主仓门禁复跑 `node tools/run_all.mjs` → `PASS: 12/12 checks passed`，实验目录不影响任何一步。
+- 素材为社区二创分层集（`xi-kari/delta-me13-skill` 的 `assets/layers/`），仅本地实验；若日后要进 `app/assets/`，需先确认授权并登记进 `BUILD_INFO.json`。
+- 已知偏差：箔光 `color-dodge` 在浅色卡面下过曝（与参照页同参数）；素材未提供第二套背景，故「读完新章节卡面变化」只做了暖光与火种。
+- 待用户决定：`git status` 仍为 dirty-worktree（本轮再增 `experiments/`、`docs/REFS.md`），最终签字前是否建 commit。
+
+## 第 13 轮交接（2026-11-29 22:05）— 书页四层修复
+
+### 本轮改动（均有门禁复跑）
+- `tools/build_layout.mjs`：`REST_ALPHA` 读 FadeIn 曲线还原静置 alpha；`ROOT_LAYER` 表决定根级层序；`dumpAABB` 的 Y 轴翻成 CSS；节点新增 `layer` / `alphaRest` 字段。
+- `tools/verify_geometry.mjs`：期望值同步翻 Y（此前是自证门禁）。
+- `app/js/mask.js`：`reverseMask` 不再参与裁剪。
+- `app/js/render.js`：z-index 用 `layer*100000+order`；SmoothMask 节点无 Image 时以遮罩贴图当底板。
+- 新增 `tools/verify_visibility.mjs` 并接入 `run_all.mjs` 第 6 步。
+
+### 复现
+```
+for s in entrance catalog bookletCover bookletPage talk wikiDialog wikiError mail star reward; do node tools/build_layout.mjs $s; done
+node tools/run_all.mjs        # 13/13 PASS
+```
+截图（必须 CDP，`chrome --headless --screenshot` 会在贴图解码前拍空）：
+`node /tmp/shot.mjs bookletPage /tmp/appshots/bookletPage6.png`，再看 `/tmp/refvids/f1/041.jpg` 比对。
+
+### 现状
+双页米黄纸、X 右上、标题左上、底部翻页按钮、星空通铺、右侧羽毛饰均已对。仍缺：书页正文（dump value 空）、按钮 Normal 态底色（dump active=false）、顶部金色装饰带（`Pattern` active=false）。
+
+### 待决
+`git status` 仍未提交（本轮再增 `tools/verify_visibility.mjs`、`docs/REFS.md`、`experiments/`）。手册 15.10 要求工作区干净才能签字，建 commit 需用户明确指示。
+### 截图必须绕 SW（重要）
+
+`app/sw.js` 是 cache-first，改完 `app/js/*.js` 直接截图会拿到**旧包**（症状：新截图与旧图 sha256 完全相同）。`/tmp/shot.mjs` 已改为先 `navigator.serviceWorker.getRegistrations().unregister()` + `caches.delete()`，再带 `?fresh=<ts>` 重载。门禁脚本走 `Network.setCacheDisabled` 且每次新开浏览器实例，不受影响。
+

@@ -1,8 +1,10 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { fail, pass } from './lib/gate.mjs';
 
-const manualPath = '/Users/ntars/Downloads/Amphoreus-Web复刻开发手册.md';
-if (!existsSync(manualPath)) fail('手册不可用');
+// 手册 23.5：手册原件在 /Users/ntars/Temp/开发手册/，可用 MANUAL_PATH 覆盖
+const manualPath = process.env.MANUAL_PATH || '/Users/ntars/Temp/开发手册/Amphoreus-开发手册.md';
+if (!existsSync(manualPath)) fail(`手册不可用: ${manualPath}`);
+if (!existsSync('docs/MANUAL.md')) fail('docs/MANUAL.md 缺失（23.5）');
 const manual = readFileSync(manualPath, 'utf8');
 const tasks = JSON.parse(readFileSync('tasks.json', 'utf8')).tasks;
 const section = manual.slice(manual.indexOf('## 16. WBS 任务表'), manual.indexOf('## 17.'));

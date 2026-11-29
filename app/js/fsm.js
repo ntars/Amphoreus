@@ -53,7 +53,10 @@ export function eventForNode(node, state) {
     if (/^BtnMem$/.test(leaf)) return 'click:mimi';
     return 'click:item';
   }
-  if (state === 'bookletCover' && /Cover|Book/i.test(leaf)) return 'click:cover';
+  // 书页可点面是 PagePanel/BookPage/BookPro/PageN/Frame/Bg（dump 里 hit:true 的真实面）
+  // BtnEmptyNext 是「点击空白处翻页」的按钮，覆盖在书页之上，语义同样是进入书页
+  if (state === 'bookletCover' && /BtnEmptyNext/i.test(path)) return 'click:cover';
+  if (state === 'bookletCover' && /BookPage|PagePanel|Cover/i.test(path)) return 'click:cover';
   if (state === 'bookletPage') {
     if (/Wiki|Term/i.test(leaf)) return 'click:term';
     if (/Mimi|Talk/i.test(leaf)) return 'click:mimi';

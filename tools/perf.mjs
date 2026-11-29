@@ -43,7 +43,8 @@ try {
     const p95 = intervals[Math.min(intervals.length - 1, Math.floor(intervals.length * 0.95))] || 16.7;
     return JSON.stringify({
       interactiveMs: interactiveAt,
-      fps: Math.round(1000 / p95),
+      // 手册 22.2：fps 是 3 秒窗口内的平均帧率；p95 单独作为卡顿判据
+      fps: Math.round(frames.length / ((last - start) / 1000)),
       p95Ms: p95,
       domNodes: document.getElementsByTagName('*').length,
       heapMB: performance.memory ? Math.round(performance.memory.usedJSHeapSize / 1048576) : null,
@@ -59,6 +60,7 @@ try {
   if (metrics.domNodes > 6000) fail(`DOM 节点 ${metrics.domNodes} > 6000`);
   if (metrics.domNodes > baselineDom) fail(`DOM 节点 ${metrics.domNodes} > 基线 ${baselineDom}`);
   if (metrics.fps < baselineFps) fail(`帧率 ${metrics.fps} < 基线 ${baselineFps}fps`);
+  if (metrics.p95Ms > 20) fail(`p95 ${metrics.p95Ms.toFixed(2)}ms > 20ms（23.6）`);
   if (metrics.longTasks > 0) fail(`长任务 ${metrics.longTasks} > 0`);
   if (metrics.interactiveMs > baselineInteractive) fail(`首屏可交互 ${metrics.interactiveMs.toFixed(0)}ms > ${baselineInteractive.toFixed(0)}ms`);
   if (metrics.heapMB != null && metrics.heapMB > baselineHeap) fail(`堆内存 ${metrics.heapMB}MB > ${baselineHeap}MB`);

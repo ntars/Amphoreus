@@ -1,0 +1,125 @@
+{
+ "name": "Normal",
+ "source": "Normal.anim",
+ "duration": 0.033333,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_IsActive",
+   "path": "path_2774779617",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_1499414294",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.033333335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "path_1499414294",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.033333335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_2774779617",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.033333335,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "script_2526845255",
+   "path": "path_3553493981",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.033333335,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "script_4215373228",
+   "path": "path_3553493981",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.033333335,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "script_2334886179",
+   "path": "path_3553493981",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.033333335,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "script_304273561",
+   "path": "path_3553493981",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.033333335,
+     "v": 0
+    }
+   ]
+  }
+ ]
+}
