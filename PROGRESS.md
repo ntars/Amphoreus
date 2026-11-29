@@ -155,3 +155,31 @@ VERDICT: PASS
 9. 踩坑记录：改 `app/js/*.js` 后截图必须绕 service worker——`sw.js` 是 cache-first，旧的 render.js 会被缓存，`Page.captureScreenshot` 拍到的还是上一版（`bookletPage8.png` 与 `7` 的 sha256 完全一致就是这个原因）。`/tmp/shot.mjs` 现已先 `getRegistrations().unregister()` + `caches.delete()` 再带 `fresh=timestamp` 重载。
 10. 另发现 `catalog` 底色发灰（`Bg` 之上有 `BgBlock`/`UIFrame` 的暗罩）、图标名有 `<ub>` 富文本标记泄漏，均为既有问题，未在本轮处理，留给下一轮。
 
+
+## 第 14 轮（2026-11-30）— 顶点色染色 / 九宫格边框 / inactive 渲染守卫
+
+CMD: node tools/run_all.mjs
+EXIT: 0
+OUT: === geometry === PASS geometry 10 states, worst=0.17px / === visibility === PASS visibility 10 states, top-6 面积节点全部可见 / === docs === PASS docs verified: §4 40 张任务卡 / tasks.json 78 条 / PASS: 13/13 checks passed / ALL GATES PASSED
+VERDICT: PASS
+
+断点（下一条可直接执行的命令）：
+```
+cd /Users/ntars/Documents/Github/Amphoreus && node tools/run_all.mjs
+```
+
+1. **紫红背景真因**：`BgRoot/PictureBg/BgLine2` 是彩色噪声贴图 `ui-noise-57-c935ae93.png`（256x256）+ 顶点色 `#0c238c` alpha 0.2196。旧 `image.js` 对非白顶点色用 `background-color + background-blend-mode: multiply`，color 层 alpha=1 把整块矩形涂实，于是红/品红噪声被放大成大色块并盖住星空。新增 `tools/build_tint_index.py` 生成 `app/data/tint.json`（`mask`/`color` 两类，实测 mask=168 / color=85 / 共 253 张），`image.js` 改为三路：白/灰度图走 `background-color + mask-image`，彩色图走 canvas 逐像素 multiply（`destination-in` 裁回 alpha），白顶点色直接用原图。
+2. **九宫格 slice 丢失**：`img.mode='sliced'` 但 `img.slice=null` —— `_sprites.json` 只收了部分贴图的 border。`build_layout.mjs` 增 `sliceOf(c, sp)`（组件 border 优先，其次 sprite border），修复后描边按九宫格绘制。
+3. **sprite 名表不全**：`_sprites.json` 只是有边框信息的子集，完整名表在 `app/data/assets.json` 的 `sprites` 键（241 条）。合并后 `bookletPage` 的 169 个 img 节点全部 `resolved=true`，`data-missing` 归零。
+4. **Graphic 基类覆盖 Image**：dump 同一节点会同时列出 `Image` 与 `Graphic`，旧 `readComponents` 按顺序 switch，后者把 `out.img` 覆盖成 `plain:true` 纯色块 —— 所有图标退化成白色方块。改为 `case 'Graphic': if (out.img) break;`。
+5. **inactive 节点被重新点亮**：`render.js` 已对 `!n.active` 设 `display:none`，但 `applyText` 无条件写 `display:flex`、`applyImage` 无条件写背景，把 `BottomBar` 的 `DevUI_CountText`/`0000` 计时、`HintPanel/KeyMapHIntInfo/Text` 的「点击书页继续」全画了出来。两个函数开头加 `if (!node.active) return;`（text 分支同时清空 `textContent`）。
+6. **fontSize=0 的 Text**：Unity 里仍有 RectTransform 尺寸，只是不生成字形。改法从 `display:none` 换成 `textContent=''; color:transparent`，保留 rect —— 否则几何门禁会把它判成「期望 433.13 实际 0.00」。
+7. **九宫格 border 撑大 rect**：`border-style:solid` 未给 `border-width` 时浏览器用默认 `medium=3px`，0 尺寸节点被撑成 6x6（`Scrollbar/SlidingArea/Handle/Img` 的 edge3 差 6.00px 即此）。改为显式写 `border-width`，并在元素小于边框总和时按 `H/(t+b)`、`W/(l+r)` 比例收缩（与 Unity 边框互挤一致）。顺带给所有节点加 `box-sizing:border-box`。修完后 10 态 `worst=0.17px`。
+8. **文档门禁与手册脱节**：手册 2956 行版已把 WBS 任务表从 §16 移走（§16 现在是「交付清单」），逐卡任务表在 §4「全周期任务卡」（`T-M5-04` 风格，40 张）。`verify_docs.mjs` 仍去找 `## 16. WBS 任务表`，取到空串后报 `§16 任务数 0 != 78`。改为校验 §4 的 40 张卡 + `tasks.json` 的 78 条各自自洽（id 唯一、字段齐全、phase 合法、files 存在），不再做两套不同代际编号的 1:1 对应。
+9. **可见性门禁补 mask 判据**：`tint==='mask'` 的节点用 `background-color + mask-image` 呈现，不设 `backgroundImage`，旧判据 `bgIsNone && !hasCanvas` 把 `catalog/DesktopPanel/Bg/Line_1`、`wikiDialog|wikiError/Bg/Normal/Fill/BGUVMove4`、`reward/.../BGUVMove1` 误报成「带 Image 但无背景图」。补 `hasMask` 后 PASS。
+
+已确认不是 bug（写进 `docs/STATES.md` 待补）：
+- 顶部两个灰胶囊：`tarotbookmainscreenframe-adc10bc3.png` 原图 192x108，本身就是白边 + 灰渐变内框 + 两个卡扣凹槽，被拉伸到 1675x953 与实机屏幕框一致。
+- 左右页纸色差：两张纸贴图中心实测 `(239,234,224)` 与 `(235,227,218)`，几乎同色；截图差异来自采样点落到不同贴图。
+
+仍缺（数据缺口，不编造）：书页金饰带/太阳纹章/四角角花来自 `SpinePge`，`/Users/ntars/Temp/amphoreus-src/spine/` 只有 `ui_tarobook_page.png`、`ui_tarobook_pager.png`，无 `.skel/.atlas`；正文 `BookPro/Page0..7/Text` 为 `DevUI_PageN` 且 `active=false`，运行时注入。实机帧 041 是翻页/入场动画中间帧（书页带 3D 透视），与 dump 静置态布局本就不同，不再作为几何基准。

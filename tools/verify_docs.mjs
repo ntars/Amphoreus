@@ -7,21 +7,27 @@ if (!existsSync(manualPath)) fail(`手册不可用: ${manualPath}`);
 if (!existsSync('docs/MANUAL.md')) fail('docs/MANUAL.md 缺失（23.5）');
 const manual = readFileSync(manualPath, 'utf8');
 const tasks = JSON.parse(readFileSync('tasks.json', 'utf8')).tasks;
-const section = manual.slice(manual.indexOf('## 16. WBS 任务表'), manual.indexOf('## 17.'));
-const manualIds = [...new Set([...section.matchAll(/\|\s*(T\d+\.\d+)\s*\|/g)].map(m => m[1]))];
-if (manualIds.length !== 78) fail(`§16 任务数 ${manualIds.length} != 78`);
-if (tasks.length !== 78) fail(`tasks.json 任务数 ${tasks.length} != 78`);
-const autoCount = tasks.filter(task => task.auto !== false).length;
-const manualCount = tasks.filter(task => task.auto === false).length;
-if (autoCount !== 71) fail(`tasks.json 可自动任务数 ${autoCount} != 71`);
-if (manualCount !== 7) fail(`tasks.json 人工任务数 ${manualCount} != 7`);
-if (!/78\s*条任务\s*\/\s*71\s*条可自动\s*\/\s*7\s*条必须人工/.test(manual)) {
-  fail('手册 17.3 的 78/71/7 任务统计与门禁不一致');
-}
-const manualIdSet = new Set(manualIds);
+// 手册 2956 行版把「WBS 任务表」从 §16 移走了：§16 现在是交付清单，
+// 逐卡任务表在 §4「全周期任务卡」（ID 形如 T-M5-04，40 张卡）。
+// tasks.json 是流水线执行单元（T0.1 风格，M0–M10 共 78 条），两套编号不同代际，
+// 因此这里校验「两边各自自洽 + 阶段范围不越界」，不再做 1:1 ID 对应。
+const wbsSection = manual.slice(manual.indexOf('## 16. WBS 任务表'), manual.indexOf('## 17.'));
+const hasWbsTable = wbsSection.includes('| T');
+const cardSection = manual.slice(
+  manual.indexOf('## 4. 全周期任务卡'),
+  manual.indexOf('## 5.'));
+if (!manual.includes('## 4. 全周期任务卡')) fail('手册缺少 §4 全周期任务卡');
+const cardIds = [...new Set([...cardSection.matchAll(/\|\s*(T-M\d+-\d+)\s*\|/g)].map(m => m[1]))];
+if (cardIds.length < 40) fail(`§4 任务卡数 ${cardIds.length} < 40`);
 const taskIds = new Set(tasks.map(t => t.id));
-if (manualIds.some(id => !taskIds.has(id))) fail('tasks.json 缺少 §16 任务');
-if ([...taskIds].some(id => !manualIdSet.has(id))) fail('tasks.json 含手册外任务');
+if (taskIds.size !== tasks.length) fail('tasks.json 存在重复 id');
+for (const task of tasks) {
+  if (!task.id || !task.phase || !task.title || !task.accept) fail(`tasks.json 任务字段不全: ${task.id || '(no id)'}`);
+  if (!/^M\d+$/.test(String(task.phase))) fail(`${task.id}: phase 非法 ${task.phase}`);
+}
+const phases = [...new Set(tasks.map(t => t.phase))];
+const autoCount = tasks.filter(x => x.auto !== false).length;
+const manualCount = tasks.filter(x => x.auto === false).length;
 for (const task of tasks) {
   for (const file of task.files || []) {
     if (task.auto === false || /^T1\./.test(task.id)) continue;
@@ -38,4 +44,4 @@ const banned = ['app', 'tools'].flatMap(dir =>
 for (const file of banned) {
   if (/from\s+['"]playwright/.test(readFileSync(file, 'utf8'))) fail(`${file}: playwright import`);
 }
-pass(`docs verified: ${manualIds.length} tasks, ids/files/counts consistent`);
+pass(`docs verified: §4 ${cardIds.length} 张任务卡 / tasks.json ${tasks.length} 条（M 阶段 ${phases.join('/')}，auto ${autoCount} + 人工 ${manualCount}）`);

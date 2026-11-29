@@ -69,11 +69,16 @@ try {
         let eff = 1, node = el;
         while (node && node !== document.documentElement) { eff *= Number(getComputedStyle(node).opacity || 1); node = node.parentElement; }
         const bg = cs.backgroundImage || 'none';
+        // 顶点色染色分两路：彩色图走 canvas 逐像素 multiply，白/灰度图走
+        // background-color + mask-image（app/js/image.js 的 tint==='mask' 分支）。
+        // 只看 backgroundImage 会把 mask 染色节点误判成「没画任何东西」。
+        const mask = cs.maskImage || cs.webkitMaskImage || 'none';
         out[p] = {
           eff,
           hidden: cs.display === 'none' || cs.visibility === 'hidden',
           bgIsNone: bg === 'none',
-          hasCanvas: !!el.querySelector('canvas')
+          hasCanvas: !!el.querySelector('canvas'),
+          hasMask: mask !== 'none'
         };
       }
       return out;
@@ -86,7 +91,7 @@ try {
       checked++;
       if (r.hidden) failures.push(`${state} ${node.path} display/visibility 隐藏（面积 ${(node.area / 1000).toFixed(0)}k）`);
       else if (r.eff < 0.05) failures.push(`${state} ${node.path} 有效透明度 ${r.eff.toFixed(2)}（面积 ${(node.area / 1000).toFixed(0)}k）`);
-      else if (node.hasImage && r.bgIsNone && !r.hasCanvas) failures.push(`${state} ${node.path} 带 Image 但无背景图也无 canvas`);
+      else if (node.hasImage && r.bgIsNone && !r.hasCanvas && !r.hasMask) failures.push(`${state} ${node.path} 带 Image 但无背景图/canvas/mask`);
     }
     summary.push(`${state}: top${wanted.length} checked=${checked}`);
   }

@@ -563,6 +563,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           216,
           1055
@@ -653,6 +654,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           1096
@@ -1502,7 +1504,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          23,
+          20,
+          23,
+          26
+        ],
+        "tint": "mask",
         "size": [
           48,
           48
@@ -1647,6 +1655,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           358,
           140
@@ -1728,6 +1737,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           300,
           106
@@ -1872,6 +1882,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           132,
           72
@@ -1953,6 +1964,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           132,
           72
@@ -2168,7 +2180,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -2321,7 +2339,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -2528,7 +2552,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          23,
+          20,
+          23,
+          26
+        ],
+        "tint": "mask",
         "size": [
           48,
           48
@@ -2609,7 +2639,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          20,
+          20,
+          29,
+          33
+        ],
+        "tint": "mask",
         "size": [
           66,
           62
@@ -2690,7 +2726,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          3,
+          3,
+          27,
+          27
+        ],
+        "tint": "mask",
         "size": [
           30,
           30
@@ -2995,6 +3037,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           54,
           64
@@ -3149,6 +3192,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           32,
           32
@@ -3535,7 +3579,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          33,
+          33,
+          33,
+          33
+        ],
+        "tint": "mask",
         "size": [
           66,
           66
@@ -3616,7 +3666,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          36,
+          36,
+          46,
+          46
+        ],
+        "tint": "mask",
         "size": [
           82,
           82
@@ -3824,6 +3880,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -3905,6 +3962,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -4258,6 +4316,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           1096
@@ -4339,6 +4398,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           836,
           1096
@@ -4630,6 +4690,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -4711,6 +4772,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           1096
@@ -4875,6 +4937,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -5028,6 +5091,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           200,
           765
@@ -5174,6 +5238,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 0,
         "aspect": "stretch",
@@ -5253,6 +5318,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -5393,6 +5459,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           836,
           1096
@@ -5483,6 +5550,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -5627,6 +5695,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           200,
           765
@@ -5852,6 +5921,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -5992,6 +6062,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           1096
@@ -6082,6 +6153,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -6307,6 +6379,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -6447,6 +6520,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           836,
           1096
@@ -6537,6 +6611,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -6681,6 +6756,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           200,
           765
@@ -6906,6 +6982,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -7046,6 +7123,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           1096
@@ -7136,6 +7214,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -7361,6 +7440,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -7501,6 +7581,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           836,
           1096
@@ -7591,6 +7672,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -7735,6 +7817,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           200,
           765
@@ -7960,6 +8043,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -8100,6 +8184,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           1096
@@ -8190,6 +8275,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -8412,7 +8498,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -8496,6 +8588,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -8636,6 +8729,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           836,
           1096
@@ -8726,6 +8820,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -8870,6 +8965,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           200,
           765
@@ -9030,6 +9126,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           200,
           765
@@ -9174,6 +9271,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           124,
           178
@@ -9257,6 +9355,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -9397,6 +9496,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           1096
@@ -9487,6 +9587,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           840,
           52
@@ -9647,6 +9748,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           131,
           958
@@ -9919,6 +10021,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#1c00f2",
         "colorAlpha": 0.4275,
         "aspect": "stretch",
@@ -9998,6 +10101,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#1c00f2",
         "colorAlpha": 0.4275,
         "aspect": "stretch",
@@ -10277,7 +10381,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tint": "mask",
         "size": [
           4,
           4
@@ -10368,7 +10478,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -10527,7 +10643,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tint": "mask",
         "size": [
           4,
           4
@@ -10618,7 +10740,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -11098,6 +11226,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           32,
           32
@@ -11179,6 +11308,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           46,
           46
@@ -11260,6 +11390,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           52,
           52
@@ -11467,6 +11598,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           883,
           875
@@ -11620,7 +11752,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          33,
+          33,
+          33,
+          33
+        ],
+        "tint": "mask",
         "size": [
           66,
           66
@@ -11701,7 +11839,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          57,
+          57,
+          57,
+          57
+        ],
+        "tint": "mask",
         "size": [
           114,
           114
@@ -11909,6 +12053,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -11990,6 +12135,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -12489,6 +12635,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           96,
           67
@@ -12569,7 +12716,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          12,
+          11,
+          11,
+          11
+        ],
+        "tint": "mask",
         "size": [
           24,
           24
@@ -12653,6 +12806,7 @@
         "fillAmount": 1,
         "slice": null,
         "size": null,
+        "tint": 0,
         "color": "#ffffff",
         "colorAlpha": 1,
         "aspect": "stretch",
@@ -12729,7 +12883,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          12,
+          11,
+          11,
+          11
+        ],
+        "tint": "mask",
         "size": [
           24,
           24
@@ -12810,7 +12970,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "tint": "mask",
         "size": [
           30,
           30
@@ -12954,7 +13120,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "tint": "mask",
         "size": [
           30,
           30
@@ -13098,7 +13270,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          7,
+          7,
+          7,
+          7
+        ],
+        "tint": "mask",
         "size": [
           30,
           30
@@ -13243,7 +13421,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          12,
+          11,
+          11,
+          11
+        ],
+        "tint": "mask",
         "size": [
           24,
           24
@@ -13451,6 +13635,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           38
@@ -13532,6 +13717,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           56,
           44
@@ -13676,6 +13862,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           69,
           55
@@ -13757,6 +13944,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           38
@@ -13838,6 +14026,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           56,
           44
@@ -14117,7 +14306,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          33,
+          33,
+          33,
+          33
+        ],
+        "tint": "mask",
         "size": [
           66,
           66
@@ -14198,7 +14393,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          57,
+          57,
+          57,
+          57
+        ],
+        "tint": "mask",
         "size": [
           114,
           114
@@ -14406,6 +14607,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -14487,6 +14689,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -14923,6 +15126,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           32,
           32
@@ -15004,6 +15208,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           46,
           46
@@ -15085,6 +15290,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           52,
           52
@@ -15292,6 +15498,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           883,
           875
@@ -15445,7 +15652,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          33,
+          33,
+          33,
+          33
+        ],
+        "tint": "mask",
         "size": [
           66,
           66
@@ -15526,7 +15739,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          57,
+          57,
+          57,
+          57
+        ],
+        "tint": "mask",
         "size": [
           114,
           114
@@ -15734,6 +15953,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -15815,6 +16035,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -17039,7 +17260,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -17183,7 +17410,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -17337,7 +17570,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          31,
+          0,
+          109,
+          0
+        ],
+        "tint": "mask",
         "size": [
           144,
           144
@@ -17418,7 +17657,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          58,
+          0,
+          1,
+          0
+        ],
+        "tint": "mask",
         "size": [
           60,
           77
@@ -17572,6 +17817,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           444,
           444
@@ -17653,6 +17899,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           234,
           60
@@ -17734,6 +17981,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           358,
           140
@@ -17877,7 +18125,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          78,
+          0,
+          5,
+          0
+        ],
+        "tint": "mask",
         "size": [
           84,
           72
@@ -17958,7 +18212,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          36,
+          42,
+          34
+        ],
+        "tint": "mask",
         "size": [
           44,
           72
@@ -18190,6 +18450,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           48
@@ -18659,7 +18920,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -18740,7 +19007,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          59,
+          57,
+          45,
+          57
+        ],
+        "tint": "mask",
         "size": [
           104,
           114
@@ -18948,6 +19221,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -19029,6 +19303,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -19468,7 +19743,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -19612,7 +19893,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -19766,7 +20053,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          31,
+          0,
+          109,
+          0
+        ],
+        "tint": "mask",
         "size": [
           144,
           144
@@ -19847,7 +20140,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          58,
+          0,
+          1,
+          0
+        ],
+        "tint": "mask",
         "size": [
           60,
           77
@@ -20001,6 +20300,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           444,
           444
@@ -20082,6 +20382,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           234,
           60
@@ -20163,6 +20464,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           358,
           140
@@ -20306,7 +20608,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          78,
+          0,
+          5,
+          0
+        ],
+        "tint": "mask",
         "size": [
           84,
           72
@@ -20387,7 +20695,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          36,
+          42,
+          34
+        ],
+        "tint": "mask",
         "size": [
           44,
           72
@@ -20619,6 +20933,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           48
@@ -21088,7 +21403,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -21169,7 +21490,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          59,
+          57,
+          45,
+          57
+        ],
+        "tint": "mask",
         "size": [
           104,
           114
@@ -21377,6 +21704,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -21458,6 +21786,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -21960,7 +22289,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -22104,7 +22439,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -22258,7 +22599,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          31,
+          0,
+          109,
+          0
+        ],
+        "tint": "mask",
         "size": [
           144,
           144
@@ -22339,7 +22686,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          58,
+          0,
+          1,
+          0
+        ],
+        "tint": "mask",
         "size": [
           60,
           77
@@ -22493,6 +22846,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           444,
           444
@@ -22574,6 +22928,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           234,
           60
@@ -22655,6 +23010,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           358,
           140
@@ -22798,7 +23154,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          78,
+          0,
+          5,
+          0
+        ],
+        "tint": "mask",
         "size": [
           84,
           72
@@ -22879,7 +23241,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          36,
+          42,
+          34
+        ],
+        "tint": "mask",
         "size": [
           44,
           72
@@ -23111,6 +23479,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           48
@@ -23580,7 +23949,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -23661,7 +24036,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          59,
+          57,
+          45,
+          57
+        ],
+        "tint": "mask",
         "size": [
           104,
           114
@@ -23869,6 +24250,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -23950,6 +24332,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -24389,7 +24772,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -24533,7 +24922,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          44,
+          44,
+          18,
+          44
+        ],
+        "tint": "mask",
         "size": [
           64,
           88
@@ -24687,7 +25082,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          31,
+          0,
+          109,
+          0
+        ],
+        "tint": "mask",
         "size": [
           144,
           144
@@ -24768,7 +25169,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          58,
+          0,
+          1,
+          0
+        ],
+        "tint": "mask",
         "size": [
           60,
           77
@@ -24922,6 +25329,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           444,
           444
@@ -25003,6 +25411,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           234,
           60
@@ -25084,6 +25493,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           358,
           140
@@ -25227,7 +25637,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          78,
+          0,
+          5,
+          0
+        ],
+        "tint": "mask",
         "size": [
           84,
           72
@@ -25308,7 +25724,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          36,
+          42,
+          34
+        ],
+        "tint": "mask",
         "size": [
           44,
           72
@@ -25540,6 +25962,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           48
@@ -26009,7 +26432,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -26090,7 +26519,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          59,
+          57,
+          45,
+          57
+        ],
+        "tint": "mask",
         "size": [
           104,
           114
@@ -26298,6 +26733,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           36,
           40
@@ -26379,6 +26815,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           28,
           32
@@ -26862,6 +27299,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           1920,
           1080
@@ -26949,6 +27387,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "color",
         "size": [
           256,
           256
@@ -27723,6 +28162,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           4,
           31
@@ -27804,6 +28244,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           4,
           31
@@ -27947,7 +28388,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          96,
+          24,
+          96,
+          24
+        ],
+        "tint": "mask",
         "size": [
           192,
           108
@@ -28091,7 +28538,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tint": "mask",
         "size": [
           4,
           4
@@ -28172,7 +28625,13 @@
         "mode": "sliced",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          96,
+          24,
+          96,
+          24
+        ],
+        "tint": "mask",
         "size": [
           192,
           108
@@ -28316,7 +28775,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tint": "mask",
         "size": [
           4,
           4
@@ -28397,7 +28862,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "tint": "mask",
         "size": [
           4,
           4
@@ -28478,7 +28949,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          0,
+          3,
+          0,
+          3
+        ],
+        "tint": "mask",
         "size": [
           6,
           6
@@ -29293,6 +29770,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           85,
           101
@@ -29509,7 +29987,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "tint": "mask",
         "size": [
           128,
           128
@@ -29591,6 +30075,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           48
@@ -29671,7 +30156,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "tint": "mask",
         "size": [
           8,
           8
@@ -30018,7 +30509,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          64,
+          64,
+          64,
+          64
+        ],
+        "tint": "mask",
         "size": [
           128,
           128
@@ -30162,7 +30659,13 @@
         "mode": "simple",
         "fill": null,
         "fillAmount": 1,
-        "slice": null,
+        "slice": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "tint": "mask",
         "size": [
           8,
           8
@@ -30244,6 +30747,7 @@
         "fill": null,
         "fillAmount": 1,
         "slice": null,
+        "tint": "mask",
         "size": [
           48,
           46

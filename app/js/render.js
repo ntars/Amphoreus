@@ -127,6 +127,10 @@ export function renderState(stage, state, assets) {
     const lay = layoutOf(n);
     s.left = lay.left + 'px';
     s.top = lay.top + 'px';
+    // Unity 的九宫格边框画在 rect 内部；CSS 默认 content-box 会让 border-image 的
+    // border-width 把 rect 撑大（Scrollbar Handle 这种 0 高节点会被撑成 6px，
+    // 几何门禁 edge3 差 6px 即此）。
+    s.boxSizing = 'border-box';
     s.width = lay.w + 'px';
     s.height = lay.h + 'px';
 
