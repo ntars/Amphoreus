@@ -95,10 +95,17 @@ export function applyTextureMasks(state, els, assets) {
     for (const n of subs) {
       const el = elById.get(n.id);
       if (!el) continue;
+      // 遮罩坐标系是「遮罩节点自己的盒子」，不是子元素的盒子。
+      // 用 mask-size:100% 100% 会把 alpha 图拉伸进每个子元素（RedPattern 206x83 被拉成
+      // 按钮形状后仍然铺满全宽），必须按绝对坐标定位、按遮罩盒尺寸缩放。
+      const mr = m.abs || m.box;
+      const nr = n.abs || n.box;
       el.style.maskImage = `url("${url}")`;
       el.style.webkitMaskImage = `url("${url}")`;
-      el.style.maskSize = '100% 100%';
-      el.style.webkitMaskSize = '100% 100%';
+      el.style.maskSize = `${mr.w}px ${mr.h}px`;
+      el.style.webkitMaskSize = `${mr.w}px ${mr.h}px`;
+      el.style.maskPosition = `${mr.l - nr.l}px ${mr.t - nr.t}px`;
+      el.style.webkitMaskPosition = `${mr.l - nr.l}px ${mr.t - nr.t}px`;
       el.style.maskRepeat = 'no-repeat';
       el.style.webkitMaskRepeat = 'no-repeat';
       // 遮罩图是「形状 alpha」，不是亮度图；用 luminance 会把纸张/光效按明度削掉

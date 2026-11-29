@@ -6,11 +6,33 @@ import { join } from 'node:path';
 const ROOT = process.cwd();
 
 // sprite 名 -> 资产条目（file 相对 app/assets）
+// _sprites.json 只收了有边框/九宫格信息的子集；完整名表在 app/data/assets.json 的 sprites 键。
 const SPRITES = JSON.parse(readFileSync(join(ROOT, 'dump', '_sprites.json'), 'utf-8'));
+const ASSET_SPRITES = (() => {
+  try { return JSON.parse(readFileSync(join(ROOT, 'app', 'data', 'assets.json'), 'utf-8')).sprites || {}; }
+  catch { return {}; }
+})();
 const SPRITE_BY_NAME = new Map();
-for (const v of Object.values(SPRITES)) {
-  if (v && v.name && !SPRITE_BY_NAME.has(v.name)) SPRITE_BY_NAME.set(v.name, v);
+for (const [name, v] of Object.entries(ASSET_SPRITES)) {
+  if (v && v.file) SPRITE_BY_NAME.set(name, { name, ...v });
 }
+for (const v of Object.values(SPRITES)) {
+  if (v && v.name) SPRITE_BY_NAME.set(v.name, v);
+}
+
+// 贴图顶点色可还原方式（tools/build_tint_index.py 生成）：
+//   'mask'  = 灰度/白图，顶点色可用 mask-image + background-color 精确还原
+//   'color' = 彩色图，乘法会改色相，只能走 canvas 染色；白顶点色直接原图
+let TINT = {};
+try {
+  TINT = JSON.parse(readFileSync(join(ROOT, 'app', 'data', 'tint.json'), 'utf-8'));
+} catch { TINT = {}; }
+const tintOf = sp => (sp && sp.file && TINT[sp.file.split('/').pop()]) || 0;
+const sliceOf = (c, sp) => {
+  if (Array.isArray(c.border) && c.border.some(v => v)) return c.border;
+  if (sp && Array.isArray(sp.border) && sp.border.some(v => v)) return sp.border;
+  return null;
+};
 
 // Unity Color(0..1) -> css。alpha 单独返回，避免 rgba 与节点 opacity 叠加两次。
 function colorToCss(c, fallback = '#ffffff') {
@@ -50,7 +72,8 @@ function readComponents(components) {
           mode,
           fill: mode === 'filled' ? (['horizontal', 'vertical', 'radial'][c.fillMethod] || 'horizontal') : null,
           fillAmount: Number.isFinite(c.fillAmount) ? c.fillAmount : 1,
-          slice: Array.isArray(c.border) && c.border.some(v => v) ? c.border : null,
+          slice: sliceOf(c, sp),
+          tint: tintOf(sp),
           size: sp ? [sp.w, sp.h] : null,
           color: colorToCss(c.color),
           colorAlpha: colorAlpha(c.color),
@@ -65,7 +88,10 @@ function readComponents(components) {
         break;
       }
       case 'Graphic': {
-        // Unity Graphic 基类：dump 里 sprite 为空时就是一块纯色矩形（如 wiki 的 Scanline 遮罩层）
+        // Unity Graphic 基类：dump 里 sprite 为空时就是一块纯色矩形（如 wiki 的 Scanline 遮罩层）。
+        // 同一节点若已经有 Image 组件，Graphic 只是基类记录（dump 会把两者都列出），
+        // 不能用它覆盖 Image —— 否则带 sprite 的图标会被降级成纯色方块。
+        if (out.img) break;
         out.cls.push('n-graphic');
         const mode = String(c.imageType || 'Simple').toLowerCase();
         out.img = {
@@ -79,6 +105,7 @@ function readComponents(components) {
           fillAmount: 1,
           slice: null,
           size: null,
+          tint: 0,
           color: colorToCss(c.color),
           colorAlpha: colorAlpha(c.color),
           aspect: mode === 'sliced' ? 'slice' : mode === 'tiled' ? 'tile' : 'stretch',
