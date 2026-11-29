@@ -1,0 +1,234 @@
+{
+ "name": "TarotBookRealMainPage_FadeOutAll",
+ "source": "TarotBookRealMainPage_FadeOutAll.anim",
+ "duration": 1,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Bg/EffOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/BottomBar",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "_TargetAlpha",
+   "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0.11430234
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/BtnClose",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0.352
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/PageInfo",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0.352
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Outside/PageInfo",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.25,
+     "v": -38.232
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/RewardPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0.4605627
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Outside/RewardPanel",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.25,
+     "v": -44.444447
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0.352
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/GoToPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0.93241274
+    }
+   ]
+  }
+ ]
+}

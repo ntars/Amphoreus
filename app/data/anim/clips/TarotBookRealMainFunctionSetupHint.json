@@ -1,0 +1,112 @@
+{
+ "name": "TarotBookRealMainFunctionSetupHint",
+ "source": "TarotBookRealMainFunctionSetupHint.anim",
+ "duration": 2.666667,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_FillAmount",
+   "path": "ExtraContent/ProgressHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.8833333,
+     "v": 0.8426855
+    },
+    {
+     "t": 1.1,
+     "v": 0.6597829
+    },
+    {
+     "t": 1.2333333,
+     "v": 0.6346086
+    },
+    {
+     "t": 1.5166667,
+     "v": 0.3694983
+    },
+    {
+     "t": 1.65,
+     "v": 0.32764748
+    },
+    {
+     "t": 2,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "ExtraContent/DownloadHint",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.33333334,
+     "v": 1
+    },
+    {
+     "t": 0.5,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "ExtraContent/WaitIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 2.6666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "IconPanel/FrameGlow",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 1.8333334,
+     "v": 0
+    },
+    {
+     "t": 2.0833333,
+     "v": 1
+    },
+    {
+     "t": 2.6666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "ExtraContent/DownloadHint/Mask/Arrow",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 4
+    },
+    {
+     "t": 0.38333333,
+     "v": -43.173553
+    },
+    {
+     "t": 0.65,
+     "v": -50
+    }
+   ]
+  }
+ ]
+}

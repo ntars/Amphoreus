@@ -1,0 +1,2636 @@
+{
+  "generatedAt": "2026-11-29T12:50:50.505Z",
+  "states": {
+    "bookletCover": {
+      "dumpNodes": 410,
+      "compiledNodes": 410,
+      "schemaMatch": true,
+      "active": 274,
+      "images": 157,
+      "texts": 25,
+      "masks": 31,
+      "buttons": 40,
+      "devNodes": 9,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/RightPageShadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/LeftPageShadow"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Highlight/BgHint",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Press/BgHint",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Select/SelectedFrame/Shadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Select/SelectedFrame/FrameBg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Select/SelectedFrame/Outline",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame/Bg/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame/Bg/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/RightPageShadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame/Bg/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/LeftPageShadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineL",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineL/Outline",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/Text",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineR",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineR/Outline",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Bg/ScreenBg/ScreenFrame02/Gra",
+        "TarotBookBookletPage/Bg/ScreenBg/ScreenFrame02/Frame"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 19,
+      "layoutNodes": 91,
+      "layoutComponents": {
+        "GraphicRaycaster": 1,
+        "ContentSizeFitter": 1,
+        "LayoutElement": 64,
+        "HorizontalLayoutGroup": 19,
+        "VerticalLayoutGroup": 5,
+        "AspectRatioFitter": 1
+      },
+      "canvasGroups": 128,
+      "dumpActive": 362,
+      "hiddenByParent": 88
+    },
+    "bookletPage": {
+      "dumpNodes": 410,
+      "compiledNodes": 410,
+      "schemaMatch": true,
+      "active": 274,
+      "images": 157,
+      "texts": 25,
+      "masks": 31,
+      "buttons": 40,
+      "devNodes": 9,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/RightPageShadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/LeftPageShadow"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Highlight/BgHint",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Press/BgHint",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Select/SelectedFrame/Shadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Select/SelectedFrame/FrameBg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/BtnState/Select/SelectedFrame/Outline",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame/Bg/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame/Bg/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/RightPageShadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame/Bg/Shadow/Fill",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/LeftPageShadow",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0/Frame/Bg",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0/Frame/Bg/Pattern",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineL",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineL/Outline",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/Text",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineR",
+        "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineR/Outline",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/BtnState/Highlight/Glow",
+        "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/BtnState/Press/Glow",
+        "TarotBookBookletPage/Bg/ScreenBg/ScreenFrame02/Gra",
+        "TarotBookBookletPage/Bg/ScreenBg/ScreenFrame02/Frame"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 19,
+      "layoutNodes": 91,
+      "layoutComponents": {
+        "GraphicRaycaster": 1,
+        "ContentSizeFitter": 1,
+        "LayoutElement": 64,
+        "HorizontalLayoutGroup": 19,
+        "VerticalLayoutGroup": 5,
+        "AspectRatioFitter": 1
+      },
+      "canvasGroups": 128,
+      "dumpActive": 362,
+      "hiddenByParent": 88
+    },
+    "catalog": {
+      "dumpNodes": 457,
+      "compiledNodes": 457,
+      "schemaMatch": true,
+      "active": 285,
+      "images": 204,
+      "texts": 15,
+      "masks": 26,
+      "buttons": 13,
+      "devNodes": 1,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [],
+      "alphaZeroButActive": [
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/FrameGlow",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/DownloadHint/Mask/Arrow",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/DownloadHint/Mask/Arrow/Image",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/DownloadHint/Base",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/BtnGo/Frame/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/BtnGo/Frame/Highlight",
+        "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/Disable",
+        "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/BgHint",
+        "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/Highlight",
+        "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/Highlight/Outline",
+        "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/Highlight/Mas/Eff",
+        "TarotBookRealMainPage/Bg/ScreenBg/ScreenFrame02/Gra",
+        "TarotBookRealMainPage/Bg/ScreenBg/ScreenFrame02/Frame",
+        "TarotBookRealMainPage/Outside/Content/SwitchPanel/BtnSwitch/Root/Frame/BgHint",
+        "TarotBookRealMainPage/Outside/Content/SwitchPanel/BtnSwitch/Root/Frame/Highlight",
+        "TarotBookRealMainPage/Outside/RewardPanel/BtnReward/Root/Frame/BtnState/Highlight/Glow",
+        "TarotBookRealMainPage/Outside/RewardPanel/BtnReward/Root/Frame/BtnState/Press/Glow"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 14,
+      "layoutNodes": 68,
+      "layoutComponents": {
+        "GraphicRaycaster": 4,
+        "LayoutElement": 45,
+        "HorizontalLayoutGroup": 17,
+        "AspectRatioFitter": 1,
+        "ContentSizeFitter": 1
+      },
+      "canvasGroups": 117,
+      "dumpActive": 415,
+      "hiddenByParent": 130
+    },
+    "entrance": {
+      "dumpNodes": 342,
+      "compiledNodes": 342,
+      "schemaMatch": true,
+      "active": 198,
+      "images": 136,
+      "texts": 17,
+      "masks": 1,
+      "buttons": 18,
+      "devNodes": 2,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [],
+      "alphaZeroButActive": [
+        "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance1/Root/Frame/Btn/BtnState/Highlight/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance1/Root/Frame/Btn/BtnState/Press/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance2/Root/Frame/Btn/BtnState/Highlight/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance2/Root/Frame/Btn/BtnState/Press/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance3/Root/Frame/Btn/BtnState/Highlight/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance3/Root/Frame/Btn/BtnState/Press/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/RewardPanel/BtnReward/Root/Frame/BtnState/Highlight/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/RewardPanel/BtnReward/Root/Frame/BtnState/Press/Glow",
+        "TarotBookMainEntrancePage/Root/PanelContent/SwitchPanel/BtnSwitch/Root/Frame/BgHint",
+        "TarotBookMainEntrancePage/Root/PanelContent/SwitchPanel/BtnSwitch/Root/Frame/Highlight",
+        "TarotBookMainEntrancePage/Root/TopBarArea/AreaPanel/TopBtnList/BtnRuleTip_ResBar/Root/Frame/Disable",
+        "TarotBookMainEntrancePage/Root/TopBarArea/AreaPanel/TopBtnList/BtnRuleTip_ResBar/Root/Frame/BgHint",
+        "TarotBookMainEntrancePage/Root/TopBarArea/AreaPanel/TopBtnList/BtnRuleTip_ResBar/Root/Frame/Highlight",
+        "TarotBookMainEntrancePage/Root/TopBarArea/AreaPanel/TopBtnList/BtnRuleTip_ResBar/Root/Frame/Highlight/Outline"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 13,
+      "layoutNodes": 104,
+      "layoutComponents": {
+        "GraphicRaycaster": 1,
+        "LayoutElement": 68,
+        "HorizontalLayoutGroup": 29,
+        "VerticalLayoutGroup": 4,
+        "ContentSizeFitter": 2
+      },
+      "canvasGroups": 141,
+      "dumpActive": 298,
+      "hiddenByParent": 100
+    },
+    "mail": {
+      "dumpNodes": 118,
+      "compiledNodes": 118,
+      "schemaMatch": true,
+      "active": 99,
+      "images": 27,
+      "texts": 11,
+      "masks": 3,
+      "buttons": 2,
+      "devNodes": 3,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookMailDialog/Root/Contents/MailContent/ScrollView/Scrollbar/SlidingArea/Handle/Img",
+        "TarotBookMailDialog/Root/Contents/LeftTabArea/ScrollView/Scrollbar/SlidingArea/Handle/Img"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookMailDialog/Bg/ScreenBg/ScreenFrame02/Gra",
+        "TarotBookMailDialog/Bg/ScreenBg/ScreenFrame02/Frame",
+        "TarotBookMailDialog/Root/Contents/MailContent/BaseInfo/IconPanel/Frame/FrameWhite",
+        "TarotBookMailDialog/Root/Contents/LeftTabArea/Bg/Fill",
+        "TarotBookMailDialog/Root/Contents/LeftTabArea/Bg/Fill/Deco",
+        "TarotBookMailDialog/Root/Contents/LeftTabArea/Bg/FillWhite",
+        "TarotBookMailDialog/Root/Contents/LeftTabArea/ScrollView/Scrollbar/BgLine",
+        "TarotBookMailDialog/Root/Contents/LeftTabArea/ScrollView/Scrollbar/SlidingArea/Handle/Img"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 10,
+      "layoutNodes": 18,
+      "layoutComponents": {
+        "GraphicRaycaster": 2,
+        "AspectRatioFitter": 1,
+        "VerticalLayoutGroup": 1,
+        "LayoutElement": 6,
+        "ContentSizeFitter": 1,
+        "HorizontalLayoutGroup": 7
+      },
+      "canvasGroups": 28,
+      "dumpActive": 113,
+      "hiddenByParent": 14
+    },
+    "reward": {
+      "dumpNodes": 336,
+      "compiledNodes": 336,
+      "schemaMatch": true,
+      "active": 184,
+      "images": 131,
+      "texts": 39,
+      "masks": 12,
+      "buttons": 10,
+      "devNodes": 4,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/RightPanel/RewardPanel/RewardList/Scrollbar/SlidingArea/Handle/Img",
+        "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/DecoPanel/DecoItem/Center/Mask/Circle1",
+        "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/RightPanel/RewardPanel/RewardList/Scrollbar/SlidingArea/Handle/Img"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/AvatarlnfoPanel/AvatarInfo/NamePanel/RoleNameInfo/BtnTips/Root/Frame/BgHint",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/AvatarlnfoPanel/AvatarInfo/NamePanel/RoleNameInfo/BtnTips/Root/Frame/Highlight",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/AvatarlnfoPanel/AvatarInfo/NamePanel/RoleNameInfo/BtnTips/Root/Frame/Highlight/Outline",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/BtnGo/BtnState/Highlight/Shadow",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/BtnGo/BtnState/Highlight/Bg",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/BtnGo/BtnState/Highlight/Outline",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/BtnGo/BtnState/Press/Shadow",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/BtnGo/BtnState/Press/Bg",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/BtnGo/BtnState/Press/Outline",
+        "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/BtnGo/BtnState/Disable/Bg"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 25,
+      "layoutNodes": 103,
+      "layoutComponents": {
+        "GraphicRaycaster": 3,
+        "AspectRatioFitter": 1,
+        "VerticalLayoutGroup": 7,
+        "HorizontalLayoutGroup": 22,
+        "LayoutElement": 66,
+        "ContentSizeFitter": 4
+      },
+      "canvasGroups": 87,
+      "dumpActive": 296,
+      "hiddenByParent": 112
+    },
+    "star": {
+      "dumpNodes": 147,
+      "compiledNodes": 147,
+      "schemaMatch": true,
+      "active": 106,
+      "images": 67,
+      "texts": 6,
+      "masks": 1,
+      "buttons": 3,
+      "devNodes": 2,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookStarPanelPage/Root/SliderPanel/Slider/Line/Fill"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookStarPanelPage/Root/CursorContainer/CommonVirtualCursor/Root/Change",
+        "TarotBookStarPanelPage/Root/CursorContainer/CommonVirtualCursor/Root/Center/Img",
+        "TarotBookStarPanelPage/Root/HintPanel/Root/Frame/Bg1",
+        "TarotBookStarPanelPage/Root/HintPanel/Root/DescrText",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonPlus/Root/Frame/Disable",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonPlus/Root/Frame/BgHint",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonPlus/Root/Frame/Highlight",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonPlus/Root/Frame/Highlight/Outline",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonMinus/Root/Frame/Disable",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonMinus/Root/Frame/BgHint",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonMinus/Root/Frame/Highlight",
+        "TarotBookStarPanelPage/Root/SliderPanel/ButtonMinus/Root/Frame/Highlight/Outline",
+        "TarotBookStarPanelPage/Root/SliderPanel/Slider/Line/Handle/Circle/Effect/Outline/OutlineAdd",
+        "TarotBookStarPanelPage/Root/SliderPanel/Slider/Line/Handle/Circle/Effect/Outline/OutlineAdd2",
+        "TarotBookStarPanelPage/Root/SliderPanel/Slider/Line/Handle/Circle/Effect/Outline/OutlineAdd2/OutlineAdd2",
+        "TarotBookStarPanelPage/Root/SliderPanel/Slider/Line/Handle/Circle/Effect/Glow2",
+        "TarotBookStarPanelPage/Root/SliderPanel/Slider/Line/Handle/Circle/Effect/Glow3",
+        "TarotBookStarPanelPage/Bg/ScreenBg/ScreenFrame02/Gra",
+        "TarotBookStarPanelPage/Bg/ScreenBg/ScreenFrame02/Frame"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 5,
+      "layoutNodes": 22,
+      "layoutComponents": {
+        "GraphicRaycaster": 1,
+        "HorizontalLayoutGroup": 5,
+        "LayoutElement": 14,
+        "ContentSizeFitter": 1,
+        "AspectRatioFitter": 1
+      },
+      "canvasGroups": 52,
+      "dumpActive": 135,
+      "hiddenByParent": 29
+    },
+    "talk": {
+      "dumpNodes": 271,
+      "compiledNodes": 271,
+      "schemaMatch": true,
+      "active": 166,
+      "images": 119,
+      "texts": 12,
+      "masks": 19,
+      "buttons": 12,
+      "devNodes": 3,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/DialogueSelectPanel/ListPanel/Content/LeftTabArea/ScrollView/Scrollbar/SlidingArea/Handle/Img"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookMimiTalkPage/Root/PanelContent/BookPanel/BtnPanel/BtnReview/BtnState/Highlight/Outline",
+        "TarotBookMimiTalkPage/Root/PanelContent/BookPanel/BtnPanel/BtnReview/BtnState/Press/Outline",
+        "TarotBookMimiTalkPage/Root/PanelContent/BookPanel/BtnPanel/BtnReview/BtnState/Disable/Bg",
+        "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/BtnPanel/BtnList/BtnState/Highlight",
+        "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/BtnPanel/BtnList/BtnState/Press",
+        "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/BtnPanel/BtnList/BtnState/Disable"
+      ],
+      "offCanvas": [],
+      "emptyText": 0,
+      "localized": 11,
+      "layoutNodes": 58,
+      "layoutComponents": {
+        "GraphicRaycaster": 4,
+        "VerticalLayoutGroup": 1,
+        "LayoutElement": 34,
+        "ContentSizeFitter": 3,
+        "HorizontalLayoutGroup": 15,
+        "AspectRatioFitter": 1
+      },
+      "canvasGroups": 85,
+      "dumpActive": 252,
+      "hiddenByParent": 86
+    },
+    "wikiDialog": {
+      "dumpNodes": 246,
+      "compiledNodes": 246,
+      "schemaMatch": true,
+      "active": 153,
+      "images": 94,
+      "texts": 8,
+      "masks": 10,
+      "buttons": 10,
+      "devNodes": 4,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Normal",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Error",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Content/TitlePanel/TitleText/LineObject/LeftLine",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Content/TitlePanel/Line",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Content/ScrollView/Scrollbar/SlidingArea/Handle/Img"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Error",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/EffProgressBar/Outline",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/EffProgressBar/BarBgWhite",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/EffProgressBar/BarBgWhite/BarFill",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Bg/Fill/FillWhite",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/Frame/Checked/Fill",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/Frame/Checked/Fill/Glow",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/Frame/BgHint",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/TextPanel/TitleTextSelect",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Bg/DetailFrame/Fill/FillWhite"
+      ],
+      "offCanvas": [
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/Bg/LeftLine",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Normal",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Error"
+      ],
+      "emptyText": 0,
+      "localized": 7,
+      "layoutNodes": 22,
+      "layoutComponents": {
+        "GraphicRaycaster": 3,
+        "LayoutElement": 11,
+        "VerticalLayoutGroup": 2,
+        "HorizontalLayoutGroup": 5,
+        "ContentSizeFitter": 1
+      },
+      "canvasGroups": 42,
+      "dumpActive": 230,
+      "hiddenByParent": 77
+    },
+    "wikiError": {
+      "dumpNodes": 246,
+      "compiledNodes": 246,
+      "schemaMatch": true,
+      "active": 153,
+      "images": 94,
+      "texts": 8,
+      "masks": 10,
+      "buttons": 10,
+      "devNodes": 4,
+      "unresolvedImg": [],
+      "missingTexture": [],
+      "zeroSizeVisible": [
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Normal",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Error",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Content/TitlePanel/TitleText/LineObject/LeftLine",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Content/TitlePanel/Line",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Content/ScrollView/Scrollbar/SlidingArea/Handle/Img"
+      ],
+      "alphaZeroButActive": [
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Error",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/EffProgressBar/Outline",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/EffProgressBar/BarBgWhite",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/EffProgressBar/BarBgWhite/BarFill",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Bg/Fill/FillWhite",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/Frame/Checked/Fill",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/Frame/Checked/Fill/Glow",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/Frame/BgHint",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root/TextPanel/TitleTextSelect",
+        "TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Bg/DetailFrame/Fill/FillWhite"
+      ],
+      "offCanvas": [
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/Bg/LeftLine",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Normal",
+        "TarotBookWikiDialog/Root/Contents/Timeline/ProgressPanel/ProgressBar/FillArea/Fill/Error"
+      ],
+      "emptyText": 0,
+      "localized": 7,
+      "layoutNodes": 22,
+      "layoutComponents": {
+        "GraphicRaycaster": 3,
+        "LayoutElement": 11,
+        "VerticalLayoutGroup": 2,
+        "HorizontalLayoutGroup": 5,
+        "ContentSizeFitter": 1
+      },
+      "canvasGroups": 42,
+      "dumpActive": 230,
+      "hiddenByParent": 77
+    }
+  },
+  "components": {
+    "CanvasGroup": {
+      "nodes": 850,
+      "attrs": {
+        "type": {
+          "n": 850,
+          "values": {
+            "CanvasGroup": 850
+          }
+        },
+        "alpha": {
+          "n": 850,
+          "values": {
+            "0": 209,
+            "1": 547,
+            "0.2": 6,
+            "0.44": 2,
+            "0.05": 14,
+            "0.7": 3,
+            "0.1": 6,
+            "0.5": 6,
+            "0.73": 2,
+            "0.25": 8,
+            "0.4": 9,
+            "0.45": 4,
+            "0.29": 12,
+            "0.9": 4,
+            "0.54": 2,
+            "0.8": 1,
+            "0.3": 2,
+            "0.69": 4,
+            "0.13": 2,
+            "0.18": 1,
+            "0.08": 1,
+            "0.56": 1,
+            "0.06": 1,
+            "0.34": 1,
+            "0.26": 2
+          }
+        },
+        "interactable": {
+          "n": 850,
+          "values": {
+            "true": 495,
+            "false": 355
+          }
+        },
+        "blocksRaycasts": {
+          "n": 850,
+          "values": {
+            "true": 483,
+            "false": 367
+          }
+        },
+        "ignoreParentGroups": {
+          "n": 850,
+          "values": {
+            "false": 843,
+            "true": 7
+          }
+        }
+      }
+    },
+    "Layout": {
+      "nodes": 715,
+      "attrs": {
+        "type": {
+          "n": 715,
+          "values": {
+            "Layout": 715
+          }
+        },
+        "component": {
+          "n": 715,
+          "values": {
+            "GraphicRaycaster": 25,
+            "HorizontalLayoutGroup": 202,
+            "ContentSizeFitter": 35,
+            "LayoutElement": 405,
+            "VerticalLayoutGroup": 41,
+            "AspectRatioFitter": 7
+          }
+        },
+        "source": {
+          "n": 715,
+          "values": {}
+        },
+        "fields": {
+          "n": 715,
+          "values": {}
+        }
+      }
+    },
+    "Image": {
+      "nodes": 1186,
+      "attrs": {
+        "type": {
+          "n": 1186,
+          "values": {
+            "Image": 1186
+          }
+        },
+        "sprite": {
+          "n": 1186,
+          "values": {
+            "8007": 1,
+            "8008": 1,
+            "TarotBookBookDecoItem": 2,
+            "ComRectShadow@3x": 4,
+            "WhiteBgV2": 61,
+            "ComRoundCorner26R": 2,
+            "CommonTabUnderOutline4": 2,
+            "LockIconFHD": 4,
+            "IconGetMarkInvert": 2,
+            "ComCircleFrame32R@3x": 21,
+            "OutlineGlowCorner26R@3x": 2,
+            "IconSelectedArrowBg": 43,
+            "IconSelectedArrow": 43,
+            "ImgShadow": 2,
+            "WhiteBG": 71,
+            "Outline1px": 4,
+            "IconGlowStar@3x": 8,
+            "TarotBookBtnReplayIcon": 4,
+            "OutlineGlow7px39R@3x": 17,
+            "TarotBookBtnAutoShadow": 2,
+            "TarotBookBtnAutoBg": 6,
+            "OutlineSquare": 6,
+            "TarotBookBtnAutoIcon": 4,
+            "TarotBookBtnAutoIconGlow": 2,
+            "HalfOutlineGlow2px28R@3x": 16,
+            "TarotBookNextPageBtnBg": 8,
+            "TarotBookBtnPattern": 13,
+            "TarotBookBtnDecoPattern": 9,
+            "TarotBookBtnDecoIcon": 10,
+            "OutlineGlow7px39RLeft@3x": 8,
+            "TarotBookRealMainBg2": 6,
+            "UI_Noise_57": 6,
+            "GradualMini": 16,
+            "TarotBookMainScreenFrame": 12,
+            "DecoLine2px@3x": 8,
+            "TarotBookIcon": 10,
+            "LightGlow": 61,
+            "TBBtnCloseIcon": 5,
+            "ComCircleFrame3R@3x": 15,
+            "IconBtnBack": 8,
+            "UI_WhiteBG": 7,
+            "UI_ScanLine": 7,
+            "UI_HintLightLine_01": 1,
+            "ComCircleFrame12R": 22,
+            "PatternDot2px48": 3,
+            "TarotBookMainIconBook1": 1,
+            "TarotBookMainIconBook2": 1,
+            "TarotBookMainIconBook3": 1,
+            "TarotBookMainIconBook4": 1,
+            "TarotBookMainIconBook5": 1,
+            "TarotBookMainIconBook6": 1,
+            "OutlineGlow_02": 6,
+            "UI_Noise_70_Lines": 7,
+            "TarotBookMainSelectFrame": 6,
+            "TarotBookMainDecoRing": 2,
+            "TarotBookMainIconStar3": 1,
+            "TarotBookMainIconStar1": 1,
+            "TarotBookMainIconStar2": 1,
+            "TarotBookMainIconMem5": 1,
+            "TarotBookMainIconMem4": 1,
+            "TarotBookMainIconMem6": 1,
+            "TarotBookMainIconMem7": 1,
+            "TarotBookMainIconMem2": 1,
+            "TarotBookMainIconMem3": 1,
+            "PatternCrossLine2px84": 1,
+            "TarotBookMainIconPaper1": 1,
+            "TarotBookMainIconPaper4": 1,
+            "TarotBookMainIconPaper2": 1,
+            "TarotBookMainIconPaper3": 1,
+            "TarotBookMainDecoRect": 1,
+            "TarotBookMainIconWiki1": 1,
+            "TarotBookMainIconWiki2": 1,
+            "TarotBookMainIconMail1": 2,
+            "TarotBookMainIconMail2": 2,
+            "TarotBookMainIconMail3": 2,
+            "TarotBookMainIconMail4": 2,
+            "ComCircleFrame64R": 3,
+            "Outline128R@3x": 2,
+            "TarotBookMailHint": 1,
+            "ComCircleFrame36RFHD": 18,
+            "Outline2px36RFHD": 3,
+            "Outline4px40RFHD": 3,
+            "ComonBtnIconFrame": 3,
+            "IconShadowStar@3x": 4,
+            "UI_FrameGlow_03": 3,
+            "TarotBookIconCrystalMini": 1,
+            "ShadowOutline2px30R@3x": 11,
+            "Outline2px30RFHD": 6,
+            "ComCircleFrame30RFHD": 12,
+            "PattenComLine1px": 1,
+            "OutlineComGlow": 10,
+            "Outline4px34RFHD": 8,
+            "CommonTabIcon": 2,
+            "Outline4px101R@3x": 1,
+            "OutlineDot2px45R@3x": 4,
+            "WhiteBgSpacing": 5,
+            "CommonReward2": 2,
+            "HookIcon@3x": 2,
+            "TarotBookToastIcon": 4,
+            "GradualTalkBg": 1,
+            "ComRoundCorner25R": 4,
+            "TarotBookBtnEntranceBgT2": 2,
+            "TarotBookEntraIcon1": 1,
+            "LineGlowSliced": 6,
+            "TarotBookEntraIcon2": 1,
+            "TarotBookBtnEntranceBg": 1,
+            "TarotBookBtnEntranceIcon": 1,
+            "LightCom": 2,
+            "BtnTarotBookRewardBg": 1,
+            "TarotBookComHintPanelBg": 2,
+            "ComCircleFrame20RHD": 6,
+            "ComCircleFrame18RFHD": 11,
+            "Outline2px18RFHD": 7,
+            "IconInfo": 1,
+            "TarotBookMainIconMail": 1,
+            "TarotBookMailStarIcon": 1,
+            "TarotBookSubScreenFrame": 1,
+            "TarotBookRewardBg": 1,
+            "CommonBgPatternCross": 1,
+            "UI_Noise_10_Withmask.TGA": 2,
+            "Outline3px": 1,
+            "IconAttributeIce": 1,
+            "IconFind": 2,
+            "ComBtnInnerOutline@3x": 1,
+            "IconProfessionMageMiddle": 1,
+            "TarotBookBtnComDecoIcon2": 4,
+            "TarotBookBtnComDecoIcon1": 4,
+            "Outline4px36R@3x": 4,
+            "OutlineGlow7px@3x": 4,
+            "ComCircle22": 9,
+            "ComTriangleArrow": 12,
+            "ComCircleFrame25R": 8,
+            "IconExclaimationMark": 8,
+            "CircleGlow_06_Sliced": 1,
+            "UI_Glow_81": 1,
+            "UI_DecoArrow_05": 2,
+            "UI_Star_05": 1,
+            "ComCircle36R": 2,
+            "ComCircleFrame15R@3x": 3,
+            "IconTimerOutline@3x": 1,
+            "CurcorCircle": 1,
+            "CurcorArrow": 1,
+            "CurcorChange": 1,
+            "CurcorDot": 1,
+            "AddIcon@3x": 9,
+            "MinusIcon": 1,
+            "DMCircleGlow": 3,
+            "DMCircleOutGlow": 1,
+            "IconArrowTips": 1,
+            "TBEnergyHintBgPattern": 15,
+            "TarotBookMimiTalkDeco": 1,
+            "TarotBookReviewBtnBg": 2,
+            "Outline2px24RHD": 4,
+            "TarotBookReviewBtnIcon": 1,
+            "TarotBookMimiTalkPanelBg": 2,
+            "ComCircleFrame128R@3x": 4,
+            "TarotBookTalkTabFrame": 1,
+            "LineDot5PxH": 2,
+            "UI_Glow_06": 8,
+            "OutlineGlow_Gradient": 2,
+            "Outline4pxCorner@3x": 4,
+            "Outline2px@3x": 18,
+            "CircleGlow_01": 8,
+            "UI_Glow_05": 4,
+            "WarningPattern26H": 8,
+            "GradualLongLeft": 4,
+            "PattenCharrot": 2,
+            "WarningProgressHint": 2,
+            "DotLineGridPattern": 2,
+            "HollowGlowRect": 2,
+            "Outline2px12R": 2,
+            "IconLittleStar": 2,
+            "DecoLine2pxVertical@3x": 2,
+            "ComCircleFrame3R": 2
+          }
+        },
+        "spriteRect": {
+          "n": 1186,
+          "values": {}
+        },
+        "border": {
+          "n": 1186,
+          "values": {}
+        },
+        "texture": {
+          "n": 1186,
+          "values": {
+            "8007": 1,
+            "8008": 1,
+            "tarotbookbookdecoitem": 2,
+            "unlockiconfhd": 678,
+            "tarotbookbookletpage": 50,
+            "tarotbooknextpagebtnbg": 8,
+            "tarotbookbtnpattern": 13,
+            "tarotbookbtndecopattern": 9,
+            "tarotbookbtndecoicon": 10,
+            "tarotbookrealmainbg2": 6,
+            "ui_noise_57": 6,
+            "tarotbookmainscreenframe": 12,
+            "tarotbookicon": 10,
+            "tbbtncloseicon": 5,
+            "ui_whitebg": 7,
+            "ui_scanline": 7,
+            "ui_hintlightline_01": 1,
+            "patterndot2px48": 3,
+            "tarotbookrealmainpage": 51,
+            "outlineglow_02": 6,
+            "ui_noise_70_lines": 7,
+            "patterncrossline2px84": 1,
+            "ui_frameglow_03": 3,
+            "pattencomline1px": 1,
+            "commontabicon": 2,
+            "commonreward2": 2,
+            "tarotbooktoasticon": 4,
+            "btntarotbookrewardbg": 1,
+            "tarotbookcomhintpanelbg": 2,
+            "tarotbookmainiconmail": 1,
+            "tarotbookmailstaricon": 1,
+            "tarotbooksubscreenframe": 1,
+            "tarotbookrewardbg": 1,
+            "commonbgpatterncross": 1,
+            "ui_noise_10_withmask.tga": 2,
+            "iconattributeice": 1,
+            "iconprofessionmagemiddle": 1,
+            "tarotbookbtncomdecoicon2": 4,
+            "tarotbookbtncomdecoicon1": 4,
+            "comcircle22": 9,
+            "circleglow_06_sliced": 1,
+            "ui_glow_81": 1,
+            "tarotbookquestrewardpage": 7,
+            "ui_decoarrow_05": 2,
+            "ui_star_05": 1,
+            "comcircle36r": 2,
+            "curcorcircle": 1,
+            "curcorarrow": 1,
+            "curcorchange": 1,
+            "curcordot": 1,
+            "dmcircleglow": 3,
+            "dmcircleoutglow": 1,
+            "tarotbookmimitalkpage": 17,
+            "tbenergyhintbgpattern": 15,
+            "tarotbookmimitalkdeco": 1,
+            "tarotbookmimitalkpanelbg": 2,
+            "linedot5pxh": 2,
+            "ui_glow_06": 8,
+            "circleglow_01": 8,
+            "ui_glow_05": 4,
+            "warningpattern26h": 8,
+            "pattencharrot": 2,
+            "warningprogresshint": 2,
+            "dotlinegridpattern": 2
+          }
+        },
+        "textureSize": {
+          "n": 1186,
+          "values": {}
+        },
+        "imageType": {
+          "n": 1186,
+          "values": {
+            "Simple": 793,
+            "Sliced": 341,
+            "Tiled": 48,
+            "Filled": 4
+          }
+        },
+        "fillMethod": {
+          "n": 1186,
+          "values": {
+            "0": 5,
+            "4": 1181
+          }
+        },
+        "fillAmount": {
+          "n": 1186,
+          "values": {
+            "0": 1,
+            "1": 1177,
+            "0.445": 4,
+            "0.56": 1,
+            "0.422": 3
+          }
+        },
+        "preserveAspect": {
+          "n": 1186,
+          "values": {
+            "false": 1006,
+            "true": 180
+          }
+        },
+        "color": {
+          "n": 1186,
+          "values": {}
+        },
+        "material": {
+          "n": 1186,
+          "values": {
+            "": 1186
+          }
+        },
+        "raycast": {
+          "n": 1186,
+          "values": {
+            "true": 52,
+            "false": 1134
+          }
+        },
+        "source": {
+          "n": 1186,
+          "values": {}
+        }
+      }
+    },
+    "Mask": {
+      "nodes": 160,
+      "attrs": {
+        "type": {
+          "n": 160,
+          "values": {
+            "Mask": 160
+          }
+        },
+        "maskType": {
+          "n": 160,
+          "values": {
+            "SmoothMask": 75,
+            "RectMask2D": 59,
+            "Mask": 26
+          }
+        },
+        "smoothMaskType": {
+          "n": 75,
+          "values": {
+            "Texture": 63,
+            "Rectangle": 12
+          }
+        },
+        "smoothMaskTypeCode": {
+          "n": 75,
+          "values": {
+            "1": 63,
+            "2": 12
+          }
+        },
+        "radius": {
+          "n": 75,
+          "values": {
+            "0": 75
+          }
+        },
+        "reverseMask": {
+          "n": 75,
+          "values": {
+            "false": 68,
+            "true": 7
+          }
+        },
+        "showMaskGraphic": {
+          "n": 160,
+          "values": {
+            "true": 110,
+            "false": 50
+          }
+        },
+        "sprite": {
+          "n": 75,
+          "values": {
+            "TarotBookBookDecoItem": 2,
+            "TarotBookChartCataTabBg": 4,
+            "TarotBookNextPageBtnBg": 8,
+            "": 10,
+            "CircleSlice": 6,
+            "TarotBookIconWaitLight": 1,
+            "TarotBookIconWait": 1,
+            "ComCircle30": 2,
+            "GradualMini": 1,
+            "ComCircle36R": 8,
+            "ComCircleFrame36RFHD": 1,
+            "TarotBookMimiTalkPanelBg": 1,
+            "RoundCornerFrame": 2
+          }
+        },
+        "source": {
+          "n": 160,
+          "values": {}
+        }
+      }
+    },
+    "Button": {
+      "nodes": 72,
+      "attrs": {
+        "type": {
+          "n": 72,
+          "values": {
+            "Button": 72
+          }
+        },
+        "interactable": {
+          "n": 72,
+          "values": {
+            "true": 72
+          }
+        },
+        "source": {
+          "n": 72,
+          "values": {}
+        }
+      }
+    },
+    "Text": {
+      "nodes": 166,
+      "attrs": {
+        "type": {
+          "n": 166,
+          "values": {
+            "Text": 166
+          }
+        },
+        "text": {
+          "n": 166,
+          "values": {
+            "回到目录": 2,
+            "C a t a l o g u e": 2,
+            "DevUI_Page5": 6,
+            "DevUI_Page4": 2,
+            "DevUI_Page3": 2,
+            "DevUI_Page2": 2,
+            "DevUI_Page1": 2,
+            "DevUI_Page0": 2,
+            "本节完": 3,
+            "点击书页继续": 4,
+            "上一节": 6,
+            "Previous Section": 2,
+            "下一节": 2,
+            "Next Section": 2,
+            "Flip Page": 4,
+            "DevUI_CountText": 4,
+            "0000": 8,
+            "如我所书": 9,
+            "翁法罗斯英雄纪": 3,
+            "翁法罗斯英雄纪.exe": 1,
+            "逐火者的命路.exe": 1,
+            "迷迷.exe": 2,
+            "管理员批注.wav": 1,
+            "δ-me<ub>13</ub>.exe": 3,
+            "邮箱.exe": 2,
+            "前往查看": 1,
+            "DevUI_TipContent": 1,
+            "载入": 1,
+            "主界面": 1,
+            "翻开《如我所书》": 1,
+            "著者的菲仪": 3,
+            "神话之外": 2,
+            "逐火者的命路": 2,
+            "F l a m e   C h a s e r": 1,
+            "书写故事": 3,
+            "DevUI_Text": 4,
+            "W r i t e   S t o r y": 2,
+            "故事已落下句点": 1,
+            "载入「神话之外」": 1,
+            "规则说明": 1,
+            "test_1封邮件": 1,
+            "DevUI_MailTitle": 1,
+            "发件人": 1,
+            "DevUI_Name": 2,
+            "收件人": 1,
+            "点击空白处继续": 1,
+            "按下关闭": 1,
+            "详情": 1,
+            "巡猎": 1,
+            "前往星魂同调": 1,
+            "翻阅故事可获得": 1,
+            "「开拓者•记忆」的星魂×2": 1,
+            "DevUI_LockTip:": 2,
+            "00": 14,
+            "天": 3,
+            "时": 1,
+            "分钟": 3,
+            "秒": 3,
+            "可揽集逐火者": 1,
+            "/": 1,
+            "DevUI_HintText": 1,
+            "小时": 2,
+            "DevUI_00": 1,
+            "DevUI_TitleText": 7,
+            "回顾": 1,
+            "合上书本": 1,
+            "切换": 1,
+            "继续": 1,
+            "接触记录": 1,
+            "test_程序无响应…": 2,
+            "DevUI_TextContent": 2
+          }
+        },
+        "localizationKey": {
+          "n": 166,
+          "values": {
+            "": 36,
+            "DevUI_Page5": 6,
+            "DevUI_Page4": 2,
+            "DevUI_Page3": 2,
+            "DevUI_Page2": 2,
+            "DevUI_Page1": 2,
+            "DevUI_Page0": 2,
+            "DevUI_CountText": 4,
+            "UIText_TarotBook_Title": 7,
+            "UIText_AvatarSkinGoto": 1,
+            "DevUI_TipContent": 1,
+            "DevUI_Text": 4,
+            "DevUI_MailTitle": 1,
+            "DevUI_Name": 2,
+            "UIText_JoyStickClose": 1,
+            "UIText_Equipment_Detail": 1,
+            "AvatarBaseType_2": 1,
+            "DevUI_LockTip:": 2,
+            "TextmapInput_Slash": 1,
+            "DevUI_HintText": 1,
+            "DevUI_00": 1,
+            "DevUI_TitleText": 7,
+            "DevUI_TextContent": 2
+          }
+        },
+        "font": {
+          "n": 166,
+          "values": {
+            "RPG_CN": 166
+          }
+        },
+        "fontSize": {
+          "n": 166,
+          "values": {
+            "0": 8,
+            "6": 2,
+            "8": 6,
+            "16": 14,
+            "18": 40,
+            "20": 66,
+            "22": 1,
+            "24": 5,
+            "26": 1,
+            "32": 2,
+            "33": 5,
+            "36": 16
+          }
+        },
+        "color": {
+          "n": 166,
+          "values": {}
+        },
+        "alignment": {
+          "n": 166,
+          "values": {
+            "middleCenter": 56,
+            "upperLeft": 24,
+            "middleRight": 10,
+            "middleLeft": 69,
+            "lowerLeft": 4,
+            "lowerCenter": 2,
+            "lowerRight": 1
+          }
+        },
+        "lineSpacing": {
+          "n": 166,
+          "values": {
+            "1": 119,
+            "0.8": 13,
+            "0.9": 24,
+            "0.95": 2,
+            "0.85": 6,
+            "1.2": 2
+          }
+        },
+        "charSpacing": {
+          "n": 166,
+          "values": {
+            "0": 166
+          }
+        },
+        "textQuads": {
+          "n": 166,
+          "values": {}
+        },
+        "preferredSize": {
+          "n": 166,
+          "values": {}
+        },
+        "source": {
+          "n": 166,
+          "values": {}
+        }
+      }
+    },
+    "Spine": {
+      "nodes": 7,
+      "attrs": {
+        "type": {
+          "n": 7,
+          "values": {
+            "Spine": 7
+          }
+        },
+        "skeletonDataPathId": {
+          "n": 7,
+          "values": {
+            "8451025478121060839": 3,
+            "-348631082036145761": 3,
+            "2396551397568449043": 1
+          }
+        },
+        "source": {
+          "n": 7,
+          "values": {}
+        }
+      }
+    },
+    "Graphic": {
+      "nodes": 35,
+      "attrs": {
+        "type": {
+          "n": 35,
+          "values": {
+            "Graphic": 35
+          }
+        },
+        "sprite": {
+          "n": 35,
+          "values": {
+            "": 35
+          }
+        },
+        "spriteRect": {
+          "n": 35,
+          "values": {}
+        },
+        "border": {
+          "n": 35,
+          "values": {}
+        },
+        "texture": {
+          "n": 35,
+          "values": {
+            "": 35
+          }
+        },
+        "textureSize": {
+          "n": 35,
+          "values": {}
+        },
+        "imageType": {
+          "n": 35,
+          "values": {
+            "Simple": 29,
+            "Sliced": 6
+          }
+        },
+        "fillMethod": {
+          "n": 35,
+          "values": {
+            "4": 35
+          }
+        },
+        "fillAmount": {
+          "n": 35,
+          "values": {
+            "1": 35
+          }
+        },
+        "preserveAspect": {
+          "n": 35,
+          "values": {
+            "false": 29,
+            "true": 6
+          }
+        },
+        "color": {
+          "n": 35,
+          "values": {}
+        },
+        "material": {
+          "n": 35,
+          "values": {
+            "": 35
+          }
+        },
+        "raycast": {
+          "n": 35,
+          "values": {
+            "true": 2,
+            "false": 33
+          }
+        },
+        "source": {
+          "n": 35,
+          "values": {}
+        }
+      }
+    }
+  },
+  "assets": {
+    "sprites": 241,
+    "usedSprites": 235,
+    "unused": [
+      "CircleSlice",
+      "TarotBookIconWaitLight",
+      "TarotBookIconWait",
+      "TarotBookChartCataTabBg",
+      "TarotBookCollectRewardMask",
+      "TarotBookRewardAvatarMask"
+    ],
+    "missingFiles": [],
+    "duplicateByHash": [
+      {
+        "hash": "a0d2260d6aca715d",
+        "names": [
+          "UI_FrameGlow_03",
+          "UI_Glow_06"
+        ]
+      },
+      {
+        "hash": "84595179392c2754",
+        "names": [
+          "WhiteBG",
+          "UI_WhiteBG"
+        ]
+      },
+      {
+        "hash": "20bdfd04e286214d",
+        "names": [
+          "CircleGlow_01",
+          "CircleGlow_06_Sliced"
+        ]
+      }
+    ],
+    "spritePathIds": 236
+  },
+  "anim": {
+    "clips": 37,
+    "curves": 802,
+    "keyframes": 1841,
+    "perState": {
+      "bookletCover": {
+        "nodes": 410,
+        "clips": 3,
+        "curves": 72,
+        "resolved": 72,
+        "unboundClips": [],
+        "clipNames": [
+          "TarotBookBookletPage_FadeIn",
+          "TarotBookBookletPage_FadeIn3",
+          "TarotBookBookletPage_FadeOut"
+        ]
+      },
+      "bookletPage": {
+        "nodes": 410,
+        "clips": 3,
+        "curves": 72,
+        "resolved": 72,
+        "unboundClips": [],
+        "clipNames": [
+          "TarotBookBookletPage_FadeIn",
+          "TarotBookBookletPage_FadeIn3",
+          "TarotBookBookletPage_FadeOut"
+        ]
+      },
+      "catalog": {
+        "nodes": 457,
+        "clips": 14,
+        "curves": 535,
+        "resolved": 528,
+        "unboundClips": [],
+        "clipNames": [
+          "TarotBookBottomGoToHintFadeIn",
+          "TarotBookMailHintFadeIn",
+          "TarotBookRealMainFunctionDownloadHint",
+          "TarotBookRealMainFunctionSetupHint",
+          "TarotBookRealMainPageIcon_Loop1",
+          "TarotBookRealMainPageIcon_Loop3",
+          "TarotBookRealMainPageIcon_Loop4",
+          "TarotBookRealMainPage_FadeIn",
+          "TarotBookRealMainPage_FadeIn3",
+          "TarotBookRealMainPage_FadeIn_Error",
+          "TarotBookRealMainPage_FadeIn_FirstTime",
+          "TarotBookRealMainPage_FadeIn_Switch",
+          "TarotBookRealMainPage_FadeOut",
+          "TarotBookRealMainPage_FadeOutAll"
+        ]
+      },
+      "entrance": {
+        "nodes": 342,
+        "clips": 0,
+        "curves": 0,
+        "resolved": 0,
+        "unboundClips": [],
+        "clipNames": []
+      },
+      "mail": {
+        "nodes": 118,
+        "clips": 0,
+        "curves": 0,
+        "resolved": 0,
+        "unboundClips": [],
+        "clipNames": []
+      },
+      "reward": {
+        "nodes": 336,
+        "clips": 0,
+        "curves": 0,
+        "resolved": 0,
+        "unboundClips": [],
+        "clipNames": []
+      },
+      "star": {
+        "nodes": 147,
+        "clips": 2,
+        "curves": 37,
+        "resolved": 6,
+        "unboundClips": [],
+        "clipNames": [
+          "TarotBookStarPanelPage_FadeIn",
+          "TarotBookStarPanelPage_FadeOut"
+        ]
+      },
+      "talk": {
+        "nodes": 271,
+        "clips": 0,
+        "curves": 0,
+        "resolved": 0,
+        "unboundClips": [],
+        "clipNames": []
+      },
+      "wikiDialog": {
+        "nodes": 246,
+        "clips": 0,
+        "curves": 0,
+        "resolved": 0,
+        "unboundClips": [],
+        "clipNames": []
+      },
+      "wikiError": {
+        "nodes": 246,
+        "clips": 0,
+        "curves": 0,
+        "resolved": 0,
+        "unboundClips": [],
+        "clipNames": []
+      }
+    },
+    "evidence": {
+      "bookletCover": {
+        "clips": 3
+      },
+      "bookletPage": {
+        "clips": 3
+      },
+      "catalog": {
+        "clips": 14
+      },
+      "entrance": {
+        "clips": 0
+      },
+      "mail": {
+        "clips": 0
+      },
+      "reward": {
+        "clips": 0
+      },
+      "star": {
+        "clips": 2
+      },
+      "talk": {
+        "clips": 0
+      },
+      "wikiDialog": {
+        "clips": 0
+      },
+      "wikiError": {
+        "clips": 0
+      }
+    },
+    "unhosted": [
+      "Disabled",
+      "Highlighted",
+      "Normal",
+      "Pressed",
+      "Selected",
+      "TBBookletCatalogContent_FadeIn",
+      "TBBookletCatalogContent_FadeOut",
+      "TBBookletCoverPageContent_FadeIn",
+      "TBBookletCoverPageContent_FadeOut",
+      "TarotBookBookletBtn_FadeIn",
+      "TarotBookBookletPageRefresh_FadeIn",
+      "TarotBookBookletPageRefresh_FadeOut",
+      "TarotBookBookletTopBtn_FadeIn",
+      "TarotBookMailHintLoop",
+      "TarotBookRealMainPageIcon_Loop5",
+      "TarotBookRealMainPageIcon_Loop6",
+      "TarotBookSignLongPressNew",
+      "TarotBookStoryStarShow"
+    ]
+  },
+  "masks": {
+    "kinds": {
+      "sprite": 63,
+      "rect": 69,
+      "rect-round": 12
+    },
+    "types": {
+      "Texture": 63,
+      "RectMask2D": 59,
+      "Mask": 10,
+      "Rectangle": 12
+    },
+    "reversed": 7,
+    "textureSprites": {
+      "TarotBookBookDecoItem": 2,
+      "TarotBookChartCataTabBg": 4,
+      "TarotBookChartBookPaperBgLeft": 14,
+      "TarotBookChartBookPaperBg": 11,
+      "TarotBookNextPageBtnBg": 8,
+      "CircleSlice": 6,
+      "TarotBookIconWaitLight": 1,
+      "TarotBookIconWait": 1,
+      "ComCircle30": 2,
+      "GradualMini": 1,
+      "TarotBookRewardAvatarMask": 1,
+      "ComCircle36R": 8,
+      "TarotBookCollectRewardMask": 1,
+      "TarotBookCollectRewardNumbg": 1,
+      "ComCircleFrame36RFHD": 1,
+      "TarotBookMimiTalkPanelBg": 1
+    },
+    "unsupported": {
+      "ComCircle30": 2
+    }
+  },
+  "text": {
+    "textmapCount": 373708,
+    "textmapSchema": "textmap/1",
+    "keyedNodes": 130,
+    "keyedResolved": 0,
+    "unresolvedKeySamples": [
+      "bookletCover:UIText_TarotBook_StoryTemplatePage_ToCata",
+      "bookletCover:DevUI_Page5",
+      "bookletCover:DevUI_Page5",
+      "bookletCover:DevUI_Page5",
+      "bookletCover:DevUI_Page4",
+      "bookletCover:DevUI_Page3",
+      "bookletCover:DevUI_Page2",
+      "bookletCover:DevUI_Page1"
+    ],
+    "unkeyedVisible": 15,
+    "unkeyedSamples": [
+      "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/StatePanel/TextPanel/DecoText=C a t a l o g u e",
+      "bookletCover:TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/TextPanel/Text/DecoText=Previous Section",
+      "bookletCover:TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/TextPanel/Text/DecoText=Next Section",
+      "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/StatePanel/TextPanel/DecoText=C a t a l o g u e",
+      "bookletPage:TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/TextPanel/Text/DecoText=Previous Section",
+      "bookletPage:TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/TextPanel/Text/DecoText=Next Section",
+      "catalog:TarotBookRealMainPage/Bg/ScreenBg/BottomBar/TimeText=0000",
+      "entrance:TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance1/Root/TextPanel/TextPanel/DecoText=S a g a   o f   H e ",
+      "entrance:TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance2/Root/TextPanel/TextPanel/DecoText=F l a m e   C h a s ",
+      "entrance:TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance3/Root/TextPanel/MainText/DecoText=W r i t e   S t o r "
+    ]
+  },
+  "gaps": [
+    {
+      "level": "GAP",
+      "area": "renderer",
+      "detail": "img.raycast：无命中测试，点击层未实现（raycast=true 52 处）"
+    },
+    {
+      "level": "GAP",
+      "area": "renderer",
+      "detail": "hit：124 处可点区域未接事件（hit 节点 124 个）"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "renderer",
+      "detail": "img.material：dump 中 361 处 material 全空，无材质/模糊数据"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "renderer",
+      "detail": "text.key：本地化键无 hash 映射，正文拿不到"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "renderer",
+      "detail": "Spine 组件 7 个节点没有渲染分支（build_layout 无 Spine 分支，节点被静默丢弃）：bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge / bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge / bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge / bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge / talk:TarotBookMimiTalkPage/Root/PanelContent/BookPanel/Frame/PageFrame/Right/SpinePge / talk:TarotBookMimiTalkPage/Root/PanelContent/BookPanel/Frame/PageFrame/Left/SpinePge …共 7 处"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "renderer",
+      "detail": "Graphic 组件 35 个节点没有渲染分支（build_layout 无 Graphic 分支，节点被静默丢弃）：bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro / bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7 / bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6 / bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5 / bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page4 / bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page3 …共 35 处"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "bookletCover TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/HintPanel/Text alpha=0.902 text=\"点击书页继续\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "bookletPage TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/HintPanel/Text alpha=0.902 text=\"点击书页继续\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "catalog TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/TextPanel/HintText alpha=1 text=\"DevUI_TipCon\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "catalog TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/IconPanel/Icon alpha=1 TarotBookIconCrystalMini 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "catalog TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/FrameBg/Fill1 alpha=1 ComCircleFrame30RFHD 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "catalog TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/FrameBg/Fill2 alpha=1 ComCircleFrame30RFHD 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "catalog TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/FrameBg/Fill2/Mask/Pattern alpha=1 PattenComLine1px 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "catalog TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/TextPanel/Text alpha=1 text=\"载入\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "mail TarotBookMailDialog/Root/AutoMode/BtnFulScreen/BottomHintPanel/Text alpha=0.902 text=\"点击空白处继续\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/HintText alpha=1 text=\"翻阅故事可获得\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/RankPanel/Frame/Deco/Left alpha=0.9804 TarotBookComToastStarDeco 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/RankPanel/Frame/Deco/Right alpha=0.9804 TarotBookComToastStarDeco 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/RankPanel/ItemName alpha=1 text=\"「开拓者•记忆」的星魂×\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/FrameBg/Center alpha=1 TarotBookCollectRewardNumbg 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/NumPanel/Num1 alpha=1 text=\"00\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/NumPanel/Slash alpha=1 text=\"/\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/NumPanel/Num2 alpha=1 text=\"00\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "reward TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/HintText alpha=1 text=\"DevUI_HintTe\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "talk TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/TalkPanel/HintPanel/Frame/Bg alpha=1 ComCircle22 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "talk TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/TalkPanel/HintPanel/HintText alpha=1 text=\"继续\" 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "guide",
+      "detail": "talk TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/TalkPanel/HintPanel/Arrow alpha=1 TarotBookMimiTalkPanelHintArrow 常显（语义上是交互后才出现）"
+    },
+    {
+      "level": "NOTE",
+      "area": "asset",
+      "detail": "重复贴图 UI_FrameGlow_03 = UI_Glow_06（同 sha256 前缀 a0d2260d6aca715d）"
+    },
+    {
+      "level": "NOTE",
+      "area": "asset",
+      "detail": "重复贴图 WhiteBG = UI_WhiteBG（同 sha256 前缀 84595179392c2754）"
+    },
+    {
+      "level": "NOTE",
+      "area": "asset",
+      "detail": "重复贴图 CircleGlow_01 = CircleGlow_06_Sliced（同 sha256 前缀 20bdfd04e286214d）"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "entrance 无任何绑定动画"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "mail 无任何绑定动画"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "reward 无任何绑定动画"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "talk 无任何绑定动画"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "wikiDialog 无任何绑定动画"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "wikiError 无任何绑定动画"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "entrance：bindings 中 0 个 clip；全库 37 个 clip 只落在 bookletCover(3) / bookletPage(3) / catalog(14) / star(2) —— 该 prefab 没有动画源"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "mail：bindings 中 0 个 clip；全库 37 个 clip 只落在 bookletCover(3) / bookletPage(3) / catalog(14) / star(2) —— 该 prefab 没有动画源"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "reward：bindings 中 0 个 clip；全库 37 个 clip 只落在 bookletCover(3) / bookletPage(3) / catalog(14) / star(2) —— 该 prefab 没有动画源"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "talk：bindings 中 0 个 clip；全库 37 个 clip 只落在 bookletCover(3) / bookletPage(3) / catalog(14) / star(2) —— 该 prefab 没有动画源"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "wikiDialog：bindings 中 0 个 clip；全库 37 个 clip 只落在 bookletCover(3) / bookletPage(3) / catalog(14) / star(2) —— 该 prefab 没有动画源"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "anim",
+      "detail": "wikiError：bindings 中 0 个 clip；全库 37 个 clip 只落在 bookletCover(3) / bookletPage(3) / catalog(14) / star(2) —— 该 prefab 没有动画源"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip Disabled 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip Highlighted 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip Normal 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip Pressed 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip Selected 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TBBookletCatalogContent_FadeIn 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TBBookletCatalogContent_FadeOut 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TBBookletCoverPageContent_FadeIn 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TBBookletCoverPageContent_FadeOut 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookBookletBtn_FadeIn 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookBookletPageRefresh_FadeIn 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookBookletPageRefresh_FadeOut 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookBookletTopBtn_FadeIn 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookMailHintLoop 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookRealMainPageIcon_Loop5 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookRealMainPageIcon_Loop6 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookSignLongPressNew 无任何状态引用"
+    },
+    {
+      "level": "NOTE",
+      "area": "anim",
+      "detail": "clip TarotBookStoryStarShow 无任何状态引用"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "mask",
+      "detail": "遮罩贴图 ComCircle30 未登记（catalog/TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/FrameBg/Fill2/Mask）"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "mask",
+      "detail": "遮罩贴图 ComCircle30 未登记（catalog/TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/Highlight/Mas）"
+    },
+    {
+      "level": "BLOCKED",
+      "area": "text",
+      "detail": "本地化键 130 个全部无法解析：_textmap 以数字 hash 为键，dump 只有名字键（示例 bookletCover:UIText_TarotBook_StoryTemplatePage_ToCata / bookletCover:DevUI_Page5 / bookletCover:DevUI_Page5）"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/js/effects.js 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/js/fx.js 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/js/glitch.js 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/js/save.js 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/js/spine.js 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/js/spine_render.js 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/css/app.css 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/css/booklet.css 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/css/booklet3d.css 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/css/clips.css 未被入口引用"
+    },
+    {
+      "level": "DEAD",
+      "area": "file",
+      "detail": "app/css/spine.css 未被入口引用"
+    }
+  ],
+  "matrix": [
+    {
+      "field": "img.src",
+      "verdict": "consumed",
+      "note": "background-image 来源",
+      "evidence": "",
+      "consumers": [
+        "fx.js",
+        "image.js",
+        "input.js",
+        "spine_render.js"
+      ]
+    },
+    {
+      "field": "img.file",
+      "verdict": "consumed",
+      "note": "loader 映射到 app/assets",
+      "evidence": "",
+      "consumers": [
+        "fx.js",
+        "loader.js",
+        "spine_render.js"
+      ]
+    },
+    {
+      "field": "img.mode",
+      "verdict": "consumed",
+      "note": "aspect 分档：stretch/keep/slice/tile，Tiled 用 border-image-repeat:round",
+      "evidence": "Tiled 48 处",
+      "consumers": []
+    },
+    {
+      "field": "img.fill",
+      "verdict": "consumed",
+      "note": "clip-path 按方向裁切",
+      "evidence": "",
+      "consumers": [
+        "image.js"
+      ]
+    },
+    {
+      "field": "img.fillAmount",
+      "verdict": "consumed",
+      "note": "同上",
+      "evidence": "",
+      "consumers": [
+        "image.js"
+      ]
+    },
+    {
+      "field": "img.slice",
+      "verdict": "consumed",
+      "note": "border-image",
+      "evidence": "",
+      "consumers": [
+        "image.js",
+        "input.js",
+        "spine_render.js"
+      ]
+    },
+    {
+      "field": "img.size",
+      "verdict": "consumed",
+      "note": "动画写宽高",
+      "evidence": "",
+      "consumers": [
+        "anim.js",
+        "spine.js",
+        "text.js"
+      ]
+    },
+    {
+      "field": "img.color",
+      "verdict": "consumed",
+      "note": "background-color + multiply",
+      "evidence": "",
+      "consumers": [
+        "anim.js",
+        "image.js",
+        "input.js",
+        "render.js",
+        "text.js"
+      ]
+    },
+    {
+      "field": "img.colorAlpha",
+      "verdict": "baked",
+      "note": "build_layout 已乘进 node.alpha",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "img.aspect",
+      "verdict": "consumed",
+      "note": "preserveAspect / border-image",
+      "evidence": "",
+      "consumers": [
+        "image.js"
+      ]
+    },
+    {
+      "field": "img.raycast",
+      "verdict": "gap",
+      "note": "无命中测试，点击层未实现",
+      "evidence": "raycast=true 52 处",
+      "consumers": []
+    },
+    {
+      "field": "img.material",
+      "verdict": "blocked",
+      "note": "dump 中 361 处 material 全空，无材质/模糊数据",
+      "evidence": "",
+      "consumers": [
+        "effects.js",
+        "fx.js"
+      ]
+    },
+    {
+      "field": "text.raw",
+      "verdict": "consumed",
+      "note": "innerText",
+      "evidence": "",
+      "consumers": [
+        "text.js"
+      ]
+    },
+    {
+      "field": "text.key",
+      "verdict": "blocked",
+      "note": "本地化键无 hash 映射，正文拿不到",
+      "evidence": "带 key 的 Text 130 个",
+      "consumers": [
+        "router.js"
+      ]
+    },
+    {
+      "field": "text.font",
+      "verdict": "consumed",
+      "note": "@font-face",
+      "evidence": "",
+      "consumers": [
+        "text.js"
+      ]
+    },
+    {
+      "field": "text.size",
+      "verdict": "consumed",
+      "note": "font-size",
+      "evidence": "",
+      "consumers": [
+        "anim.js",
+        "spine.js",
+        "text.js"
+      ]
+    },
+    {
+      "field": "text.color",
+      "verdict": "consumed",
+      "note": "color + alpha",
+      "evidence": "",
+      "consumers": [
+        "anim.js",
+        "image.js",
+        "input.js",
+        "render.js",
+        "text.js"
+      ]
+    },
+    {
+      "field": "text.align",
+      "verdict": "consumed",
+      "note": "flex 对齐",
+      "evidence": "",
+      "consumers": [
+        "text.js"
+      ]
+    },
+    {
+      "field": "text.lineSpacing",
+      "verdict": "consumed",
+      "note": "line-height",
+      "evidence": "",
+      "consumers": [
+        "text.js"
+      ]
+    },
+    {
+      "field": "text.charSpacing",
+      "verdict": "consumed",
+      "note": "letter-spacing",
+      "evidence": "",
+      "consumers": [
+        "text.js"
+      ]
+    },
+    {
+      "field": "text.preferred",
+      "verdict": "baked",
+      "note": "dump 已给最终盒，无需再排",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "text.quads",
+      "verdict": "consumed",
+      "note": "逐字盒（供字形对齐）",
+      "evidence": "",
+      "consumers": [
+        "text.js"
+      ]
+    },
+    {
+      "field": "mask",
+      "verdict": "consumed",
+      "note": "rect / sprite 分支",
+      "evidence": "",
+      "consumers": [
+        "mask.js",
+        "render.js"
+      ]
+    },
+    {
+      "field": "maskKind",
+      "verdict": "baked",
+      "note": "与 mask 同义（编译期归一）",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "maskType",
+      "verdict": "consumed",
+      "note": "经 smoothMask.type 读取",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "maskRadius",
+      "verdict": "baked",
+      "note": "全部为 0，无圆角遮罩",
+      "evidence": "radius>0 0 处",
+      "consumers": []
+    },
+    {
+      "field": "maskSprite",
+      "verdict": "consumed",
+      "note": "纹理遮罩",
+      "evidence": "",
+      "consumers": [
+        "mask.js"
+      ]
+    },
+    {
+      "field": "maskShow",
+      "verdict": "baked",
+      "note": "showMaskGraphic=false 的节点 alpha 均为 0",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "reverseMask",
+      "verdict": "consumed",
+      "note": "evenodd 挖洞",
+      "evidence": "",
+      "consumers": [
+        "mask.js"
+      ]
+    },
+    {
+      "field": "smoothMask",
+      "verdict": "consumed",
+      "note": "纹理遮罩半径/反向",
+      "evidence": "",
+      "consumers": [
+        "mask.js"
+      ]
+    },
+    {
+      "field": "layout",
+      "verdict": "baked",
+      "note": "dump 已给 layout 结果盒，无运行时重排需求",
+      "evidence": "",
+      "consumers": [
+        "main.js"
+      ]
+    },
+    {
+      "field": "layout.component",
+      "verdict": "baked",
+      "note": "同上",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "layout.fields",
+      "verdict": "baked",
+      "note": "同上",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "hit",
+      "verdict": "gap",
+      "note": "124 处可点区域未接事件",
+      "evidence": "hit 节点 124 个",
+      "consumers": [
+        "fsm.js",
+        "render.js"
+      ]
+    },
+    {
+      "field": "alpha",
+      "verdict": "consumed",
+      "note": "opacity",
+      "evidence": "",
+      "consumers": [
+        "input.js",
+        "render.js"
+      ]
+    },
+    {
+      "field": "selfAlpha",
+      "verdict": "baked",
+      "note": "与 alpha 的差仅来自父链",
+      "evidence": "",
+      "consumers": []
+    },
+    {
+      "field": "rot",
+      "verdict": "consumed",
+      "note": "rotate 取负",
+      "evidence": "",
+      "consumers": [
+        "render.js"
+      ]
+    },
+    {
+      "field": "scale",
+      "verdict": "consumed",
+      "note": "scale",
+      "evidence": "",
+      "consumers": [
+        "fx.js",
+        "render.js",
+        "spine_render.js",
+        "stage.js"
+      ]
+    },
+    {
+      "field": "pivot",
+      "verdict": "consumed",
+      "note": "transform-origin",
+      "evidence": "",
+      "consumers": [
+        "render.js",
+        "spine_render.js"
+      ]
+    },
+    {
+      "field": "clip",
+      "verdict": "baked",
+      "note": "全部为空数组",
+      "evidence": "",
+      "consumers": [
+        "spine_render.js"
+      ]
+    },
+    {
+      "field": "order",
+      "verdict": "consumed",
+      "note": "z-index",
+      "evidence": "",
+      "consumers": [
+        "render.js"
+      ]
+    }
+  ],
+  "componentCoverage": {
+    "CanvasGroup": {
+      "nodes": 850,
+      "status": "render"
+    },
+    "Layout": {
+      "nodes": 715,
+      "status": "render"
+    },
+    "Image": {
+      "nodes": 1186,
+      "status": "render"
+    },
+    "Mask": {
+      "nodes": 160,
+      "status": "render"
+    },
+    "Button": {
+      "nodes": 72,
+      "status": "render"
+    },
+    "Text": {
+      "nodes": 166,
+      "status": "render"
+    },
+    "Spine": {
+      "nodes": 7,
+      "status": "blocked",
+      "paths": [
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
+        "talk:TarotBookMimiTalkPage/Root/PanelContent/BookPanel/Frame/PageFrame/Right/SpinePge",
+        "talk:TarotBookMimiTalkPage/Root/PanelContent/BookPanel/Frame/PageFrame/Left/SpinePge",
+        "talk:TarotBookMimiTalkPage/Root/PanelContent/BookPanel/Frame/MimiDeco/Fill/Spine"
+      ]
+    },
+    "Graphic": {
+      "nodes": 35,
+      "status": "blocked",
+      "paths": [
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page4",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page3",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/NextPageClip",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/TurnPageClip",
+        "bookletCover:TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Root/Frame/Bg/InnerOutline",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page4",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page3",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/NextPageClip",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/TurnPageClip",
+        "bookletPage:TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Root/Frame/Bg/InnerOutline",
+        "mail:TarotBookMailDialog/Root/Contents/LeftTabArea/Bg/ScanEff",
+        "wikiDialog:TarotBookWikiDialog/Bg/Scanline/Line_1",
+        "wikiDialog:TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Bg/Scanline",
+        "wikiDialog:TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Bg/BgGlow",
+        "wikiDialog:TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Bg/DetailFrame/Scanline",
+        "wikiDialog:TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Bg/BgGlow",
+        "wikiError:TarotBookWikiDialog/Bg/Scanline/Line_1",
+        "wikiError:TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Bg/Scanline",
+        "wikiError:TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Bg/BgGlow",
+        "wikiError:TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Bg/DetailFrame/Scanline",
+        "wikiError:TarotBookWikiDialog/Root/Contents/DetailPanel/RightPanel/Bg/BgGlow"
+      ]
+    }
+  },
+  "guideLayer": [
+    {
+      "state": "bookletCover",
+      "path": "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/HintPanel/Text",
+      "alpha": 0.902,
+      "img": null,
+      "text": "点击书页继续"
+    },
+    {
+      "state": "bookletPage",
+      "path": "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/HintPanel/Text",
+      "alpha": 0.902,
+      "img": null,
+      "text": "点击书页继续"
+    },
+    {
+      "state": "catalog",
+      "path": "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/TextPanel/HintText",
+      "alpha": 1,
+      "img": null,
+      "text": "DevUI_TipContent"
+    },
+    {
+      "state": "catalog",
+      "path": "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/IconPanel/Icon",
+      "alpha": 1,
+      "img": "TarotBookIconCrystalMini",
+      "text": null
+    },
+    {
+      "state": "catalog",
+      "path": "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/FrameBg/Fill1",
+      "alpha": 1,
+      "img": "ComCircleFrame30RFHD",
+      "text": null
+    },
+    {
+      "state": "catalog",
+      "path": "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/FrameBg/Fill2",
+      "alpha": 1,
+      "img": "ComCircleFrame30RFHD",
+      "text": null
+    },
+    {
+      "state": "catalog",
+      "path": "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Frame/FrameBg/Fill2/Mask/Pattern",
+      "alpha": 1,
+      "img": "PattenComLine1px",
+      "text": null
+    },
+    {
+      "state": "catalog",
+      "path": "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/TextPanel/Text",
+      "alpha": 1,
+      "img": null,
+      "text": "载入"
+    },
+    {
+      "state": "mail",
+      "path": "TarotBookMailDialog/Root/AutoMode/BtnFulScreen/BottomHintPanel/Text",
+      "alpha": 0.902,
+      "img": null,
+      "text": "点击空白处继续"
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/HintText",
+      "alpha": 1,
+      "img": null,
+      "text": "翻阅故事可获得"
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/RankPanel/Frame/Deco/Left",
+      "alpha": 0.9804,
+      "img": "TarotBookComToastStarDeco",
+      "text": null
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/RankPanel/Frame/Deco/Right",
+      "alpha": 0.9804,
+      "img": "TarotBookComToastStarDeco",
+      "text": null
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/ReadRewardPanel/LeftPanel/BtnPanel/HintPanel/RankPanel/ItemName",
+      "alpha": 1,
+      "img": null,
+      "text": "「开拓者•记忆」的星魂×2"
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/FrameBg/Center",
+      "alpha": 1,
+      "img": "TarotBookCollectRewardNumbg",
+      "text": null
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/NumPanel/Num1",
+      "alpha": 1,
+      "img": null,
+      "text": "00"
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/NumPanel/Slash",
+      "alpha": 1,
+      "img": null,
+      "text": "/"
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/RankPanel/NumPanel/Num2",
+      "alpha": 1,
+      "img": null,
+      "text": "00"
+    },
+    {
+      "state": "reward",
+      "path": "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/HintText",
+      "alpha": 1,
+      "img": null,
+      "text": "DevUI_HintText"
+    },
+    {
+      "state": "talk",
+      "path": "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/TalkPanel/HintPanel/Frame/Bg",
+      "alpha": 1,
+      "img": "ComCircle22",
+      "text": null
+    },
+    {
+      "state": "talk",
+      "path": "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/TalkPanel/HintPanel/HintText",
+      "alpha": 1,
+      "img": null,
+      "text": "继续"
+    },
+    {
+      "state": "talk",
+      "path": "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/TalkPanel/HintPanel/Arrow",
+      "alpha": 1,
+      "img": "TarotBookMimiTalkPanelHintArrow",
+      "text": null
+    }
+  ],
+  "files": {
+    "entry": "app/index.html",
+    "importedCount": 19,
+    "deadJs": [
+      "effects.js",
+      "fx.js",
+      "glitch.js",
+      "save.js",
+      "spine.js",
+      "spine_render.js"
+    ],
+    "deadCss": [
+      "app.css",
+      "booklet.css",
+      "booklet3d.css",
+      "clips.css",
+      "spine.css"
+    ],
+    "deadData": [
+      "data/fx_bindings.json",
+      "data/materials.json",
+      "data/missing.json",
+      "data/spine.json",
+      "data/unbound.json",
+      "data/unmapped.json"
+    ],
+    "dataFiles": [
+      "data/assets.json",
+      "data/fx_bindings.json",
+      "data/manifest.json",
+      "data/materials.json",
+      "data/missing.json",
+      "data/spine.json",
+      "data/unbound.json",
+      "data/unmapped.json"
+    ]
+  },
+  "counts": {
+    "GAP": 2,
+    "BLOCKED": 19,
+    "NOTE": 42,
+    "DEAD": 11
+  }
+}

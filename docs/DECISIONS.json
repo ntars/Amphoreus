@@ -20,6 +20,104 @@
       "title": "M1 证据不足时标记 BLOCKED",
       "impact": "10 个 P0 状态未全部达到手册 7.7 前，不进入 M3/M4，不宣称完成。",
       "status": "accepted"
+    },
+    {
+      "id": "D004",
+      "date": "2026-11-29",
+      "title": "命中层用子树并集的 hitplane，不改节点几何",
+      "impact": "Button 在 dump 里常是 0×0 容器，真实可点区域是图标子树。为每个 hit 节点追加一张透明命中面（z-index=order+0.5，带 data-hit-for），节点自身几何仍与 dump AABB 一致，几何门禁不需要豁免。",
+      "status": "accepted"
+    },
+    {
+      "id": "D005",
+      "date": "2026-11-29",
+      "title": "bookletPage 的 click:term / click:mimi 用 catalog 入口替代",
+      "impact": "源 prefab 的 booklet 页面没有 Wiki/Mimi 按钮，13.1 的这两条边在 DOM 上不可达；改由 catalog 的 BtnWiki / BtnMem 进入，fsm.js 注释登记，verify_states 主链按可达路径验证。",
+      "status": "accepted"
+    },
+    {
+      "id": "D006",
+      "date": "2026-11-29",
+      "title": "perf 的 fps 按手册 22.2 用 3 秒平均帧率",
+      "impact": "原实现用 1000/p95 冒充 fps，把 60fps 报成 57 并触发假红。改为平均帧率并补 p95≤20ms 判据，不放宽任何基线。",
+      "status": "accepted"
+    },
+    {
+      "id": "D007",
+      "date": "2026-11-29",
+      "title": "SkeletonGraphic 进入编译态，由 Canvas 2D 网格渲染",
+      "impact": "build_layout 记录 skeletonDataPathId 与源布局元数据（layoutScaleMode/referenceSize/referenceScale），main.js 挂载 spine_render.mountSpine；9/10 态共 11 个 Spine 节点可画，talk 的 MimiDeco 缺 .skel 数据登记为已知缺口。",
+      "status": "accepted"
+    },
+    {
+      "id": "D008",
+      "date": "2026-11-29",
+      "title": "supportRoots 不进入编译态（prefab 模板，无实例坐标）",
+      "impact": "catalog 的 7 个 MainIcon* 共用同一 AABB，reward 的 InfoItem 是模板尺寸；按手册 9.3 不编造坐标。渲染覆盖门禁只核对主树，support 数量单列说明。",
+      "status": "accepted"
+    },
+    {
+      "id": "D009",
+      "date": "2026-11-29",
+      "title": "无 sprite 的 Graphic 按顶点色画纯色矩形",
+      "impact": "wiki 的 Scanline/BgGlow、mail 的 ScanEff 等 85 个 Graphic 组件此前完全不渲染；现由 image.js 走 background-color 分支，颜色与 alpha 均来自 dump，不猜。",
+      "status": "accepted"
+    },
+    {
+      "id": "D010",
+      "date": "2026-11-29",
+      "title": "静置 alpha 从官方 FadeIn 曲线还原，不信任单点采样",
+      "impact": "dump 在 FadeIn t<0.1 采样，bookletPage 的 PagePanel/PageFrame CanvasGroup.alpha 被写成 0，整本书不可见。build_layout 读 app/data/anim/clips/*FadeIn*.json 的 m_Alpha 曲线，取 duration/2 处线性插值作为静置值（同 path 取 max），仅当大于采样值时覆盖，并在节点上留 alphaRest 标记。依据：TarotBookBookletPage_FadeIn 关键帧 t=0.1→0 / t=0.1167→1 / t=2.85→1 / t=3.5→0。",
+      "status": "accepted"
+    },
+    {
+      "id": "D011",
+      "date": "2026-11-29",
+      "title": "RevertMask（反相遮罩）不参与裁剪",
+      "impact": "Bg/ScreenBg/RevertMask 覆盖 1651x929，把 BgRoot/PictureBg 的 1922x1081 背景按 evenodd 挖成只剩边框，全屏黑底。实机屏幕内外都是星空（屏内像素 (83,87,148)、屏外 (38,44,56)），贴图中心 alpha=255 全不透明，说明反相语义在静态路径无法还原；mask.js 对 reverseMask 直接 continue，holes 代码保留但不再走这条分支。",
+      "status": "accepted"
+    },
+    {
+      "id": "D012",
+      "date": "2026-11-29",
+      "title": "根级层序用 ROOT_LAYER 表，不用 sibling DFS 顺序",
+      "impact": "prefab sibling 顺序是 UIFrame/BgBlock/Root/Bg/Outside，DFS 赋 order 后 Bg 的 order 大于 PagePanel，星空盖住书页。build_layout 引入 ROOT_LAYER=['BgBlock','Bg','UIFrame','Root','Outside']，根级子节点按表取 layer（1 起），其余继承父 layer；render.js 的 z-index 用 layer*100000+order。",
+      "status": "accepted"
+    },
+    {
+      "id": "D013",
+      "date": "2026-11-29",
+      "title": "dump 的 stage.aabb 是 Unity 坐标，编译与门禁都要翻 Y",
+      "impact": "aabb 原点在左下、Y 向上。铁证：Outside/BtnClose aabb=[1820,944,1920,1044]，直接当 CSS 落到右下角，实机在右上角；FunctionPanel aabb t=78.5 与实机底部按钮相反。build_layout 用 screen.h - aabb[3] 翻成 CSS 顶部；verify_geometry 的期望值同步翻转。此前门禁是自证（浏览器 rect 来自未翻转 box），镜像 bug 被掩盖。",
+      "status": "accepted"
+    },
+    {
+      "id": "D014",
+      "date": "2026-11-29",
+      "title": "SmoothMask 节点自身无 Image 时以遮罩贴图当底板",
+      "impact": "PageFrame/Left 只有 SmoothMask(Texture)，纸本体应由 SpinePge 的 skeleton 绘制，但采集里没有 .skel（skeleton pathId 8451025478121060839 / -348631082036145761 均无数据）。遮罩贴图 TarotBookChartBookPaperBgLeft 就是这张纸的 alpha 轮廓，render.js 在 mask==='sprite' && !img 时用它作背景并打 data-mask-base 标记。这是数据缺口的降级呈现，不是凭空补图。",
+      "status": "accepted"
+    },
+    {
+      "id": "D015",
+      "date": "2026-11-29",
+      "title": "新增可见性门禁（verify_visibility）",
+      "impact": "几何门禁只看 rect，alpha=0 的整枝照样有 rect，抓不到「书页整块透明」。新门禁每态取面积前 6 的 active 节点，断言祖先 opacity 链乘积 ≥0.05、非 display/visibility 隐藏、带 Image 的节点背景图已解析；豁免只允许 dump 里本就是 0/极低 alpha 且无动画曲线的节点（BgGlow 0、reward Patten 0.03），豁免必须写数据出处。接入 run_all 第 6 步。",
+      "status": "accepted"
+    },
+    {
+      "id": "D016",
+      "date": "2026-11-29",
+      "title": "命中节点整枝提到所在 layer 顶部",
+      "impact": "bookletPage 的「回到目录」(MainBookPanel/Bg/BtnEmptyNext) 与书签羽毛(Spine) 被同 panel 的纸面盖住——prefab sibling 顺序把 Button 放在视觉内容之前。render.js 对 data-hit='1' 的节点用 layer*100000+90000+order，其余用 layer*100000+order。依据手册 13.2『命中区域要真实可点』：被遮挡的按钮既看不见也点不到。",
+      "status": "accepted"
+    },
+    {
+      "id": "D017",
+      "date": "2026-11-29",
+      "title": "Frame/Bg 不可见时整枝抑制 Mask 装饰纹理",
+      "impact": "PreBtn/NextBtn/BtnLeft/BtnRight 的 Root/Frame/Bg（磨砂底 TarotBookNextPageBtnBg）在 dump 里 active=false，而 Mask/Bg（TarotBookComRoundBtn_RedPattern，206x83）active=true、alpha=1，纹理裸露成饱和橙块。render.js 新增 orphanMaskChildren()：Mask 的兄弟 /Bg 不可见时给 Mask 子树打 data-mask-orphan='1' 并 display:none（不删节点，els 下标必须与 nodes 对齐，删了会让 anim/router 拿到 undefined）。verify_geometry 跳过这些节点。",
+      "status": "accepted"
     }
   ]
 }

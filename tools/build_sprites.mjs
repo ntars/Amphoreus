@@ -3,8 +3,12 @@
 import { spawnSync } from 'node:child_process';
 import { existsSync, readFileSync } from 'node:fs';
 const args = process.argv.slice(2);
+// 候选择序：显式参数 > 环境变量 > 最小子集镜像 > 原始下载目录。
+// 原解包与 ~/Downloads 副本都可能被删除，子集里的 tarot-export-full 才是长期可用的那份。
+const SUBSET_RAW = `${process.env.SUBSET_DIR || '/Users/ntars/Temp/amphoreus-src'}/raw/tarot-export-full`;
 const cache = args.find(arg => arg && !arg.startsWith('--') && !arg.startsWith('app/') && arg !== 'dump' && arg !== 'app') ||
-  '/Users/ntars/Downloads/hsr-ui-extract/tarot-export-full';
+  process.env.TAROT_EXPORT_DIR ||
+  (existsSync(SUBSET_RAW) ? SUBSET_RAW : '/Users/ntars/Downloads/hsr-ui-extract/tarot-export-full');
 const rest = args.filter((a, i) => a !== cache && a !== '--cache' && !(args[i - 1] === '--cache'));
 const result = spawnSync('python3', ['tools/build_sprites.py', '--cache', cache, ...rest], { stdio: 'pipe', encoding: 'utf8' });
 const output = `${result.stdout || ''}${result.stderr || ''}`;

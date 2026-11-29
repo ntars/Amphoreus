@@ -335,8 +335,8 @@
       "maxTurns": 3,
       "manualReason": "需 Windows 工具解密 metadata",
       "runOnly": false,
-      "status": "done",
-      "note": "tools/import_tarotbook.py 从原始 block 导出 10 态，check_dump 全绿"
+      "status": "blocked",
+      "note": "tools/import_tarotbook.py 从原始 block 导出 10 态，check_dump 全绿 | 2026-11-29 复核：M1 采集环境不可复现（手册 7.8 / DECISIONS D-002），无 E1 证据，状态降级为 blocked。"
     },
     {
       "id": "T1.2",
@@ -423,8 +423,8 @@
       ],
       "maxTurns": 3,
       "runOnly": false,
-      "status": "done",
-      "note": "按当前数据与门禁产物核对完成"
+      "status": "blocked",
+      "note": "按当前数据与门禁产物核对完成 | 2026-11-29 复核：M1 采集环境不可复现（手册 7.8 / DECISIONS D-002），无 E1 证据，状态降级为 blocked。"
     },
     {
       "id": "T1.5",
@@ -482,8 +482,8 @@
       ],
       "maxTurns": 3,
       "runOnly": false,
-      "status": "done",
-      "note": "按当前数据与门禁产物核对完成"
+      "status": "blocked",
+      "note": "按当前数据与门禁产物核对完成 | 2026-11-29 复核：M1 采集环境不可复现（手册 7.8 / DECISIONS D-002），无 E1 证据，状态降级为 blocked。"
     },
     {
       "id": "T1.7",
@@ -511,8 +511,8 @@
       ],
       "maxTurns": 3,
       "runOnly": false,
-      "status": "done",
-      "note": "按当前数据与门禁产物核对完成"
+      "status": "blocked",
+      "note": "按当前数据与门禁产物核对完成 | 2026-11-29 复核：M1 采集环境不可复现（手册 7.8 / DECISIONS D-002），无 E1 证据，状态降级为 blocked。"
     },
     {
       "id": "T1.8",
@@ -540,8 +540,8 @@
       ],
       "maxTurns": 3,
       "runOnly": false,
-      "status": "done",
-      "note": "从解包字体 bundle 导出 8 个 TMP SDF 字体图集、376 glyph/char 记录与 faceInfo；build_fonts.mjs 校验 SHA1；已验证显式 sdfFont 的路 2 渲染与 TTF 降级，但静态 Text 的 m_Font 为空，未伪造组件到图集绑定"
+      "status": "blocked",
+      "note": "从解包字体 bundle 导出 8 个 TMP SDF 字体图集、376 glyph/char 记录与 faceInfo；build_fonts.mjs 校验 SHA1；已验证显式 sdfFont 的路 2 渲染与 TTF 降级，但静态 Text 的 m_Font 为空，未伪造组件到图集绑定 | 2026-11-29 复核：M1 采集环境不可复现（手册 7.8 / DECISIONS D-002），无 E1 证据，状态降级为 blocked。"
     },
     {
       "id": "T1.9",
@@ -1774,7 +1774,7 @@
         }
       ],
       "accept": "表驱动，无散写",
-    "accept_cmd": "node tools/probe_nav.mjs",
+      "accept_cmd": "node tools/probe_nav.mjs",
       "auto": true,
       "blockedBy": [
         "T4.10"
@@ -1803,7 +1803,7 @@
         }
       ],
       "accept": "`hit` 节点可点",
-    "accept_cmd": "node tools/probe_nav.mjs",
+      "accept_cmd": "node tools/probe_nav.mjs",
       "auto": true,
       "blockedBy": [
         "T7.1"
@@ -1811,7 +1811,7 @@
       "maxTurns": 3,
       "runOnly": false,
       "status": "done",
-    "note": "修复 RPG 按钮脚本（MonoInControlButton / IntroButton / UINavigationButton）未映射导致的热点丢失；entrance 命中节点恢复为 8 个，真实点击链路通过 probe_nav.mjs"
+      "note": "修复 RPG 按钮脚本（MonoInControlButton / IntroButton / UINavigationButton）未映射导致的热点丢失；entrance 命中节点恢复为 8 个，真实点击链路通过 probe_nav.mjs"
     },
     {
       "id": "T7.3",
@@ -1977,7 +1977,7 @@
         }
       ],
       "accept": "全绿",
-    "accept_cmd": "node tools/run_all.mjs",
+      "accept_cmd": "node tools/run_all.mjs",
       "auto": true,
       "blockedBy": [
         "T7.7"
@@ -1985,7 +1985,7 @@
       "maxTurns": 3,
       "runOnly": false,
       "status": "done",
-    "note": "run_all.mjs 自启本地预览服务，全项门禁绿；新增 probe_nav.mjs 覆盖真实点击导航与 Escape 回退（含 talk/wikiDialog/mail/star/reward）"
+      "note": "run_all.mjs 自启本地预览服务，全项门禁绿；新增 probe_nav.mjs 覆盖真实点击导航与 Escape 回退（含 talk/wikiDialog/mail/star/reward）"
     },
     {
       "id": "T8.2",

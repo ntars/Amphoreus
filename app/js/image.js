@@ -1,46 +1,53 @@
+// 图片渲染 (T4.4)：字段来自 dump 的 Image 组件，不手调。
 export function applyImage(el, node, assets) {
-  // uGUI Mask(showMaskGraphic=false) contributes no visible Graphic. SmoothMask
-  // has no showMaskGraphic field: its own sprite is a clipping input, and a
-  // separate Image component on the same node remains visible.
-  if (node.maskKind !== 'SmoothMask' && node.mask === 'sprite' && node.showMaskGraphic === false) return;
-  const src = node.img?.src;
-  if (!src) {
-    if (node.img?.kind === 'Graphic') {
-      const [r, g, b, a] = node.img.color || [1, 1, 1, 0];
-      el.style.background = `rgba(${Math.round(r * 255)},${Math.round(g * 255)},${Math.round(b * 255)},${a})`;
+  const img = node.img;
+  if (!img) return;
+
+  const url = img.src ? assets[img.src] : null;
+  if (!url) {
+    // Graphic（无 sprite 的 Image）在 Unity 里就是纯色矩形，按顶点色填充
+    if (img.plain && img.color) {
+      el.style.backgroundColor = img.color;
+      el.style.backgroundImage = 'none';
+      el.dataset.plain = '1';
+      return;
     }
+    el.dataset.missing = img.sprite || '(no sprite)';
     return;
   }
-  const sp = assets.sprites?.[src] || Object.values(assets.sprites || {}).find(item => item.file === src);
-  if (!sp) { el.dataset.missing = src; return; }
-  const [r, g, b, a] = node.img.color || [1, 1, 1, 1];
-  const white = r === 1 && g === 1 && b === 1;
-  const url = `./assets/${sp.file}`;
-  if (node.img.mode === 'sliced' && sp.border) {
-    const [l, bm, rr, t] = sp.border;
-    el.style.borderImage = `url(${url}) ${t} ${rr} ${bm} ${l} fill / ${t}px ${rr}px ${bm}px ${l}px stretch`;
-    return;
-  }
-  if (white) {
-    el.style.backgroundImage = `url(${url})`;
-    el.style.backgroundSize = node.img.aspect ? 'contain' : '100% 100%';
-    el.style.backgroundRepeat = 'no-repeat';
+
+  el.style.backgroundImage = `url("${url}")`;
+  el.style.backgroundRepeat = 'no-repeat';
+
+  if (img.slice && (img.aspect === 'slice' || img.aspect === 'tile')) {
+    // Unity Border(l,b,r,t) -> CSS border-image-slice(t,r,b,l)
+    const [l, b, r, t] = img.slice;
+    el.style.borderImageSource = `url("${url}")`;
+    el.style.borderImageSlice = `${t} ${r} ${b} ${l} fill`;
+    el.style.borderImageWidth = `${t}px ${r}px ${b}px ${l}px`;
+    el.style.borderStyle = 'solid';
+    el.style.borderColor = 'transparent';
+    el.style.backgroundImage = 'none';
+    // Tiled：Unity 是九宫格中心重复，CSS 用 border-image-repeat: round 最接近
+    if (img.aspect === 'tile') el.style.borderImageRepeat = 'round';
+  } else if (img.aspect === 'keep') {
+    el.style.backgroundSize = 'contain';
     el.style.backgroundPosition = 'center';
-    if (a < 1) el.style.opacity = String(a);
   } else {
-    // Unity tints a sprite by multiplying its RGB by Graphic.color. CSS masks
-    // use luminance mode here so black sprite pixels stay black instead of
-    // becoming an opaque tinted rectangle.
-    el.style.backgroundColor = `rgb(${Math.round(r * 255)},${Math.round(g * 255)},${Math.round(b * 255)})`;
-    el.style.maskImage = `url(${url})`;
-    el.style.webkitMaskImage = `url(${url})`;
-    el.style.maskMode = 'luminance';
-    el.style.maskSize = '100% 100%';
-    el.style.maskRepeat = 'no-repeat';
-    if (a < 1) el.style.opacity = String(a);
+    el.style.backgroundSize = '100% 100%';
   }
-  if (node.img.fill && node.img.fill.method === 4) {
-    el.style.maskImage = `linear-gradient(#000, #000), ${el.style.maskImage || 'none'}`;
-    el.style.maskSize = `${node.img.fill.amount * 100}% 100%, 100% 100%`;
+
+  // Filled Image：用 clip-path 按 fillAmount 裁切，方向和 fillMethod 对齐
+  if (img.fill && img.fillAmount < 1) {
+    const p = Math.max(0, Math.min(1, img.fillAmount)) * 100;
+    if (img.fill === 'horizontal') el.style.clipPath = `inset(0 ${100 - p}% 0 0)`;
+    else if (img.fill === 'vertical') el.style.clipPath = `inset(${100 - p}% 0 0 0)`;
+    else if (img.fill === 'radial') el.style.clipPath = `circle(${p / 2}% at 50% 50%)`;
+  }
+
+  // 顶点色：Unity 是乘算到贴图，用 background-color + multiply 还原
+  if (img.color && img.color.toLowerCase() !== '#ffffff') {
+    el.style.backgroundColor = img.color;
+    el.style.backgroundBlendMode = 'multiply';
   }
 }

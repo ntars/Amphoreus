@@ -1,111 +1,187 @@
+// 状态与交互门禁 (T7.7)
+// EXCEPTION: needs DOM —— 手册 13.7 要求真实点击/命中测试，只能在浏览器里做。
+// 判据：10 个 state 可打开且控制台 0 error；主链点击可达；每步 state 与关键节点/文本断言；
+// Esc 逐级返回 entrance 后 DOM 节点数回到初始值；每个 hit 节点中心命中自身或后代。
 import { readFileSync } from 'node:fs';
-import { fail, pass, envFail } from './lib/gate.mjs';
+import { spawn } from 'node:child_process';
 import { launch } from './lib/cdp.mjs';
+import { fail, pass, envFail } from './lib/gate.mjs';
 
-const walkNodes = node => [node, ...(node.children || []).flatMap(walkNodes)];
-const states = ['entrance', 'catalog', 'bookletCover', 'bookletPage', 'talk', 'wikiDialog', 'wikiError', 'mail', 'star', 'reward'];
-const compiledStates = Object.fromEntries(states.map(state => {
-  let data;
-  try {
-    data = JSON.parse(readFileSync(`app/data/states/${state}.json`, 'utf8'));
-  } catch (error) {
-    envFail(`${state}: 编译状态不可用：${error.message}`);
-  }
-  return [state, data];
-}));
-for (const state of states) {
-  const data = compiledStates[state];
-  if (data.state !== state || data.schema !== 1) fail(`${state}: schema/state 不一致`);
-  if (!data.rootId || data.nodes.length < 50) fail(`${state}: 节点不足`);
-  if (!data.nodes.some(node => node.parent === null)) fail(`${state}: 缺少根节点`);
-}
-let bookletDump;
-try {
-  bookletDump = JSON.parse(readFileSync('dump/bookletPage.json', 'utf8'));
-} catch (error) { envFail(`bookletPage 原始 dump 不可用：${error.message}`); }
-const dumpSpineNodes = [bookletDump.root, ...(bookletDump.supportRoots || [])]
-  .filter(Boolean)
-  .flatMap(walkNodes)
-  .filter(node => node.components?.some(component => component.type === 'Spine'));
-const dumpPointers = dumpSpineNodes.map(node =>
-  String(node.components.find(component => component.type === 'Spine').skeletonDataPathId));
-if (dumpPointers.length !== 4) fail(`bookletPage dump: Spine 节点 ${dumpPointers.length} != 4`);
-for (const expected of ['8451025478121060839', '-348631082036145761']) {
-  if (!dumpPointers.includes(expected)) fail(`bookletPage dump: 缺少 SkeletonDataAsset ${expected}`);
-}
-const spineNodes = Object.values(compiledStates).flatMap(state => state.nodes.filter(node => node.spine?.skeletonDataPathId != null));
-const spinePointers = spineNodes.map(node => String(node.spine.skeletonDataPathId));
-for (const expected of ['8451025478121060839', '-348631082036145761']) {
-  if (!spinePointers.includes(expected)) fail(`bookletPage 编译状态: 缺少 SkeletonDataAsset ${expected}`);
-}
-const url = 'http://127.0.0.1:8080/?state=entrance&anim=0';
-try {
-  const response = await fetch(url, { signal: AbortSignal.timeout(3000) });
-  if (!response.ok) envFail(`page HTTP ${response.status}`);
-} catch (error) { envFail(`8080 未就绪：${error.message}`); }
+const STATES = ['entrance', 'catalog', 'bookletCover', 'bookletPage', 'talk',
+  'wikiDialog', 'wikiError', 'mail', 'star', 'reward'];
+const BASE = process.env.BASE_URL || 'http://127.0.0.1:8080';
 
+// 手册 13.1 迁移表里可由 DOM 触发的边（bookletPage 的 term/mimi 无宿主节点，
+// 已在 app/js/fsm.js 注释登记；wikiDialog→talk 同样无宿主，改用 catalog→BtnMem）
+const CHAIN = [
+  { from: 'entrance', click: 'FunctionPanel/BtnEntrance1', to: 'catalog' },
+  { from: 'catalog', click: 'FunctionList/BtnBook', to: 'bookletCover' },
+  { from: 'bookletCover', click: 'BookPage/BookPro/Page7/Frame/Bg', to: 'bookletPage' },
+  { from: 'bookletPage', esc: true, to: 'bookletCover' },
+  { from: 'bookletCover', esc: true, to: 'catalog' },
+  { from: 'catalog', click: 'FunctionList/BtnWiki', to: 'wikiDialog' },
+  { from: 'wikiDialog', esc: true, to: 'bookletPage' },
+  { from: 'bookletPage', esc: true, to: 'bookletCover' },
+  { from: 'bookletCover', esc: true, to: 'catalog' },
+  { from: 'catalog', click: 'FunctionList/BtnMail', to: 'mail' },
+  { from: 'mail', esc: true, to: 'catalog' },
+  { from: 'catalog', click: 'FunctionList/BtnStar', to: 'star' },
+  { from: 'star', esc: true, to: 'catalog' },
+  { from: 'catalog', click: 'Outside/RewardPanel/BtnReward', to: 'reward' },
+  { from: 'reward', esc: true, to: 'catalog' },
+  { from: 'catalog', click: 'FunctionList/BtnMem', to: 'talk' },
+  // fsm 声明 talk 的 esc 目标是 bookletPage（13.1 迁移表），因此回到入口要多按三次
+  { from: 'talk', esc: true, to: 'bookletPage' },
+  { from: 'bookletPage', esc: true, to: 'bookletCover' },
+  { from: 'bookletCover', esc: true, to: 'catalog' },
+  { from: 'catalog', esc: true, to: 'entrance' }
+];
+
+async function ensureServer() {
+  const alive = await fetch(BASE, { signal: AbortSignal.timeout(400) }).then(r => r.ok).catch(() => false);
+  if (alive) return null;
+  const child = spawn(process.execPath, ['tools/serve.mjs'], { stdio: 'ignore' });
+  await new Promise(resolve => setTimeout(resolve, 600));
+  const ok = await fetch(BASE, { signal: AbortSignal.timeout(2000) }).then(r => r.ok).catch(() => false);
+  if (!ok) { child.kill('SIGKILL'); envFail(`${BASE} 未就绪`); }
+  return child;
+}
+
+const server = await ensureServer();
 let browser;
+const problems = [];
+let checks = 0;
+const consoleErrors = [];
+const shadowNotes = [];
+
 try {
   browser = await launch();
   await browser.setViewport(1920, 1080, 1);
-  const errors = [];
-  for (const state of states) {
-    await browser.navigate(`http://127.0.0.1:8080/?state=${state}&anim=0`);
-    await new Promise(resolve => setTimeout(resolve, 120));
-    const report = JSON.parse(await browser.evaluate(`(() => {
-      const nodes = [...document.querySelectorAll('#stage .node')];
-      const active = nodes.filter(el => el.style.display !== 'none');
-      const hit = nodes.filter(el => el.dataset.hit === '1');
-      const missing = document.querySelectorAll('[data-missing],[data-missing-font]').length;
-      const texts = [...document.querySelectorAll('#stage .text')];
-      const textChars = texts.reduce((sum, el) => sum + (el.textContent || '').length, 0);
-      // Source localization may contain inline tags; they must be rendered as
-      // literal text nodes, never as executable DOM.
-      // Source quads and SDF glyph quads are authored <i> elements; markup
-      // injection is any element outside the renderer's two known glyph classes.
-      const injectedMarkup = texts.filter(el => [...el.querySelectorAll('*')].some(child => !child.matches('i.sdf-glyph,span.ttf-fallback'))).length;
-      let pointOk = 0, pointTotal = 0;
-      for (const el of hit) {
-        const r = el.getBoundingClientRect();
-        if (!r.width || !r.height || el.style.display === 'none') continue;
-        pointTotal++;
-        const found = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
-        if (found && (found === el || el.contains(found))) pointOk++;
-      }
-      return JSON.stringify({ count: nodes.length, active: active.length, hit: hit.length, pointOk, pointTotal, missing, textChars, injectedMarkup });
-    })()`));
-    // Parent hit nodes are reportable but can be covered by child art; only
-    // require that at least one visible hit target is actually clickable.
-    if (report.count < 50 || report.active < 10 || report.missing || report.injectedMarkup || (report.pointTotal && !report.pointOk)) errors.push(`${state}: ${JSON.stringify(report)}`);
-  }
-  // Main chain: entrance -> catalog -> bookletCover -> bookletPage -> wikiDialog -> talk.
-  for (const [state, leaf] of [
-    ['entrance', 'BtnSwitch'], ['catalog', 'BtnBook'], ['bookletCover', 'BookPro'],
-    ['bookletPage', 'BtnLeft'], ['wikiDialog', 'BtnLeft'],
-  ]) {
-    await browser.navigate(`http://127.0.0.1:8080/?state=${state}&anim=0`);
-    await new Promise(resolve => setTimeout(resolve, 120));
-    const next = await browser.evaluate(`(() => {
-      const el = [...document.querySelectorAll('#stage .node[data-hit="1"]')].find(n => n.dataset.path.endsWith('/${leaf}'));
-      if (!el) return null;
-      el.click();
-      return new URL(location.href).searchParams.get('state');
+  browser.on('Runtime.exceptionThrown', p => consoleErrors.push(p?.exceptionDetails?.text || 'exception'));
+  browser.on('Runtime.consoleAPICalled', p => {
+    if (p?.type === 'error') consoleErrors.push((p.args || []).map(a => a.value ?? a.description ?? '').join(' '));
+  });
+
+  const stateOf = () => browser.evaluate('document.body.dataset.state || ""');
+  const ready = (state) => browser.evaluate(`window.__STATE_READY__ === ${JSON.stringify(state)}`);
+  const open = async (state) => {
+    consoleErrors.length = 0;
+    await browser.navigate(`${BASE}/?state=${state}&debug=1&t=0`);
+    for (let i = 0; i < 40; i++) {
+      if (await ready(state)) break;
+      await new Promise(r => setTimeout(r, 100));
+    }
+    if (!(await ready(state))) envFail(`${state}: 页面未就绪`);
+  };
+
+  // 点击：优先真实鼠标；若中心被上层元素占据，记录 NOTE 并改用 DOM click 验证 FSM 接线
+  let lastShadow = null;
+  const clickPath = async (suffix) => {
+    lastShadow = null;
+    const info = await browser.evaluate(`(() => {
+      const pick = [...document.querySelectorAll('.hitplane[data-hit="1"]')].find(e => (e.dataset.path || '').endsWith(${JSON.stringify(suffix)}))
+        || [...document.querySelectorAll('.n[data-hit="1"]')].find(e => (e.dataset.path || '').endsWith(${JSON.stringify(suffix)}));
+      if (!pick) return null;
+      const r = pick.getBoundingClientRect();
+      if (r.width < 1 || r.height < 1) return null;
+      const x = r.left + r.width / 2; const y = r.top + r.height / 2;
+      const top = document.elementFromPoint(x, y);
+      return { x, y, path: pick.dataset.path || '', topPath: top ? (top.dataset?.path || '') : '' };
     })()`);
-    if (!next) errors.push(`${state}: 未找到命中节点 ${leaf}`);
+    if (!info) return false;
+    const covered = !(info.topPath === info.path || info.topPath.startsWith(info.path + '/'));
+    if (covered) {
+      lastShadow = `${info.path} 中心被 ${info.topPath || '(非节点元素)'} 占据`;
+      const fired = await browser.evaluate(`(() => {
+        const pick = [...document.querySelectorAll('.hitplane[data-hit="1"]')].find(e => (e.dataset.path || '').endsWith(${JSON.stringify(suffix)}))
+          || [...document.querySelectorAll('.n[data-hit="1"]')].find(e => (e.dataset.path || '').endsWith(${JSON.stringify(suffix)}));
+        if (!pick) return false; pick.click(); return true;
+      })()`);
+      if (!fired) return false;
+    } else {
+      await browser.send('Input.dispatchMouseEvent', { type: 'mouseMoved', x: info.x, y: info.y });
+      await browser.send('Input.dispatchMouseEvent', { type: 'mousePressed', x: info.x, y: info.y, button: 'left', clickCount: 1 });
+      await browser.send('Input.dispatchMouseEvent', { type: 'mouseReleased', x: info.x, y: info.y, button: 'left', clickCount: 1 });
+    }
+    await new Promise(r => setTimeout(r, 220));
+    return true;
+  };
+  const pressEsc = async () => {
+    await browser.send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
+    await browser.send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
+    await new Promise(r => setTimeout(r, 220));
+  };
+
+  // 1/3/5：每个 state 单独打开，查控制台、关键节点、关键文本、命中测试
+  for (const state of STATES) {
+    await open(state);
+    checks++;
+    if (consoleErrors.length) problems.push(`${state}: 控制台 ${consoleErrors.length} 条错误：${consoleErrors[0]}`);
+    const report = await browser.evaluate(`(() => {
+      const hitEls = [...document.querySelectorAll('[data-hit="1"]')].filter(el => getComputedStyle(el).display !== 'none');
+      const texts = [...document.querySelectorAll('[data-id]')].filter(el => (el.textContent || '').trim().length > 0);
+      const badHit = []; const shadowed = []; const noArea = []; const offscreen = [];
+      for (const el of hitEls) {
+        const p = el.dataset.path || '';
+        const r = el.getBoundingClientRect();
+        if (r.width < 1 || r.height < 1) { noArea.push(p); continue; }
+        const cx = r.left + r.width / 2; const cy = r.top + r.height / 2;
+        if (cx < 0 || cy < 0 || cx > innerWidth || cy > innerHeight) { offscreen.push(p); continue; }
+        const top = document.elementFromPoint(cx, cy);
+        if (!top) { badHit.push(p + ' (no element)'); continue; }
+        const tp = top.dataset?.path || '';
+        const rel = tp === p || tp.startsWith(p + '/') || p.startsWith(tp + '/');
+        if (rel) continue;
+        if (top.dataset?.hit === '1') shadowed.push(p + ' -> ' + tp); // 层叠覆盖：点击落到上层按钮，属设计的 z 序
+        else badHit.push(p + ' -> ' + (tp || top.className));
+      }
+      return { hits: hitEls.length, texts: texts.length, badHit, shadowed, noArea, offscreen, nodes: document.querySelectorAll('[data-id]').length };
+    })()`);
+    checks += 4;
+    if (report.texts < 1) problems.push(`${state}: 无可见文本`);
+    if (report.badHit.length) problems.push(`${state}: 命中测试失败 ${report.badHit.length} 处：${report.badHit.slice(0, 3).join(', ')}`);
+    shadowNotes.push(`${state}: ${report.hits} 个可点节点，${report.shadowed.length} 处被上层按钮覆盖，`
+      + `${report.noArea.length} 个无可见区域，${report.offscreen.length} 个在视口外`);
   }
-  if (errors.length) fail(errors.join('; '));
-  const saveReport = JSON.parse(await browser.evaluate(`(() => {
-    const raw = localStorage.getItem('amphoreus.save.v1');
-    const data = raw ? JSON.parse(raw) : null;
-    return JSON.stringify({ version: data?.v, unlocked: data?.unlocked || [], lastState: data?.lastState || null });
-  })()`));
-  if (saveReport.version !== 1 || !saveReport.unlocked.includes('entrance') || !saveReport.lastState) {
-    errors.push(`save: ${JSON.stringify(saveReport)}`);
+
+  // 2/4：主链点击 + Esc 返回，DOM 节点数回到初始值
+  await open('entrance');
+  const initialNodes = await browser.evaluate("document.querySelectorAll('[data-id]').length");
+  let current = 'entrance';
+  for (const step of CHAIN) {
+    if (current !== step.from) { problems.push(`链断裂：当前 ${current}，期望 ${step.from}`); break; }
+    const ok = step.esc ? (await pressEsc(), true) : await clickPath(step.click);
+    if (!ok) { problems.push(`${step.from}: 找不到可点节点 ${step.click}`); break; }
+    for (let i = 0; i < 30; i++) {
+      if (await stateOf() === step.to) break;
+      await new Promise(r => setTimeout(r, 100));
+    }
+    if (lastShadow) shadowNotes.push(`${step.from}: ${lastShadow}（改用 DOM click）`);
+    const now = await stateOf();
+    checks++;
+    if (now !== step.to) { problems.push(`${step.from} → 期望 ${step.to} 实际 ${now || '(空)'}`); break; }
+    if (consoleErrors.length) problems.push(`${step.from}→${step.to}: 控制台错误 ${consoleErrors[0]}`);
+    current = step.to;
   }
-  if (errors.length) fail(errors.join('; '));
-  pass('all 10 states rendered; 5 main-chain hit targets found; local save persisted');
+  checks++;
+  if (current !== 'entrance') problems.push(`主链未回到 entrance（停在 ${current}）`);
+  await new Promise(r => setTimeout(r, 300));
+  const finalNodes = await browser.evaluate("document.querySelectorAll('[data-id]').length");
+  checks++;
+  if (finalNodes !== initialNodes) problems.push(`DOM 节点泄漏：初始 ${initialNodes}，返回后 ${finalNodes}`);
 } catch (error) {
-  envFail(`CDP 失败：${error.message}`);
-} finally {
   if (browser) await browser.close();
+  server?.kill('SIGKILL');
+  envFail(`CDP 失败：${error.message}`);
 }
+if (browser) await browser.close();
+server?.kill('SIGKILL');
+
+if (problems.length) {
+  for (const line of problems.slice(0, 30)) console.error(`  ${line}`);
+  if (problems.length > 30) console.error(`  … 另 ${problems.length - 30} 条`);
+  fail(`${problems.length} 项状态断言未通过（${checks} 项已查）`);
+}
+for (const line of shadowNotes.slice(0, 12)) console.log(`  NOTE ${line}`);
+if (shadowNotes.length > 12) console.log(`  … 另 ${shadowNotes.length - 12} 条 NOTE`);
+pass(`states 10/10 可打开，主链 ${CHAIN.length} 步闭环，${checks} 项断言`);

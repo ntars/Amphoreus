@@ -1,5 +1,9 @@
 # 官方素材解包记录（仅本机复刻用）
 
+> **⚠️ 历史记录（2026-11-23）。文中 `~/Downloads/hsr-ui-extract/` 等路径已全部失效**：原解包已删除。
+> **当前唯一素材真源：`/Users/ntars/Temp/amphoreus-src`**（路径映射见 `开发手册` 2.0 节）。
+> 本文只保存采集过程与史实，**不要按文中路径执行命令**。
+
 2026-11-23 在用户授权的 Parallels Windows 虚拟机中完成。游戏目录：
 `C:\Program Files\miHoYo Launcher\games\Star Rail Game`。
 
@@ -193,3 +197,109 @@ JSON 导出直接给出 `m_LocalPosition`，但没有导出 `RectTransform.ancho
 
 - 对 `baseline/path.png` 的分区均值复核后，在命路 CSS 中补回录制帧顶部约 24px 的灰/深灰双层窗口栏，并按官方画面左侧略亮、右侧偏暗、底部渐亮的分区调整底图渐变；这不是官方 UI 本体，而是为了让 1280×800 基准逐像素比对具有可比性。
 - 解包资源仍未进入网页运行时；外层游戏数据仍完整保留在下载文件夹。当前最新证据为 `P21-path.png`：`diff_rate=0.926493` / `mean_abs_channel_diff=29.5425`，门禁仍未通过。
+
+## 最小素材子集（第 8 轮）
+
+完整解包目录体积 65 GB+（`exports/` 65G、`hsr_all_assets.sqlite3` 5.1G、`animestudio/` 3.6G），
+每次介入都去翻源目录既慢又容易读进无关内容。现在由脚本切出复刻真正需要的那部分：
+
+```bash
+node tools/export_subset.mjs        # 生成 /Users/ntars/Temp/amphoreus-src
+node tools/verify_subset.mjs        # 校验 sha256、贴图覆盖、动画清单
+```
+
+产物布局（第 8 轮初版：77.9 MB / 422 文件；第 10 轮全量清点后为 394.5 MB / 29412 文件，见下节）：
+
+| 目录 | 文件数 | 体积 | 内容 |
+|---|---|---|---|
+| `dump/` | 14 | 41.4 MB | 10 个状态节点树 + `_sprites/_masks/_fonts/_textmap` |
+| `anim/` | 39 | 1.1 MB | tarotbook 下的 Unity `.anim`（两个 block 的并集，同名去重） |
+| `atlas/` | 29 | 5.7 MB | `atlasroot` 图集描述 |
+| `assignment/` | 96 | 0.2 MB | 图集分配表 |
+| `materials/` | 2 | ~0 | 材质描述（内容为空，正是「dump 无 material」的证据） |
+| `textures/` | 241 | 17.9 MB | 被 `assets.json` 引用的原尺寸贴图（含 3 张遮罩） |
+| `fonts/` | 1 | 11.6 MB | `RPG_CN.ttf` |
+
+`manifest.json` 记录每个文件的 sha256、字节数与被哪些状态引用；
+`verify_subset.mjs` 会重算全部哈希，并断言 1186 处 sprite 引用都能在 `textures/` 命中，
+以及 `clips/_index.json` 里 37 个 clip 都有对应 `.anim` 源。
+
+规则约束：子集放在 `~/Temp` 而非仓库内（游戏素材不入库），仓库只保留 `tools/export_subset.mjs`
+与 `tools/verify_subset.mjs` 两个 MIT 代码文件。
+
+## 全量清点与索引投影（第 10 轮）
+
+原解包将被删除，所以这一轮的目标不是「再导一次」，而是**证明导出的东西够用、且没有漏**。
+
+### 逐文件清点
+
+`node tools/inventory_extract.mjs`（约 1 秒跑完，只读 metadata）遍历解包全部 **127415 个文件 / 73.74 GB**，
+按三类证据给每个文件定性，结果写 `docs/EXTRACT_INVENTORY.md`、`docs/EXTRACT_INVENTORY.json`，
+逐文件明细压成 `docs/EXTRACT_FILES.csv.gz`（127415 行，每行 `path,bytes,class,reason`）。
+
+| 判定 | 文件数 | 体积 | 依据 |
+|---|---:|---:|---|
+| `IN_SUBSET` | 2335 | 19.3 MB | 与子集里某文件同名同字节数 |
+| `REFERENCED` | 559 | 18.2 MB | dump 树里的 `textureContainer`、clip 的 `.anim` 名、atlas/材质/spine 图集名 |
+| `TAROT_NAME` | 7380 | 250.5 MB | 路径命中 `tarot|tarobook|booklet|bookspine|starpanel|mimi|wiki` |
+| `OTHER` | 117141 | 73.46 GB | 其余模块（`exports/convert-all` 全游戏 65 GB、`animestudio` 的 3.5 GB 全量地图等） |
+
+保留集合 = 前三类 + 域目录整树镜像 = **29412 文件 / 394.5 MB**。
+
+### 关键发现：解包本身缺 43 个贴图容器
+
+97 个唯一 `source.textureContainer` 里，**53 个**原始路径在解包里存在（已 1:1 镜像进 `raw/`），
+**1 个**以改名形式存在，**43 个在全盘都不存在**（如 `ui_texture/frame/ui_whitebg.png`、
+`ui_texture/special/ui_scanline.png`、`ui/tarotbook/_autogen/*.spriteatlas`）。
+这些的像素只以 `app/assets/sprites/<Name>.png` 的形态活着——也就是说
+`textures/` 组不是「方便」，而是这 43 张图**唯一**的存世副本。`docs/EXTRACT_INVENTORY.md` 第 4 节列全了名单。
+
+### 索引投影
+
+整表 `hsr_all_assets.sqlite3`（5.1 GB / 7978550 行）与 `animestudio/out-fullmap/hsr_all.json`（3.5 GB / 7978550 条）
+覆盖整部游戏，不能整份留；但删掉就无法再复原 `pathId ↔ container ↔ block`。
+`node tools/project_indexes.mjs` 用三个键筛：名字命中词表、容器命中 `tarotbook|spine_tarobook|tarot-ui`、
+pathId 命中我们真实引用过的 246 个 id。产物在子集 `indexes/`：
+
+- `assets_tarot.csv`：12547 行数据（12433 词表命中 + 246 pathId 补行，带表头）
+- `hsr_all_tarot.jsonl`：11104 / 7978550 条
+- `hsr_hits_tarot.jsonl`：148 / 374481 条
+
+### 补齐的遗漏
+
+1. **SDF 字体图集**：`app/assets/fonts/` 的 8 张 `RPG_CN_SDF_TarotBook_*_Atlas.png` 之前不在子集里。
+   游戏正文本是 TextMeshPro SDF 渲染（`assets.json.sdfFonts` 带 pointSize/lineHeight/glyph 矩形表），
+   ttf 只是 CSS 回退——删解包后这 8 张图就没了，已补进 `fonts/`。
+2. **spine 纹理**：`app/assets/spine/ui_tarobook_page.png` / `ui_tarobook_pager.png`（各约 1 MB）同样漏了，已补进 `spine/`。
+3. **原始树镜像**：新增 `raw/` 组，保留原始相对路径（`raw/dump/starpanelpage-probe/.../UI_TaroBook_Page.skel.json` 等），
+   既是 atlas/materials/spine 的原始形态，也是「派生组没改内容」的反证。
+
+### 可复现性验证
+
+把 `EXTRACT_DIR` 指向子集 `raw/` 重跑构建，与直接读原解包的产物**逐字节一致**：
+
+```
+EXTRACT_DIR=/Users/ntars/Temp/amphoreus-src/raw node tools/build_clips.mjs
+→ clips=37 skipped=2 curves=802 keyframes=1841；app/data 整树 sha256 未变
+EXTRACT_DIR=/Users/ntars/Temp/amphoreus-src/raw node tools/add_mask_sprites.mjs
+→ added=0 stillMissing=2 (ComCircle30, RoundCornerFrame)；app/data 未变
+```
+
+工具侧也改成自适应：`build_clips` / `add_mask_sprites` / `export_subset` 在 `EXTRACT_DIR` 未设置且原解包不存在时，
+自动回退到 `amphoreus-src/raw`；`env_check` 只要子集在就算环境就绪；`build_sprites` 的缓存目录优先取 `raw/tarot-export-full`。
+
+### 删原解包前后的验收
+
+```bash
+# 删之前：逐字节比对镜像（EXTRACT 存在时会走这一步）
+node tools/verify_subset.mjs
+#   PASS … raw=28975 mirrorVerified=28975 containers=53/53 …
+
+# 删之后：同样的命令，比对自动退化为「清单自洽 + 关键样本 + 逐文件表行数」
+node tools/env_check.mjs      # 只要有子集就算环境就绪
+node tools/build_clips.mjs    # EXTRACT_DIR 未设置时自动读 amphoreus-src/raw
+node tools/run_all.mjs        # 19/19
+```
+
+唯一无法从子集复原的是 `~/Downloads/hsr-ui-extract` 里那 43 个解包内不存在的贴图原文件——
+它们的像素已固化为 `textures/` 里 241 张 PNG（带 sha1），`app/assets/sprites` 亦同源同哈希。

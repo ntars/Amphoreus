@@ -70,7 +70,8 @@ export async function mountSpine(stage, state, options = {}) {
   const layers = [];
   const ratio = Math.max(1, Math.min(2, window.devicePixelRatio || 1));
   for (const node of nodes) {
-    const host = stage.querySelector(`.node[data-id="${node.id}"] > .a > .art`);
+    // 渲染层是扁平结构（只有 .n），canvas 直接挂在节点自身
+    const host = stage.querySelector(`.n[data-id="${node.id}"]`);
     if (!host) continue;
     const canvas = document.createElement('canvas');
     canvas.dataset.spine = String(node.spine.skeletonDataPathId);

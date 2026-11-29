@@ -1,0 +1,47 @@
+{
+ "name": "TarotBookMailHintLoop",
+ "source": "TarotBookMailHintLoop.anim",
+ "duration": 1.883333,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Color.a",
+   "path": "Wave2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.23333333,
+     "v": 0
+    },
+    {
+     "t": 0.73333335,
+     "v": 0.4
+    },
+    {
+     "t": 1.8833333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Wave1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.38333333,
+     "v": 0.8
+    },
+    {
+     "t": 1.2166667,
+     "v": 0
+    }
+   ]
+  }
+ ]
+}

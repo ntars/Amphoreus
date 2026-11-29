@@ -1,0 +1,266 @@
+{
+ "clips": 37,
+ "curves": 802,
+ "keyframes": 1841,
+ "entries": [
+  {
+   "name": "Disabled",
+   "curves": 8,
+   "keyframes": 15,
+   "duration": 0.033333,
+   "loop": false
+  },
+  {
+   "name": "Highlighted",
+   "curves": 8,
+   "keyframes": 18,
+   "duration": 0.366667,
+   "loop": false
+  },
+  {
+   "name": "Normal",
+   "curves": 8,
+   "keyframes": 15,
+   "duration": 0.033333,
+   "loop": false
+  },
+  {
+   "name": "Pressed",
+   "curves": 8,
+   "keyframes": 18,
+   "duration": 0.366667,
+   "loop": false
+  },
+  {
+   "name": "Selected",
+   "curves": 8,
+   "keyframes": 15,
+   "duration": 0.033333,
+   "loop": false
+  },
+  {
+   "name": "TBBookletCatalogContent_FadeIn",
+   "curves": 18,
+   "keyframes": 36,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TBBookletCatalogContent_FadeOut",
+   "curves": 17,
+   "keyframes": 33,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TBBookletCoverPageContent_FadeIn",
+   "curves": 18,
+   "keyframes": 36,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TBBookletCoverPageContent_FadeOut",
+   "curves": 17,
+   "keyframes": 33,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBookletBtn_FadeIn",
+   "curves": 3,
+   "keyframes": 8,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBookletPageRefresh_FadeIn",
+   "curves": 5,
+   "keyframes": 10,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBookletPageRefresh_FadeOut",
+   "curves": 5,
+   "keyframes": 10,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBookletPage_FadeIn",
+   "curves": 24,
+   "keyframes": 57,
+   "duration": 3.5,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBookletPage_FadeIn3",
+   "curves": 24,
+   "keyframes": 59,
+   "duration": 3.8,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBookletPage_FadeOut",
+   "curves": 24,
+   "keyframes": 37,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBookletTopBtn_FadeIn",
+   "curves": 3,
+   "keyframes": 8,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookBottomGoToHintFadeIn",
+   "curves": 4,
+   "keyframes": 9,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookMailHintFadeIn",
+   "curves": 3,
+   "keyframes": 6,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookMailHintLoop",
+   "curves": 2,
+   "keyframes": 6,
+   "duration": 1.883333,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainFunctionDownloadHint",
+   "curves": 4,
+   "keyframes": 8,
+   "duration": 2,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainFunctionSetupHint",
+   "curves": 5,
+   "keyframes": 17,
+   "duration": 2.666667,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPageIcon_Loop1",
+   "curves": 13,
+   "keyframes": 39,
+   "duration": 3.266667,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPageIcon_Loop3",
+   "curves": 12,
+   "keyframes": 68,
+   "duration": 4,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPageIcon_Loop4",
+   "curves": 9,
+   "keyframes": 49,
+   "duration": 8,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPageIcon_Loop5",
+   "curves": 2,
+   "keyframes": 14,
+   "duration": 5.5,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPageIcon_Loop6",
+   "curves": 5,
+   "keyframes": 21,
+   "duration": 10,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPage_FadeIn",
+   "curves": 39,
+   "keyframes": 115,
+   "duration": 1.75,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPage_FadeIn3",
+   "curves": 39,
+   "keyframes": 111,
+   "duration": 1.75,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPage_FadeIn_Error",
+   "curves": 272,
+   "keyframes": 544,
+   "duration": 13,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPage_FadeIn_FirstTime",
+   "curves": 39,
+   "keyframes": 114,
+   "duration": 4.25,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPage_FadeIn_Switch",
+   "curves": 42,
+   "keyframes": 122,
+   "duration": 2.25,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPage_FadeOut",
+   "curves": 39,
+   "keyframes": 48,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookRealMainPage_FadeOutAll",
+   "curves": 15,
+   "keyframes": 30,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookSignLongPressNew",
+   "curves": 21,
+   "keyframes": 46,
+   "duration": 4.033333,
+   "loop": false
+  },
+  {
+   "name": "TarotBookStarPanelPage_FadeIn",
+   "curves": 19,
+   "keyframes": 40,
+   "duration": 4.45,
+   "loop": false
+  },
+  {
+   "name": "TarotBookStarPanelPage_FadeOut",
+   "curves": 18,
+   "keyframes": 22,
+   "duration": 1,
+   "loop": false
+  },
+  {
+   "name": "TarotBookStoryStarShow",
+   "curves": 2,
+   "keyframes": 4,
+   "duration": 2,
+   "loop": false
+  }
+ ]
+}

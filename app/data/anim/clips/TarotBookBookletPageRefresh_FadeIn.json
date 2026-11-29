@@ -1,0 +1,84 @@
+{
+ "name": "TarotBookBookletPageRefresh_FadeIn",
+ "source": "TarotBookBookletPageRefresh_FadeIn.anim",
+ "duration": 1,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "MainBookPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "MainBookPanel/BookTabPanel/LeftTabArea",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.11666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "MainBookPanel/BookTabPanel/RightTabArea",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.11666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "MainBookPanel/Frame/BackItemDeco/Shadow",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.15,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "MainBookPanel/Frame/BackItemDeco",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.083333336,
+     "v": 0
+    }
+   ]
+  }
+ ]
+}

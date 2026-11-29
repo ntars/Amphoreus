@@ -1,0 +1,108 @@
+{
+ "curves": 802,
+ "resolved": 678,
+ "byState": {
+  "catalog": 528,
+  "bookletCover": 72,
+  "bookletPage": 72,
+  "entrance": 0,
+  "mail": 0,
+  "reward": 0,
+  "star": 6,
+  "talk": 0,
+  "wikiDialog": 0,
+  "wikiError": 0
+ },
+ "unhosted": [
+  {
+   "clip": "Disabled",
+   "prefab": "Disabled",
+   "curves": 8
+  },
+  {
+   "clip": "Highlighted",
+   "prefab": "Highlighted",
+   "curves": 8
+  },
+  {
+   "clip": "Normal",
+   "prefab": "Normal",
+   "curves": 8
+  },
+  {
+   "clip": "Pressed",
+   "prefab": "Pressed",
+   "curves": 8
+  },
+  {
+   "clip": "Selected",
+   "prefab": "Selected",
+   "curves": 8
+  },
+  {
+   "clip": "TBBookletCatalogContent_FadeIn",
+   "prefab": "TBBookletCatalogContent",
+   "curves": 18
+  },
+  {
+   "clip": "TBBookletCatalogContent_FadeOut",
+   "prefab": "TBBookletCatalogContent",
+   "curves": 17
+  },
+  {
+   "clip": "TBBookletCoverPageContent_FadeIn",
+   "prefab": "TBBookletCoverPageContent",
+   "curves": 18
+  },
+  {
+   "clip": "TBBookletCoverPageContent_FadeOut",
+   "prefab": "TBBookletCoverPageContent",
+   "curves": 17
+  },
+  {
+   "clip": "TarotBookBookletBtn_FadeIn",
+   "prefab": "TarotBookBookletBtn",
+   "curves": 3
+  },
+  {
+   "clip": "TarotBookBookletPageRefresh_FadeIn",
+   "prefab": "TarotBookBookletPageRefresh",
+   "curves": 5
+  },
+  {
+   "clip": "TarotBookBookletPageRefresh_FadeOut",
+   "prefab": "TarotBookBookletPageRefresh",
+   "curves": 5
+  },
+  {
+   "clip": "TarotBookBookletTopBtn_FadeIn",
+   "prefab": "TarotBookBookletTopBtn",
+   "curves": 3
+  },
+  {
+   "clip": "TarotBookMailHintLoop",
+   "prefab": "TarotBookMailHintLoop",
+   "curves": 2
+  },
+  {
+   "clip": "TarotBookRealMainPageIcon_Loop5",
+   "prefab": "TarotBookRealMainPageIcon",
+   "curves": 2
+  },
+  {
+   "clip": "TarotBookRealMainPageIcon_Loop6",
+   "prefab": "TarotBookRealMainPageIcon",
+   "curves": 5
+  },
+  {
+   "clip": "TarotBookSignLongPressNew",
+   "prefab": "TarotBookSignLongPressNew",
+   "curves": 21
+  },
+  {
+   "clip": "TarotBookStoryStarShow",
+   "prefab": "TarotBookStoryStarShow",
+   "curves": 2
+  }
+ ]
+}

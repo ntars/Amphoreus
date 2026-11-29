@@ -6,7 +6,9 @@ body{display:grid;place-items:center}
 #stage{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;isolation:isolate;overflow:hidden;background:#05060a}
 #stage .node{position:absolute;box-sizing:border-box;transform-origin:var(--origin)}
 #stage .node>.a,#stage .node>.a>.art{position:absolute;inset:0;transform-origin:var(--origin)}
-#stage .node{pointer-events:none}
+#stage .n{pointer-events:none}
+#stage .n[data-hit="1"].active{pointer-events:auto}
+#stage .n[data-hit="1"].active>*{pointer-events:none}
 #stage .node.active{pointer-events:auto}
 #stage .node.active:has(.node.active){pointer-events:none}
 #stage .node[data-hit="1"].active{pointer-events:auto}
@@ -45,3 +47,12 @@ body.debug #stage .node::after{content:attr(data-id) " " attr(data-box);position
 
 .text>.sdf-glyph,.text>.ttf-fallback{position:absolute;display:block;user-select:none}
 .text>.ttf-fallback{font-family:RPG_CN;color:inherit}
+
+/* 开发预览切换条（仅预览用，不参与渲染还原） */
+#devnav{position:fixed;left:0;right:0;bottom:0;z-index:9998;display:flex;gap:2px;
+  padding:4px 8px;background:rgba(6,8,14,.82);backdrop-filter:blur(6px);
+  font:12px/1.4 system-ui,sans-serif;overflow-x:auto}
+#devnav a{color:#9fb4d8;text-decoration:none;padding:3px 8px;border-radius:4px;white-space:nowrap}
+#devnav a i{color:#5b6b86;font-style:normal;margin-left:4px;font-size:10px}
+#devnav a:hover{background:#1b2436;color:#d8e4f8}
+#devnav a.on{background:#2b4a7a;color:#fff}

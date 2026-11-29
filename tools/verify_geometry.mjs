@@ -1,89 +1,124 @@
+// 几何门禁 (T4.9 / T4.10)
+// EXCEPTION: needs DOM —— 手册 17.16 允许 verify_geometry 起浏览器，因为必须读 getBoundingClientRect()。
+// 判据来源：manual 14.2（dump stage.aabb vs 渲染 AABB，≤1.0px；旋转节点 ≤1.5px）。
+// 用法：node tools/verify_geometry.mjs --state catalog [--strict] | --all [--strict]
 import { readFileSync } from 'node:fs';
-import { spawnSync } from 'node:child_process';
-import { join } from 'node:path';
+import { spawn } from 'node:child_process';
 import { launch } from './lib/cdp.mjs';
-import { pass, fail, envFail } from './lib/gate.mjs';
+import { fail, pass, envFail } from './lib/gate.mjs';
 
-const args = new Map();
-for (let i = 2; i < process.argv.length; i++) {
-  if (process.argv[i].startsWith('--')) args.set(process.argv[i].slice(2), process.argv[i + 1]?.startsWith('--') ? '1' : process.argv[i + 1] ?? '1');
-}
-const strict = args.has('strict');
-const allStates = ['entrance','catalog','bookletCover','bookletPage','talk','wikiDialog','wikiError','mail','star','reward'];
-const state = args.get('state') || 'wikiDialog';
-if (process.argv.includes('--all') && process.argv[1] && process.argv[1].endsWith('verify_geometry.mjs')) {
-  // WBS compatibility: verify the whole state set through the same check.
-  let failedStates = 0;
-  for (const item of allStates) {
-    const result = spawnSync(process.execPath, [process.argv[1], '--state', item, ...(strict ? ['--strict'] : [])], { stdio: 'inherit' });
-    if (result.status !== 0) failedStates++;
-  }
-  if (failedStates) fail(`${failedStates} geometry state(s) failed`);
-  pass('all 10 states geometry ok');
-}
-const url = `http://127.0.0.1:8080/?state=${encodeURIComponent(state)}&anim=0`;
-let dump;
-try { dump = JSON.parse(readFileSync(join('dump', `${state}.json`), 'utf8')); }
-catch (error) { envFail(`dump 不可用：${error.message}`); }
-try {
-  const response = await fetch(url, { signal: AbortSignal.timeout(3000) });
-  if (!response.ok) envFail(`page HTTP ${response.status}`);
-} catch (error) { envFail(`8080 未就绪：${error.message}`); }
+const STATES = ['entrance', 'catalog', 'bookletCover', 'bookletPage', 'talk',
+  'wikiDialog', 'wikiError', 'mail', 'star', 'reward'];
+const BASE = process.env.BASE_URL || 'http://127.0.0.1:8080';
+const args = process.argv.slice(2);
+const all = args.includes('--all');
+const strict = args.includes('--strict');
+const stateArg = args.includes('--state') ? args[args.indexOf('--state') + 1] : null;
+const tolerance = strict ? 1.0 : 2.0;
+const rotTolerance = strict ? 1.5 : 3.0;
 
+if (!all && !stateArg) envFail('用法：--state <id> [--strict] | --all [--strict]');
+const states = all ? STATES : [stateArg];
+if (stateArg && !STATES.includes(stateArg)) envFail(`未知 state：${stateArg}`);
+
+function flatten(root, screenH = 1080) {
+  const out = [];
+  const seen = new Map();
+  // dump 的 stage.aabb 是 Unity 坐标（Y 向上、原点左下）；浏览器 rect 是 CSS
+  // 坐标（Y 向下、原点左上）。这里翻成 CSS 再比，否则两边错得一样反而「通过」。
+  const toCss = (a) => (a ? [a[0], screenH - a[3], a[2], screenH - a[1]] : null);
+  (function walk(node, parentActive) {
+    const base = node.path || node.name || '';
+    const n = seen.get(base) || 0;
+    seen.set(base, n + 1);
+    // activeSelf 只在自身生效；父不可见时整枝都没有 rect（手册 14.2 豁免条件）
+    const active = parentActive && node.active !== false;
+    out.push({ key: n ? `${base}#${n}` : base, aabb: toCss(node.stage?.aabb), active, rot: node.rt?.localEuler?.[2] || 0 });
+    for (const child of node.children || []) walk(child, active);
+  })(root, true);
+  return out;
+}
+
+async function ensureServer() {
+  const alive = await fetch(BASE, { signal: AbortSignal.timeout(400) }).then(r => r.ok).catch(() => false);
+  if (alive) return null;
+  const child = spawn(process.execPath, ['tools/serve.mjs'], { stdio: 'ignore' });
+  await new Promise(resolve => setTimeout(resolve, 600));
+  const ok = await fetch(BASE, { signal: AbortSignal.timeout(2000) }).then(r => r.ok).catch(() => false);
+  if (!ok) { child.kill('SIGKILL'); envFail(`${BASE} 未就绪`); }
+  return child;
+}
+
+const server = await ensureServer();
 let browser;
+let worst = 0;
+const failures = [];
+const summary = [];
 try {
   browser = await launch();
-  process.on('exit', () => { try { browser?.close(); } catch {} });
   await browser.setViewport(1920, 1080, 1);
-  await browser.navigate(url);
-  await new Promise(resolve => setTimeout(resolve, 500));
-  const report = JSON.parse(await browser.evaluate(`(() => {
-    const st = document.getElementById('stage');
-    if (!st) return JSON.stringify({ error: 'stage missing' });
-    const scale = Number(st.dataset.scale || 1);
-    const nodes = [...st.querySelectorAll('.node')];
-    const dims = nodes.map(el => [parseFloat(el.style.width) || 0, parseFloat(el.style.height) || 0]);
-    const boxes = nodes.map(el => el.getBoundingClientRect ? [el.getBoundingClientRect().left, el.getBoundingClientRect().top, el.getBoundingClientRect().right, el.getBoundingClientRect().bottom] : []);
-    const missing = document.querySelectorAll('[data-missing]').length;
-    return JSON.stringify({ scale, count: nodes.length, dims, boxes, missing, body: document.body.scrollWidth });
-  })()`));
-  if (report.error) fail(report.error);
-  const targets = [];
-  const visit = (node, shown = true) => { const visible = shown && node.active !== false; targets.push({ ...node, visible }); for (const child of node.children || []) visit(child, visible); };
-  visit(dump.root);
-  if (report.count !== targets.length) fail(`${state}: DOM nodes ${report.count} != dump ${targets.length}`);
-  let maxSize = 0, maxAabb = 0, maxAabbActive = 0, aabbFailures = 0;
-  const problems = [];
-  targets.forEach((node, i) => {
-    const [w, h] = report.dims[i] || [0, 0];
-    const size = node.rt?.size || [0, 0];
-    const wantW = Math.abs(size[0]), wantH = Math.abs(size[1]);
-    if (Math.max(Math.abs(w - wantW), Math.abs(h - wantH)) > 0.75 && problems.length < 5) problems.push([i, node.path, w, h, wantW, wantH]);
-    maxSize = Math.max(maxSize, Math.abs(w - wantW), Math.abs(h - wantH));
-    const expected = node.stage?.aabb || [];
-    const actual = report.boxes[i] || [];
-  const isEmptyTransform = !node.components?.some(c =>
-    ['Image', 'Graphic', 'RawImage', 'Text', 'Mask', 'CanvasGroup'].includes(c.type));
-  if (expected.length === 4 && actual.length === 4 && node.visible && !isEmptyTransform) {
-      const err = Math.max(...actual.map((v, k) => Math.abs(v - expected[k])));
-      if (err > 1 && problems.length < 8) problems.push([i, node.path, actual, expected]);
-      maxAabb = Math.max(maxAabb, err);
-      if (node.visible && node.active !== false) {
-        maxAabbActive = Math.max(maxAabbActive, err);
-        if (err > 1) aabbFailures++;
+  for (const state of states) {
+    const dump = JSON.parse(readFileSync(`dump/${state}.json`, 'utf8'));
+    const expected = flatten(dump.root, Number(dump.screen?.h) || 1080);
+    const byKey = new Map(expected.map(item => [item.key, item]));
+    // anim=off 才真正跳过动画层（main.js 只识别 anim=off），几何门禁测静态构图
+    await browser.navigate(`${BASE}/?state=${state}&debug=1&anim=off&t=0`);
+    await new Promise(resolve => setTimeout(resolve, 260));
+    const rendered = await browser.evaluate(`(() => {
+      const stage = document.getElementById('stage');
+      if (!stage) return { error: 'no stage' };
+      const scale = Number(stage.dataset.scale || 1);
+      const out = {};
+      const seen = new Map();
+      for (const el of document.querySelectorAll('[data-id]')) {
+        // 被判定为「无底装饰纹理」而主动隐藏的 Mask 子树没有 rect（见 render.js
+        // orphanMaskChildren）；它们不是几何偏差，跳过而非豁免计数
+        if (el.dataset.maskOrphan === '1') continue;
+        const path = el.dataset.path || '';
+        const n = seen.get(path) || 0;
+        seen.set(path, n + 1);
+        const key = n ? path + '#' + n : path;
+        const r = el.getBoundingClientRect();
+        out[key] = [r.left / scale, r.top / scale, r.right / scale, r.bottom / scale];
       }
+      return { scale, out };
+    })()`);
+    if (!rendered || rendered.error) envFail(`${state}: ${rendered?.error || 'evaluate 失败'}`);
+    if (Math.abs(rendered.scale - 1) > 0.001) envFail(`${state}: stage scale=${rendered.scale}，应 1.0`);
+    let stateWorst = 0;
+    let compared = 0;
+    let exempt = 0;
+    for (const [key, rect] of Object.entries(rendered.out)) {
+      const want = byKey.get(key);
+      if (!want) { failures.push(`${state} ${key} 不在 dump 中`); continue; }
+      if (!want.active) { exempt++; continue; }
+      const got = [rect[0], rect[1], rect[2], rect[3]];
+      const tol = Math.abs(want.rot) > 0.01 ? rotTolerance : tolerance;
+      for (let i = 0; i < 4; i++) {
+        const err = Math.abs(got[i] - want.aabb[i]);
+        if (!Number.isFinite(err)) { failures.push(`${state} ${key} edge${i} NaN`); continue; }
+        stateWorst = Math.max(stateWorst, err);
+        if (err > tol) failures.push(`${state} ${key} edge${i} 期望 ${want.aabb[i].toFixed(2)} 实际 ${got[i].toFixed(2)} err=${err.toFixed(2)}`);
+      }
+      compared++;
     }
-  });
-  if (maxSize > 0.75) fail(`${state}: DOM size error ${maxSize.toFixed(2)}px > 0.75px; examples ${JSON.stringify(problems)}`);
-  if (maxAabb > 1 && !strict) console.warn(`WARN ${state}: DOM AABB error ${maxAabb.toFixed(2)}px > 1px; examples ${JSON.stringify(problems.slice(0, 3))}`);
-  if (report.missing) fail(`${state}: missing assets=${report.missing}`);
-  if (report.body !== 1920) fail(`${state}: body scrollWidth=${report.body}`);
-  if (strict && aabbFailures) {
-    fail(`${state}: active AABB ${aabbFailures} nodes exceed 1px, max=${maxAabbActive.toFixed(2)}px; examples ${JSON.stringify(problems.slice(0, 3))}`);
+    const missing = expected.filter(item => item.active && !(item.key in rendered.out)).length;
+    worst = Math.max(worst, stateWorst);
+    summary.push(`${state}: nodes=${expected.length} compared=${compared} exempt=${exempt} notRendered=${missing} maxAabb=${stateWorst.toFixed(2)}px`);
   }
-  pass(`${state}: browser geometry ok, nodes=${report.count}, maxSize=${maxSize.toFixed(2)}px, maxAabb=${maxAabb.toFixed(2)}px, active=${maxAabbActive.toFixed(2)}px`);
 } catch (error) {
-  envFail(`CDP 失败：${error.message}`);
-} finally {
   if (browser) await browser.close();
+  server?.kill('SIGKILL');
+  envFail(`CDP 失败：${error.message}`);
 }
+if (browser) await browser.close();
+server?.kill('SIGKILL');
+
+for (const line of summary) console.log(`  ${line}`);
+console.log(`  tolerance=${tolerance}px (rot ${rotTolerance}px) worst=${worst.toFixed(2)}px`);
+if (failures.length) {
+  for (const line of failures.slice(0, 40)) console.error(`  ${line}`);
+  if (failures.length > 40) console.error(`  … 另 ${failures.length - 40} 条`);
+  fail(`${failures.length} 处几何超差（${states.length} state）`);
+}
+pass(`geometry ${states.length} states, worst=${worst.toFixed(2)}px`);

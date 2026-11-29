@@ -1,0 +1,340 @@
+{
+ "name": "TarotBookSignLongPressNew",
+ "source": "TarotBookSignLongPressNew.anim",
+ "duration": 4.033333,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_IsActive",
+   "path": "path_2584295801",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_2088923534",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.38333333,
+     "v": 0
+    },
+    {
+     "t": 1,
+     "v": 1
+    },
+    {
+     "t": 3.1666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.x",
+   "path": "path_2180234471",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 3.1666667,
+     "v": 800
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "path_2180234471",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 3.1666667,
+     "v": 800
+    }
+   ]
+  },
+  {
+   "attribute": "script_3127566275",
+   "path": "path_2180234471",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.38333333,
+     "v": 0
+    },
+    {
+     "t": 1.9,
+     "v": 80
+    },
+    {
+     "t": 3.5,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material.897882559",
+   "path": "path_2762592850",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.33333334,
+     "v": 0.64705884
+    }
+   ]
+  },
+  {
+   "attribute": "script_304273561",
+   "path": "path_3881711901",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 1.2333333,
+     "v": 0
+    },
+    {
+     "t": 3.1666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "path_1197873679",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 3,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "path_2728149929",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "path_3640750774",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "path_267408184",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "path_650428263",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 3,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_267898153",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.38333333,
+     "v": 0
+    },
+    {
+     "t": 1,
+     "v": 1
+    },
+    {
+     "t": 3.1666667,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_2957211440",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 3.5333333,
+     "v": 0
+    },
+    {
+     "t": 4,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_3139591578",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 1.2333333,
+     "v": 0
+    },
+    {
+     "t": 3.1666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "path_2180234471",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 4.0333333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material.92576191",
+   "path": "path_2762592850",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0.007843018
+    },
+    {
+     "t": 4.0333333,
+     "v": 0.007843018
+    }
+   ]
+  },
+  {
+   "attribute": "material.361011647",
+   "path": "path_2762592850",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 4.0333333,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "material.629447103",
+   "path": "path_2762592850",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 4.0333333,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_1104067479",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 4.0333333,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "typetree_1574349066",
+   "path": "path_1341968131",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 4.0333333,
+     "v": 1
+    }
+   ]
+  }
+ ]
+}

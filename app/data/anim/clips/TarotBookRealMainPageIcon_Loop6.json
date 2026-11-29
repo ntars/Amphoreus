@@ -1,0 +1,128 @@
+{
+ "name": "TarotBookRealMainPageIcon_Loop6",
+ "source": "TarotBookRealMainPageIcon_Loop6.anim",
+ "duration": 10,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon1",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 26
+    },
+    {
+     "t": 1.6666666,
+     "v": 23.494564
+    },
+    {
+     "t": 3.1333334,
+     "v": 26
+    },
+    {
+     "t": 4.8166666,
+     "v": 23
+    },
+    {
+     "t": 6.116667,
+     "v": 26
+    },
+    {
+     "t": 8.033334,
+     "v": 23
+    },
+    {
+     "t": 10,
+     "v": 26
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon3",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 6.277573
+    },
+    {
+     "t": 1.6666666,
+     "v": 2.9618578
+    },
+    {
+     "t": 3.1333334,
+     "v": 5.834184
+    },
+    {
+     "t": 4.8166666,
+     "v": 2.9618578
+    },
+    {
+     "t": 6.016667,
+     "v": 6.277573
+    },
+    {
+     "t": 8,
+     "v": 3.0732682
+    },
+    {
+     "t": 10,
+     "v": 6.277573
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 2.3833334,
+     "v": -4.5881653
+    },
+    {
+     "t": 4.8,
+     "v": 0.82366943
+    },
+    {
+     "t": 7.3333335,
+     "v": -4.6911316
+    },
+    {
+     "t": 9.983334,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Icon3/Icon3 (1)",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Icon3/Icon3 (1)",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -1.9126902
+    }
+   ]
+  }
+ ]
+}

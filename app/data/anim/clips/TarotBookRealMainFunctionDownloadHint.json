@@ -1,0 +1,69 @@
+{
+ "name": "TarotBookRealMainFunctionDownloadHint",
+ "source": "TarotBookRealMainFunctionDownloadHint.anim",
+ "duration": 2,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "ExtraContent/DownloadHint",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_FillAmount",
+   "path": "ExtraContent/ProgressHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "ExtraContent/WaitIcon",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "ExtraContent/DownloadHint/Mask/Arrow/Image",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": -2.225636
+    },
+    {
+     "t": 0.5,
+     "v": 5.774364
+    },
+    {
+     "t": 1,
+     "v": -2.225636
+    },
+    {
+     "t": 1.5,
+     "v": 5.774364
+    },
+    {
+     "t": 2,
+     "v": -2.225636
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+/* 设计令牌 (T4.1) */
+:root {
+  --stage-w: 1920px;
+  --stage-h: 1080px;
+  --font-primary: RPG_CN, sans-serif;
+}

@@ -1,0 +1,474 @@
+{
+ "name": "TarotBookRealMainPage_FadeOut",
+ "source": "TarotBookRealMainPage_FadeOut.anim",
+ "duration": 1,
+ "sampleRate": 60,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.16666667,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/BtnClose",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/PageInfo",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Outside/PageInfo",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.25,
+     "v": -15
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Outside/RewardPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Outside/RewardPanel",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    },
+    {
+     "t": 0.25,
+     "v": -15
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/BottomBar",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.25,
+     "v": 0
+    },
+    {
+     "t": 0.28333333,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Bg/EffOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 0
+    }
+   ]
+  },
+  {
+   "attribute": "_TargetAlpha",
+   "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PanelContent/GoToPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0,
+     "v": 1
+    },
+    {
+     "t": 0.11666667,
+     "v": 0
+    }
+   ]
+  }
+ ]
+}
