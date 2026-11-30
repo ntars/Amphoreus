@@ -135,21 +135,36 @@
 
 ### 3.1 十态界面渲染
 
-| state | 节点数 | 对应游戏内 prefab | 触发 |
+| state | 节点数 | 实际 prefab 路径（`assets/asbres/ui/tarotbook/`） | 触发 |
 |---|---:|---|---|
-| `entrance` | 342 | TarotBookMainEntrancePage | 默认入口，`?state=entrance` |
-| `catalog` | 457 | TarotBookRealMainPage | 点入口按钮 |
-| `bookletCover` | 410 | TarotBookBookletPage / Cover | 目录点书册 |
-| `bookletPage` | 410 | TarotBookBookletPage / Page | 封面翻页 |
-| `talk` | 271 | TarotBookMimiTalkPage | 目录点角色 |
-| `wikiDialog` | 246 | TarotBookWikiDialog / Normal | 目录点 Wiki |
-| `wikiError` | 246 | TarotBookWikiDialog / Error | Wiki 异常分支 |
-| `mail` | 118 | TarotBookMailDialog | 目录点邮件 |
-| `star` | 147 | TarotBookStarPanelPage | 目录点星图 |
-| `reward` | 336 | TarotBookQuestRewardPage | 任务奖励 |
+| `entrance` | 342 | `tarotbookmainentrancepage.prefab` | 默认入口，`?state=entrance` |
+| `catalog` | 457 | `tarotbookrealmainpage.prefab` | 点入口按钮 |
+| `bookletCover` | 410 | `booklet/tbbookletcoverpagecontent.prefab` | 目录点书册 |
+| `bookletPage` | 410 | `booklet/tbbookletbasicpagecontent.prefab` + `tbbooklettemplate{1..6}page{l,r}content` | 封面翻页 |
+| `talk` | 271 | `tarotbookmimitalkpage.prefab` | 目录点角色 |
+| `wikiDialog` | 246 | `tarotbookwikidialog.prefab`（Normal 态） | 目录点 Wiki |
+| `wikiError` | 246 | **同一个** `tarotbookwikidialog.prefab`（Error 态） | Wiki 异常分支 |
+| `mail` | 118 | `tarotbookmaildialog.prefab` | 目录点邮件 |
+| `star` | 147 | `tarotbookstarpanelpage.prefab` | 目录点星图 |
+| `reward` | 336 | `tarotbookquestrewardpage.prefab` | 任务奖励 |
 | **合计** | **2983** | — | — |
 
 结果：每个态在 1920×1080 舞台上按源 AABB 绝对定位渲染，误差 ≤0.06px。
+
+**`wikiDialog` 与 `wikiError` 是同一个 prefab 的两个状态**，不是两个页面。因此它们之间是**状态切换**，不是路由跳转——这直接决定 §3.2 的 FSM 该怎么建。
+
+#### 3.1.1 全量资产规模（与上表的关系）
+
+上表的 2,983 节点对应 **10 个主页面 prefab**。游戏里 `assets/asbres/ui/tarotbook/` 目录下实有 **124 个 `.prefab`**，本项目当前只覆盖其中 10 个主页面：
+
+| 目录 | prefab 数 | 内容 | 当前状态 |
+|---|---:|---|---|
+| `ui/tarotbook/`（根） | 26 | 10 个主页面 + 14 个弹窗（卡牌详情 / 升级 / 能量 / 签署 / 引导提示） | 主页面已覆盖；14 个弹窗未做 |
+| `ui/tarotbook/booklet/` | 26 | 书本内容模板 `tbbooklettemplate{1..6}page{l,r}content` + 元素组件 | 仅 `basic` / `cover` 两个纳入 |
+| `ui/tarotbook/card/` | 14 | `tarotbookcard01element` … `14element`（14 张命途卡） | 卡片符号由 `sprites/` 静态图近似 |
+| `ui/tarotbook/widget/` | 58 | 按钮 / 图标 / 列表项 / Tab 面板等控件 | 部分以 CSS 组件近似 |
+
+**资产索引**：`hsr_all_assets.sqlite3`（5.0G，7,978,550 条，5 个索引）可反查任意资产的 container 路径、所在 `.block`、PathID、offset。container 含 `tarotbook` 的资产共 **10,407 条**（Sprite 787 / Texture2D 704 / AnimationClip 371 / Material 281 / Animator 139 / Mesh 11 / Shader 8 / MonoBehaviour 8,106）。
 
 ### 3.2 状态机导航
 
@@ -168,18 +183,20 @@
 
 ### 3.3 动画回放
 
-| 项 | 数值 |
-|---|---:|
-| clip 数 | 37（`_index.json`）/ 38 个文件（`clips/`） |
-| 曲线数 | 802 |
-| 关键帧数 | 1841 |
-| 已绑定到现有 prefab 根节点 | **678 / 802（84.5%）** |
-| 未能绑定（`app/data/unbound.json` 有清单） | 124（15.5%） |
-| 分布 | catalog 528 / bookletCover 72 / bookletPage 72 / star 6 / 其余 6 态 0 |
+| 项 | 数值 | 说明 |
+|---|---:|---|
+| clip 数 | 37（`_index.json`）/ 38 个文件（`clips/`） | **已转译的集合** |
+| 曲线数 | 802 | 同上 |
+| 关键帧数 | 1841 | |
+| 已绑定到现有 prefab 根节点 | **678 / 802（84.5%）** | 分母是 802，不是游戏总量 |
+| 未能绑定（`app/data/unbound.json` 有清单） | 124（15.5%） | |
+| 分布 | catalog 528 / bookletCover 72 / bookletPage 72 / star 6 / 其余 6 态 0 | |
 
 触发：进入某态时按 clip 名匹配该节点动画，使用 CSS `@keyframes` 播放。
 
 **6 个态动画曲线为 0**（entrance / mail / reward / talk / wikiDialog / wikiError）——它们在源数据里本就没有节点动画，不是没实现。
+
+> **口径提醒**：游戏里 `assets/asbres/ui/animation/tarotbook/` 下实有 **158 个 `.anim`**、**371 个 `AnimationClip`**。上表的 38 / 802 是「当前已转译」的口径，覆盖率约 24%。**不要把 84.5% 的绑定率读成「动画做了 84.5%」**——它说的是「已转译的 802 条曲线里，678 条能绑到现有 prefab 根节点」，分母不是游戏总量。未转译的 120 个 `.anim` 覆盖卡片升级（15 个）、弹窗（约 20 个）、引导与按钮（约 25 个）、循环动画（6 个）等。
 
 ### 3.4 材质特效
 
@@ -197,6 +214,8 @@
 | OneChannel | — | **C** | 同上 |
 
 B 级含义：参数（`_MainSpeed` / `_MaskSpeed` / `_NoiseSpeed` / 纹理 scale-offset）逐项来自源材质 JSON，但噪声纹理不是原图。C 级含义：只有颜色与混合模式，没有 shader 源码级重建。
+
+> **覆盖度**：游戏里 container 含 `tarotbook` 的 Material 实有 **281 条**，当前 34 个约覆盖 **12%**。上表是「现有 34 个逐个分级」，不是「材质层已完成」——剩下约 247 个集中在弹窗、卡片升级与引导层。
 
 ### 3.5 PWA 与离线
 
@@ -776,6 +795,10 @@ Amphoreus/
 | 6 | `star` 态仅 147 节点 | 面板关闭态 | 已知；`StarContent` 未实例化 | [STATES.md](docs/STATES.md) |
 | 7 | 18 个孤儿 PNG | `sprites/` 253 vs 引用 235 | 待查是 atlas 分片还是真冗余 | §15.3 |
 | 8 | 门禁仅本地 Chromium | Firefox/Safari 未验证 | S3 场景不判像素 | §14.1 |
+| 9 | **124 个 prefab 只覆盖 10 个** | 14 个弹窗 + 26 个 booklet 模板 + 58 个 widget 未纳入 | 不宣称已复刻，见 §3.1.1 | §15.4 |
+| 10 | **158 个 `.anim` 只转译 38 个** | 动画覆盖约 24% | 不把 84.5% 绑定率读成完成度 | §3.3 |
+| 11 | **281 个 Material 只分级 34 个** | 材质覆盖约 12% | 同上 | §3.4 |
+| 12 | **tarot block 导出曾实质失败** | 旧脚本漏 10 个 block，`source-dump/*` 全空 | 见 §15.4；日志不可作完成凭证 | §15.4 |
 
 ### 15.2 未实现功能
 
@@ -787,13 +810,62 @@ Amphoreus/
 | 音频 | 范围内无素材 | 不做 |
 | 账号 / 云存档 / 联网 | 与纯静态冲突 | 不做 |
 | 战斗 / 抽卡 / 养成 / 任务 | 原作独立系统，复刻界面不涉及 | 不做 |
-| 书页叙事正文 | 运行时文本不在解包范围 | `BLOCKED`，不做 |
+| 书页叙事正文 | 运行时文本不在解包范围（**已验证**：`type='TextAsset'` 且 container/name 含 `tarot` 的资产为 **0**） | `BLOCKED`，不做 |
+| 14 个 tarotbook 弹窗 | 未在十态范围内，且缺交互源码 | 待定，无排期 |
+| 14 张命途卡（`tarotbookcard01..14element`） | 当前以 `sprites/` 静态图近似 | 待定，无排期 |
 
 ### 15.3 待查证
 
 - **18 个孤儿 PNG**：`.gitignore` 掉的 `app/assets/sprites/` 有 253 个 PNG，`manifest.json` 引用 235 个。需确认剩余 18 个是 atlas 分片（应删）还是预留（应保留）。
 
-### 15.4 E3 人工验收未通过项
+### 15.4 tarot 资产的导出缺口（必须知道，否则会重复踩）
+
+全量解包数据已完整就位（`hsr_all_assets.sqlite3` 797 万条 / 9,901 个 `.block` / 105G），但**「数据在手」不等于「资产已导出」**。当前状态：
+
+| 项 | 状态 | 证据 |
+|---|---|---|
+| 资产索引 | ✅ 完整可用 | `SELECT COUNT(*) FROM assets` = 7,978,550 |
+| 124 个 prefab 的路径 | ✅ 已全部查明 | `container_l LIKE 'assets/asbres/ui/tarotbook/%' AND container_l LIKE '%.prefab'` |
+| 158 个 `.anim` 的路径 | ✅ 已全部查明 | 同上，`ui/animation/tarotbook/%` |
+| **prefab 本体（节点树 JSON）** | ❌ **未导出** | `source-dump/{probe-prefab,tarot-main-dump,tarot-main-dump2,tarot-main-names,tarot-prefabs}` 与 `tarot-dump/` 全部 **0 文件** |
+| **旧脚本产物** | ❌ **只有 7 个通用组件 JSON** | `exports/tarot-ui-all-blocks/`；日志写 `Finished exporting 107 assets` / `FILES=4350`，与产物不符 |
+
+**根因**：`export_tarot_ui_all_blocks.ps1` 硬编码了 21 个 block 哈希，对照 sqlite 的真实分布只覆盖了 20 个关键 block 中的 **10 个**。漏掉的是资产量最大的几个：
+
+| 漏掉的 block | tarot 资产数 |
+|---|---:|
+| `c7b2f65d4c4cf68f6019a10f5c535d2f` | 1,335 |
+| `5fa305fde9c53665a4caceadb445129d` | 1,023 |
+| `0c3c1fe882be95d337ffbb2c81fa43ac` | 1,004 |
+| `a2457e8800b4d2fe5565b1bb630eb82b` | 283 |
+| `a70f268126513a242ba88114eb240110` | 143 |
+| `26c347d519581601daffbfd03c60be6a` | 132 |
+| `09cae973350acd1061df72ee6b8e13f1` | 86 |
+| `f816d4b66c62210d86bc8c0833838f06` | 74 |
+| `16779d3492d72f6bb739bfbd95c437dd` | 66 |
+| `c523f37e2a138ead734d3509a0ee1339` | 62 |
+| **合计** | **4,208** |
+
+**唯一的运行环境限制**：`AnimeStudio.CLI` 是 .NET 程序，但依赖 `Texture2DDecoderNative.dll` / `AnimeStudio.FBXNative.dll` / Windows 版 `libSkiaSharp.dll` / `glfw3.dll`，**只能在 Windows x86-64 上跑**。在 macOS arm64 上会直接抛：
+
+```
+System.IO.FileLoadException: The assembly architecture is not compatible
+                          with the current process architecture.
+```
+
+**已有的跑法**（Windows 虚拟机 + `Z:` 盘映射）：
+
+```powershell
+& $cli (Join-Path $root "$hash.block") $out --game SR --export_type Dump `
+       --group_assets ByContainer `
+       --types GameObject,RectTransform,Transform,Image,Text,MonoBehaviour,Animator,AnimationClip --silent
+```
+
+关键在 `--export_type Dump`（不是 `Convert`）与 `--types` 里必须带 `GameObject,RectTransform,Transform`——只有 `Dump` 才产出节点树，`Convert` 只产出可渲染资产。这就是「7 个 JSON」与「124 个 prefab」的差别所在。
+
+**判定标准**：**不信日志，只信产物。** `Finished exporting N assets` 与 `find <out> -type f | wc -l` 必须一致；不一致时以产物为准，且不得在 PROGRESS 里记为「已导出」。
+
+### 15.5 E3 人工验收未通过项
 
 | # | 场景 | 判定 |
 |---|---|---|

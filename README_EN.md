@@ -135,21 +135,36 @@ Unpacked source (not in repo)   Build time                 Runtime
 
 ### 3.1 Ten-state rendering
 
-| State | Nodes | Corresponding prefab | Trigger |
+| State | Nodes | Actual prefab path (`assets/asbres/ui/tarotbook/`) | Trigger |
 |---|---:|---|---|
-| `entrance` | 342 | TarotBookMainEntrancePage | Default entry, `?state=entrance` |
-| `catalog` | 457 | TarotBookRealMainPage | Click entrance button |
-| `bookletCover` | 410 | TarotBookBookletPage / Cover | Click booklet in catalog |
-| `bookletPage` | 410 | TarotBookBookletPage / Page | Page-flip from cover |
-| `talk` | 271 | TarotBookMimiTalkPage | Click character in catalog |
-| `wikiDialog` | 246 | TarotBookWikiDialog / Normal | Click wiki in catalog |
-| `wikiError` | 246 | TarotBookWikiDialog / Error | Wiki error branch |
-| `mail` | 118 | TarotBookMailDialog | Click mail in catalog |
-| `star` | 147 | TarotBookStarPanelPage | Click star panel in catalog |
-| `reward` | 336 | TarotBookQuestRewardPage | Quest reward |
+| `entrance` | 342 | `tarotbookmainentrancepage.prefab` | Default entry, `?state=entrance` |
+| `catalog` | 457 | `tarotbookrealmainpage.prefab` | Click entrance button |
+| `bookletCover` | 410 | `booklet/tbbookletcoverpagecontent.prefab` | Click booklet in catalog |
+| `bookletPage` | 410 | `booklet/tbbookletbasicpagecontent.prefab` + `tbbooklettemplate{1..6}page{l,r}content` | Page-flip from cover |
+| `talk` | 271 | `tarotbookmimitalkpage.prefab` | Click character in catalog |
+| `wikiDialog` | 246 | `tarotbookwikidialog.prefab` (Normal) | Click wiki in catalog |
+| `wikiError` | 246 | **the same** `tarotbookwikidialog.prefab` (Error) | Wiki error branch |
+| `mail` | 118 | `tarotbookmaildialog.prefab` | Click mail in catalog |
+| `star` | 147 | `tarotbookstarpanelpage.prefab` | Click star panel in catalog |
+| `reward` | 336 | `tarotbookquestrewardpage.prefab` | Quest reward |
 | **Total** | **2983** | — | — |
 
 Result: every state renders on a 1920×1080 stage with absolute positioning from source AABBs, error ≤0.06px.
+
+**`wikiDialog` and `wikiError` are two states of one prefab**, not two pages. The transition between them is a state switch, not a route change — which directly determines how the FSM in §3.2 is built.
+
+#### 3.1.1 Full asset scale (and how it relates to the table above)
+
+The 2,983 nodes above cover **10 main-page prefabs**. The game's `assets/asbres/ui/tarotbook/` directory actually holds **124 `.prefab` files**; this project currently covers 10 of them:
+
+| Directory | Prefabs | Content | Status |
+|---|---:|---|---|
+| `ui/tarotbook/` (root) | 26 | 10 main pages + 14 dialogs (card detail / level-up / energy / sign / guide hints) | main pages done; 14 dialogs not started |
+| `ui/tarotbook/booklet/` | 26 | booklet content templates `tbbooklettemplate{1..6}page{l,r}content` + element components | only `basic` and `cover` included |
+| `ui/tarotbook/card/` | 14 | `tarotbookcard01element` … `14element` (14 path cards) | card symbols approximated with static art from `sprites/` |
+| `ui/tarotbook/widget/` | 58 | buttons / icons / list items / tab panels | partially approximated with CSS components |
+
+**Asset index**: `hsr_all_assets.sqlite3` (5.0G, 7,978,550 rows, 5 indexes) resolves any asset to its container path, source `.block`, PathID and offset. Assets whose container contains `tarotbook` total **10,407** (Sprite 787 / Texture2D 704 / AnimationClip 371 / Material 281 / Animator 139 / Mesh 11 / Shader 8 / MonoBehaviour 8,106).
 
 ### 3.2 State machine navigation
 
@@ -168,18 +183,20 @@ Two edges are "declared but unreachable in the DOM", recorded honestly:
 
 ### 3.3 Animation playback
 
-| Item | Value |
-|---|---:|
-| Clips | 37 (`_index.json`) / 38 files (`clips/`) |
-| Curves | 802 |
-| Keyframes | 1841 |
-| Bound to existing prefab root nodes | **678 / 802 (84.5%)** |
-| Unbound (listed in `app/data/unbound.json`) | 124 (15.5%) |
-| Distribution | catalog 528 / bookletCover 72 / bookletPage 72 / star 6 / other six states 0 |
+| Item | Value | Note |
+|---|---:|---|
+| Clips | 37 (`_index.json`) / 38 files (`clips/`) | **the translated set** |
+| Curves | 802 | same |
+| Keyframes | 1841 | |
+| Bound to existing prefab root nodes | **678 / 802 (84.5%)** | denominator is 802, not the game total |
+| Unbound (listed in `app/data/unbound.json`) | 124 (15.5%) | |
+| Distribution | catalog 528 / bookletCover 72 / bookletPage 72 / star 6 / other six states 0 | |
 
 Trigger: on entering a state, clips matching that node's name play via CSS `@keyframes`.
 
 **Six states have zero animation curves** (entrance / mail / reward / talk / wikiDialog / wikiError) — the source data has no node animations there. This is not missing work.
+
+> **Scope note**: the game's `assets/asbres/ui/animation/tarotbook/` directory holds **158 `.anim` files** and **371 `AnimationClip`s**. The 38 / 802 above is the "currently translated" scope — roughly 24% coverage. **Do not read 84.5% as "animation is 84.5% done"**: it means 678 of the 802 already-translated curves bind to existing prefab root nodes; the denominator is not the game total. The 120 untranslated `.anim` files cover card level-up (15), dialogs (~20), guides and buttons (~25), and looping animations (6).
 
 ### 3.4 Material effects
 
@@ -197,6 +214,8 @@ Trigger: on entering a state, clips matching that node's name play via CSS `@key
 | OneChannel | — | **C** | Same |
 
 Grade B: every parameter (`_MainSpeed` / `_MaskSpeed` / `_NoiseSpeed` / texture scale-offset) comes from the source material JSON, but the noise texture is not the original. Grade C: colour and blend mode only, no shader-source-level reconstruction.
+
+> **Coverage**: assets whose container contains `tarotbook` include **281 Material entries**; the 34 here cover about **12%**. The table grades the existing 34 one by one — it does not mean the material layer is complete. The remaining ~247 are concentrated in dialogs, card level-up and guide layers.
 
 ### 3.5 PWA and offline
 
@@ -776,6 +795,10 @@ See [SECURITY.md](./SECURITY.md) (if absent, contact the maintainer via an issue
 | 6 | `star` state has only 147 nodes | Panel-closed state | Known; `StarContent` never instantiated | [STATES.md](docs/STATES.md) |
 | 7 | 18 orphan PNGs | `sprites/` has 253 vs 235 referenced | To determine: atlas slices or true redundancy | §15.3 |
 | 8 | Gates cover only local Chromium | Firefox/Safari unverified | S3 scenario does not judge pixels | §14.1 |
+| 9 | **124 prefabs, only 10 covered** | 14 dialogs + 26 booklet templates + 58 widgets not included | Do not claim replication; see §3.1.1 | §15.4 |
+| 10 | **158 `.anim`, only 38 translated** | ~24% animation coverage | Do not read 84.5% binding as completion | §3.3 |
+| 11 | **281 Materials, only 34 graded** | ~12% material coverage | same | §3.4 |
+| 12 | **tarot block export effectively failed** | old script missed 10 blocks; `source-dump/*` empty | see §15.4; logs are not proof | §15.4 |
 
 ### 15.2 Unimplemented features
 
@@ -787,13 +810,62 @@ See [SECURITY.md](./SECURITY.md) (if absent, contact the maintainer via an issue
 | Audio | No assets in scope | Not planned |
 | Accounts / cloud saves / networking | Conflicts with pure-static design | Not planned |
 | Combat / gacha / progression / quests | Separate game systems; UI recreation only | Not planned |
-| Booklet narrative body text | Runtime text outside the unpack scope | `BLOCKED`, not planned |
+| Booklet narrative body text | Runtime text outside the unpack scope (**verified**: assets with `type='TextAsset'` whose container or name contains `tarot` = **0**) | `BLOCKED`, not planned |
+| 14 tarotbook dialogs | Outside the ten-state scope and missing interaction sources | Undecided, no schedule |
+| 14 path cards (`tarotbookcard01..14element`) | Currently approximated with static art from `sprites/` | Undecided, no schedule |
 
 ### 15.3 To be determined
 
 - **18 orphan PNGs**: the gitignored `app/assets/sprites/` holds 253 PNGs while `manifest.json` references 235. Determine whether the remaining 18 are atlas slices (delete) or reserved (keep).
 
-### 15.4 E3 manual acceptance — not passed
+### 15.4 tarot asset export gap (read this or you will repeat the mistake)
+
+The full unpacked dataset is in place (`hsr_all_assets.sqlite3` 7.98M rows / 9,901 `.block` files / 105G), but **"data in hand" is not "assets exported"**. Current state:
+
+| Item | Status | Evidence |
+|---|---|---|
+| Asset index | ✅ complete and usable | `SELECT COUNT(*) FROM assets` = 7,978,550 |
+| Paths of 124 prefabs | ✅ all resolved | `container_l LIKE 'assets/asbres/ui/tarotbook/%' AND container_l LIKE '%.prefab'` |
+| Paths of 158 `.anim` | ✅ all resolved | same, under `ui/animation/tarotbook/%` |
+| **Prefab bodies (node-tree JSON)** | ❌ **not exported** | `source-dump/{probe-prefab,tarot-main-dump,tarot-main-dump2,tarot-main-names,tarot-prefabs}` and `tarot-dump/` hold **0 files** |
+| **Old script output** | ❌ **only 7 generic component JSONs** | `exports/tarot-ui-all-blocks/`; the log says `Finished exporting 107 assets` / `FILES=4350`, which the output contradicts |
+
+**Root cause**: `export_tarot_ui_all_blocks.ps1` hardcodes 21 block hashes, which against the real distribution in sqlite covers only **10 of the 20** relevant blocks. The omitted ones are the largest:
+
+| Omitted block | tarot assets |
+|---|---:|
+| `c7b2f65d4c4cf68f6019a10f5c535d2f` | 1,335 |
+| `5fa305fde9c53665a4caceadb445129d` | 1,023 |
+| `0c3c1fe882be95d337ffbb2c81fa43ac` | 1,004 |
+| `a2457e8800b4d2fe5565b1bb630eb82b` | 283 |
+| `a70f268126513a242ba88114eb240110` | 143 |
+| `26c347d519581601daffbfd03c60be6a` | 132 |
+| `09cae973350acd1061df72ee6b8e13f1` | 86 |
+| `f816d4b66c62210d86bc8c0833838f06` | 74 |
+| `16779d3492d72f6bb739bfbd95c437dd` | 66 |
+| `c523f37e2a138ead734d3509a0ee1339` | 62 |
+| **Total** | **4,208** |
+
+**The one environment constraint**: `AnimeStudio.CLI` is a .NET program but depends on `Texture2DDecoderNative.dll` / `AnimeStudio.FBXNative.dll` / the Windows `libSkiaSharp.dll` / `glfw3.dll`, so it **runs only on Windows x86-64**. On macOS arm64 it throws immediately:
+
+```
+System.IO.FileLoadException: The assembly architecture is not compatible
+                          with the current process architecture.
+```
+
+**The working invocation** (Windows VM with a mapped `Z:` drive):
+
+```powershell
+& $cli (Join-Path $root "$hash.block") $out --game SR --export_type Dump `
+       --group_assets ByContainer `
+       --types GameObject,RectTransform,Transform,Image,Text,MonoBehaviour,Animator,AnimationClip --silent
+```
+
+The point is `--export_type Dump` (not `Convert`) plus `GameObject,RectTransform,Transform` in `--types` — only `Dump` produces a node tree; `Convert` only produces renderable assets. That is the difference between "7 JSONs" and "124 prefabs".
+
+**Pass/fail rule**: **never trust the log, only the output.** `Finished exporting N assets` must equal `find <out> -type f | wc -l`; when they disagree, the output wins and the run must not be recorded as exported.
+
+### 15.5 E3 manual acceptance — not passed
 
 | # | Scenario | Verdict |
 |---|---|---|
