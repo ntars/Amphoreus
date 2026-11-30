@@ -6,7 +6,7 @@
 
 > **Repository Description**
 >
-> `翁法罗斯 Amphoreus：「如我所书」的浏览器复刻，以及种子决定历史的世界模拟——十态界面、2983 个节点、802 条动画曲线全部来自解包数据，同种子必得同一结局。 | Amphoreus: a browser recreation of the Tarot Book UI plus a seed-driven world simulation — ten states, 2983 nodes and 802 animation curves derived from unpacked game data, same seed yields the same ending.`
+> `翁法罗斯 Amphoreus：「如我所书」的浏览器复刻，以及种子决定历史的世界模拟——十态界面、2983 个节点、802 条动画曲线全部来自解包数据，同种子必得同一结局。 | Amphoreus: a browser recreation of the Tarot Book UI from unpacked game data, plus a seed-driven world simulation.`
 >
 > **Topics** (20, English only)
 >
@@ -71,7 +71,7 @@ Porting it to the browser by redrawing from screenshots gives you something that
 
 ### 2.3 Core approach
 
-```
+```text
 Unpacked source (not in repo)   Build time                 Runtime
 ┌──────────────┐      ┌──────────────────┐      ┌─────────────────┐
 │ prefab dump  │─────▶│ build_layout.mjs │─────▶│ states/*.json   │
@@ -589,7 +589,7 @@ No network API. The public interfaces are the build scripts and runtime modules.
 
 ## 11. Directory Structure
 
-```
+```text
 Amphoreus/
 ├── app/                        # Runtime (JS reference)
 │   ├── index.html              # Single entry point
@@ -908,7 +908,7 @@ node tools/run_all.mjs    # Confirm the baseline is green before changing anythi
 
 [Conventional Commits](https://www.conventionalcommits.org/):
 
-```
+```text
 feat(spine): implement interleaved weight mesh sampling
 fix(layout): use aspect ratio at 45 degrees
 docs(fidelity): register wikiDialog material evidence gap
@@ -988,3 +988,16 @@ The third-party dependency summary, copyright boundaries and asset usage restric
 | [docs/ASSET_EXTRACTION.md](docs/ASSET_EXTRACTION.md) | Asset extraction workflow |
 | [docs/BASELINE.md](docs/BASELINE.md) | Baseline snapshot |
 | [NOTICE](./NOTICE) | Third-party dependencies and copyright boundaries |
+
+---
+
+## Related Files
+
+- Licence full text: [`LICENSE`](./LICENSE)
+- Third-party dependencies and copyright boundaries: [`THIRD-PARTY.md`](./NOTICE)
+- How to contribute: [`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- Vulnerability reporting: [`SECURITY.md`](./SECURITY.md)
+- Community code of conduct: [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)
+- Handover notes and current state: [`HANDOFF.md`](./HANDOFF.md), [`PROGRESS.md`](./PROGRESS.md)
+- Development conventions: [`AGENTS.md`](./AGENTS.md)
+- Chinese version: [`README.md`](./README.md)
