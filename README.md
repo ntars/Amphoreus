@@ -6,7 +6,7 @@
 
 > **仓库描述 / Description**
 >
-> `翁法罗斯 Amphoreus：「如我所书」的浏览器复刻，以及种子决定历史的世界模拟——十态界面、2983 个节点、802 条动画曲线全部来自解包数据，同种子必得同一结局。 | Amphoreus: a browser recreation of the Tarot Book UI plus a seed-driven world simulation — ten states, 2983 nodes and 802 animation curves derived from unpacked game data, same seed yields the same ending.`
+> `翁法罗斯 Amphoreus：「如我所书」的浏览器复刻，以及种子决定历史的世界模拟——十态界面、2983 个节点、802 条动画曲线全部来自解包数据，同种子必得同一结局。 | Amphoreus: a browser recreation of the Tarot Book UI from unpacked game data, plus a seed-driven world simulation.`
 >
 > **话题标签 / Topics**（20 个，仅英文）
 >
@@ -71,7 +71,7 @@
 
 ### 2.3 核心思路
 
-```
+```text
 解包源（不入库）              编译期                     运行时
 ┌──────────────┐      ┌──────────────────┐      ┌─────────────────┐
 │ prefab dump  │─────▶│ build_layout.mjs │─────▶│ states/*.json   │
@@ -589,7 +589,7 @@ node tools/verify_geometry.mjs --all --strict
 
 ## 十一、目录结构
 
-```
+```text
 Amphoreus/
 ├── app/                        # 运行时（JS 参照实现）
 │   ├── index.html              # 唯一入口
@@ -908,7 +908,7 @@ node tools/run_all.mjs    # 确认基线全绿再动手
 
 [Conventional Commits](https://www.conventionalcommits.org/zh-hans/)：
 
-```
+```text
 feat(spine): 实现交错权重网格采样
 fix(layout): 45° 时改用长宽比求解
 docs(fidelity): 登记 wikiDialog 材质证据缺口
@@ -988,3 +988,16 @@ Copyright © 2026 Amphoreus contributors. Licensed under MIT.
 | [docs/ASSET_EXTRACTION.md](docs/ASSET_EXTRACTION.md) | 素材提取流程 |
 | [docs/BASELINE.md](docs/BASELINE.md) | 基线快照 |
 | [NOTICE](./NOTICE) | 第三方依赖与版权边界 |
+
+---
+
+## 相关文件
+
+- 许可全文：[`LICENSE`](./LICENSE)
+- 第三方依赖与版权边界：[`NOTICE`](./NOTICE)
+- 参与方式与提交规范：[`CONTRIBUTING.md`](./CONTRIBUTING.md)
+- 漏洞上报渠道：[`SECURITY.md`](./SECURITY.md)
+- 社区行为规范：[`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md)
+- 交接说明与当前状态：[`HANDOFF.md`](./HANDOFF.md)、[`PROGRESS.md`](./PROGRESS.md)
+- 开发约定：[`AGENTS.md`](./AGENTS.md)
+- 英文版：[`README_EN.md`](./README_EN.md)
