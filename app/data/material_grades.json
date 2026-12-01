@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "note": "34 个材质的实现等级（A=逐像素等价 / B=可近似且差异可量化 / C=不可等价实现，需理由）。由 M1-05 定级，M6 复审。",
+  "grades": {
+    "UI_TarotBookEntry_1001_Glitch": {
+      "kind": "Glitch",
+      "grade": "B",
+      "reason": "RGB 分离 + 切片可用 CustomPainter 近似；原 shader 的精确 UV 噪声不可完全复现"
+    },
+    "UI_TarotBookEntry_1002_UVMove_Data": {
+      "kind": "UVMove",
+      "grade": "B",
+      "reason": "纹理平移等价于 ImageShader 的平移矩阵，可精确到像素"
+    },
+    "UI_TarotBookMailDialog_1001_ScreenScan": {
+      "kind": "Scanline",
+      "grade": "B",
+      "reason": "扫描线是周期性条纹叠加，Canvas 可逐行绘；缺少原 shader 的屏幕空间采样"
+    },
+    "UI_TarotBookSiri_1001_Airflow": {
+      "kind": "Flow",
+      "grade": "B",
+      "reason": "流光用线性渐变平移；原 shader 的噪声调制不可完全复现"
+    },
+    "UI_TarotBookSiri_1002_Ring": {
+      "kind": "Ring",
+      "grade": "B",
+      "reason": "环形进度用 Path + SweepGradient；边缘亮度衰减是近似"
+    },
+    "UI_TarotBookSiri_1003_Trail": {
+      "kind": "Trail",
+      "grade": "B",
+      "reason": "拖尾用历史帧叠加近似；原实现依赖多 pass"
+    },
+    "UI_TarotBookSiri_1004_Ring": {
+      "kind": "Ring",
+      "grade": "B",
+      "reason": "环形进度用 Path + SweepGradient；边缘亮度衰减是近似"
+    },
+    "UI_TarotBookSiri_1007_Flow": {
+      "kind": "Flow",
+      "grade": "B",
+      "reason": "流光用线性渐变平移；原 shader 的噪声调制不可完全复现"
+    },
+    "UI_TarotBookWiki_1006_UVMove_Glitch": {
+      "kind": "Glitch",
+      "grade": "B",
+      "reason": "RGB 分离 + 切片可用 CustomPainter 近似；原 shader 的精确 UV 噪声不可完全复现"
+    },
+    "UI_TarotBookWiki_1013_Glitch": {
+      "kind": "Glitch",
+      "grade": "B",
+      "reason": "RGB 分离 + 切片可用 CustomPainter 近似；原 shader 的精确 UV 噪声不可完全复现"
+    },
+    "UI_TarotBook_1009_DissolveSwirl_New": {
+      "kind": "Dissolve",
+      "grade": "C",
+      "reason": "需要逐像素阈值 + 噪声贴图，Flutter 无 shader 时只能截断为整体透明度；未使用 WebGL"
+    },
+    "UI_TarotBook_1038_Circle": {
+      "kind": "Other",
+      "grade": "C",
+      "reason": "未识别材质类型，无法给出实现路径；按 C 级处理并记录；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_1039_Dissolve_1": {
+      "kind": "Dissolve",
+      "grade": "C",
+      "reason": "需要逐像素阈值 + 噪声贴图，Flutter 无 shader 时只能截断为整体透明度；未使用 WebGL"
+    },
+    "UI_TarotBook_1046_Dissolve_1": {
+      "kind": "Dissolve",
+      "grade": "C",
+      "reason": "需要逐像素阈值 + 噪声贴图，Flutter 无 shader 时只能截断为整体透明度；未使用 WebGL"
+    },
+    "UI_TarotBook_1064_UVMove": {
+      "kind": "UVMove",
+      "grade": "B",
+      "reason": "纹理平移等价于 ImageShader 的平移矩阵，可精确到像素"
+    },
+    "UI_TarotBook_1066_UVmove_Data": {
+      "kind": "UVMove",
+      "grade": "B",
+      "reason": "纹理平移等价于 ImageShader 的平移矩阵，可精确到像素"
+    },
+    "UI_TarotBook_1068_RoundGlow": {
+      "kind": "Glow",
+      "grade": "B",
+      "reason": "外发光可用 BoxShadow/BlurImage 近似；原 shader 的多 pass 叠加是近似"
+    },
+    "UI_TarotBook_1069_DissolveSwirl_New": {
+      "kind": "Dissolve",
+      "grade": "C",
+      "reason": "需要逐像素阈值 + 噪声贴图，Flutter 无 shader 时只能截断为整体透明度；未使用 WebGL"
+    },
+    "UI_TarotBook_1070_UVMove": {
+      "kind": "UVMove",
+      "grade": "B",
+      "reason": "纹理平移等价于 ImageShader 的平移矩阵，可精确到像素"
+    },
+    "UI_TarotBook_1071_OneChannel": {
+      "kind": "OneChannel",
+      "grade": "C",
+      "reason": "单通道分离需 shader swizzle；Flutter 侧用 ColorFilter 近似，色偏不可避免；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_1072_Glow_On": {
+      "kind": "Glow",
+      "grade": "B",
+      "reason": "外发光可用 BoxShadow/BlurImage 近似；原 shader 的多 pass 叠加是近似"
+    },
+    "UI_TarotBook_1073_Glow_On": {
+      "kind": "Glow",
+      "grade": "B",
+      "reason": "外发光可用 BoxShadow/BlurImage 近似；原 shader 的多 pass 叠加是近似"
+    },
+    "UI_TarotBook_1074_UVMove": {
+      "kind": "UVMove",
+      "grade": "B",
+      "reason": "纹理平移等价于 ImageShader 的平移矩阵，可精确到像素"
+    },
+    "UI_TarotBook_Aura_33_OneChannel_641": {
+      "kind": "OneChannel",
+      "grade": "C",
+      "reason": "单通道分离需 shader swizzle；Flutter 侧用 ColorFilter 近似，色偏不可避免；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_Card_Dark": {
+      "kind": "Other",
+      "grade": "C",
+      "reason": "未识别材质类型，无法给出实现路径；按 C 级处理并记录；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_Error_1001_Scanline": {
+      "kind": "Scanline",
+      "grade": "B",
+      "reason": "扫描线是周期性条纹叠加，Canvas 可逐行绘；缺少原 shader 的屏幕空间采样"
+    },
+    "UI_TarotBook_Error_1002_Dissolve": {
+      "kind": "Dissolve",
+      "grade": "C",
+      "reason": "需要逐像素阈值 + 噪声贴图，Flutter 无 shader 时只能截断为整体透明度；未使用 WebGL"
+    },
+    "UI_TarotBook_Error_1006_Glitch": {
+      "kind": "Glitch",
+      "grade": "B",
+      "reason": "RGB 分离 + 切片可用 CustomPainter 近似；原 shader 的精确 UV 噪声不可完全复现"
+    },
+    "UI_TarotBook_Progress_Eff1": {
+      "kind": "Other",
+      "grade": "C",
+      "reason": "未识别材质类型，无法给出实现路径；按 C 级处理并记录；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_StarProgress_1": {
+      "kind": "Other",
+      "grade": "C",
+      "reason": "未识别材质类型，无法给出实现路径；按 C 级处理并记录；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_StarProgress_ComOutline1": {
+      "kind": "Other",
+      "grade": "C",
+      "reason": "未识别材质类型，无法给出实现路径；按 C 级处理并记录；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_StarProgress_ComOutline2": {
+      "kind": "Other",
+      "grade": "C",
+      "reason": "未识别材质类型，无法给出实现路径；按 C 级处理并记录；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    },
+    "UI_TarotBook_UVMove_02": {
+      "kind": "UVMove",
+      "grade": "B",
+      "reason": "纹理平移等价于 ImageShader 的平移矩阵，可精确到像素"
+    },
+    "UI_TarotBook__Aura_33_OneChannel_642": {
+      "kind": "OneChannel",
+      "grade": "C",
+      "reason": "单通道分离需 shader swizzle；Flutter 侧用 ColorFilter 近似，色偏不可避免；未使用 WebGL，逐像素差异无法用 CSS/Canvas 等价实现"
+    }
+  }
+}
