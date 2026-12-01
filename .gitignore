@@ -1,40 +1,52 @@
-__pycache__/
-*.py[cod]
-*.egg-info/
-
-data/*.db
-data/*.db-wal
-data/*.db-shm
-data/*.pid
-logs/
-*.log
-
-.DS_Store
-._*
-__MACOSX/
-
-.venv/
-venv/
-
-# Amphoreus Web v2.0 source-derived build
-dump/
-out/
+# 素材（R-AMP-03：唯一真源在仓库外，任何素材提交都算违规）
+assets/sprites/
+assets/fonts/
+assets/spine/
 app/assets/
-app/data/spine.json
-app/css/clips/
-verify/shots/
-docs/assets/extracted/
-node_modules/
+dump/
+raw/
+*.ttf
+*.otf
+*.skel.asset
+*.atlas
 
-# 迭代截图与外部参考素材（体积大，不入库）
-docs/screenshots/review/
-docs/screenshots/current/
-tools/reference/
-web/assets/codex/
+# Flutter / Dart 构建产物
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+coverage/
+
+# 生成代码与生成数据（由 tool/ 生成，不手改）
+lib/states/state_data.dart
+web/sw.js
+
+# 像素基准与迭代截图
+test/baseline/*.png
+docs/screenshots/
+verify/shots/
 
 # 本地工作与智能体数据
 .workbuddy/
 .learnings/
+logs/
+*.log
+temp/
 dist/
-app/css/clips.css
-dump.old/
+out/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# 系统
+.DS_Store
+._*
+__MACOSX/
+
+# 历史归档：本地保留，不入库（体积大且不参与构建）
+attic/
