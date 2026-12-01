@@ -1,14 +1,31 @@
-Amphoreus
-Copyright (c) 2026 Amphoreus contributors
+Amphoreus — 非官方玩家二创 · 研究性复刻
+Copyright 2026 the Amphoreus contributors
 
-本仓库采用 MIT 许可证，全文见 LICENSE。仓库内全部原创代码、文档与数据构建脚本
-均以 MIT 许可发布，无 Apache-2.0 或其他许可分区。
+本仓库同时包含三类内容，适用不同许可：
 
-同人声明
-本项目是《崩坏：星穹铁道》的同人实现，不用于商业用途。
-游戏及其中的地名、人物、设定、美术与音频素材版权归米哈游（miHoYo / HoYoverse）所有。
-仓库不包含游戏原始素材；由解包数据生成的中间产物不入库。
-本项目与米哈游无隶属、赞助或背书关系。
+1. 代码 —— lib/ · tool/ · test/ · web/ 下的原创代码
+   许可：Apache License 2.0，全文见 LICENSE。
 
-第三方依赖
-运行时不引入第三方 Python 包；网页部分不加载外部脚本、字体或图片。
+2. 原创文档 —— README.md · README_EN.md · docs/ 下由本项目撰写的部分
+   许可：MIT，全文见 LICENSE-MIT。
+
+3. 游戏素材 —— 贴图（PNG）· Spine（skel/atlas）· 动画（.anim 导出的 JSON）·
+   字体 RPG_CN.ttf · 由游戏数据导出的 assets/data/*.json
+   许可：**不属于上述任何许可**。版权归米哈游（miHoYo / HoYoverse）所有。
+   本项目对这些素材不作任何权利主张，仅作研究、学习与非商业展示之用。
+   **仓库不含游戏素材二进制**；素材由使用者从本机游戏客户端自行解包，
+   通过 tool/hsrext 生成到被 .gitignore 忽略的 paths（见 R-AMP-03）。
+
+字体单独声明：
+   assets/fonts/RPG_CN.ttf —— 版权归米哈游，**不属于 MIT**，也不属于 Apache-2.0。
+   该字体只能与从本机游戏客户端导出的同一素材集一起使用，不得单独分发。
+
+声明（与 README.md、应用内「关于」页逐字一致）：
+  · 本项目是非官方玩家二创作品。
+  · 本项目是研究性复刻，用于学习 Flutter Web 渲染与游戏 UI 结构分析。
+  · 本项目不用于任何商业用途。
+  · 本项目与米哈游（miHoYo / HoYoverse）无隶属、赞助或背书关系。
+  · 游戏素材版权归米哈游所有。
+  · RPG_CN.ttf 不属于 MIT 许可。
+
+第三方依赖的许可见各自 pubspec 与 LICENSE 文件；本 NOTICE 不改变它们的条款。
