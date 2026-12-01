@@ -1,0 +1,149 @@
+{
+ "schema": 1,
+ "generatedFrom": [
+  "hsr_all_assets.sqlite3 (tarotbooktitanicon Texture2D)",
+  "attic/legacy-2026-11/out/il2cpp/dump.cs (RogueTitanType)",
+  "attic/legacy-2026-11/dump/bookletCover.json (Image.color)"
+ ],
+ "total": 9,
+ "colorResolved": 1,
+ "colorBlocker": "九张 Texture2D 是白色单色蒙版（01_Ianos 72x72 RGBA32 平均 #fefefe alpha 74），配色只在 UI Image.m_Color；目标 CAB enable_type_tree=0 且无 MonoScript 定义，MonoBehaviour 读不出 typetree，285 个导出组件里 0 个含 m_Color",
+ "titans": [
+  {
+   "no": "01",
+   "id": "Ianos",
+   "sprite": "01_Ianos",
+   "texture": "01_Ianos",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/01_ianos.png",
+   "block": "2f4e25c68d38d98f42826436c18102b9.block",
+   "pathId": -1944439618298760562,
+   "hash": "cf5e4068b9bbc5b4",
+   "offset": 987508,
+   "rogueTitanType": 121,
+   "colorResolved": true,
+   "color": {
+    "hex": "#5a4b3a",
+    "rgba": [
+     0.3529,
+     0.2941,
+     0.2275,
+     1.0
+    ],
+    "source": "attic/legacy-2026-11/dump/bookletCover.json",
+    "node": "BtnTBSubCataBookTab/StatePanel/IconPanel/Icon"
+   }
+  },
+  {
+   "no": "02",
+   "id": "Talentum",
+   "sprite": "02_Talentum",
+   "texture": "02_Talentum",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/02_talentum.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": -2480801086205967957,
+   "hash": "71894643f31cca75",
+   "offset": 3112271,
+   "rogueTitanType": 130,
+   "colorResolved": false,
+   "color": null
+  },
+  {
+   "no": "03",
+   "id": "Olonyx",
+   "sprite": "03_Olonyx",
+   "texture": "03_Olonyx",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/03_olonyx.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": -604820061423960247,
+   "hash": "7715e49240900627",
+   "offset": 3114212,
+   "rogueTitanType": 129,
+   "colorResolved": false,
+   "color": null
+  },
+  {
+   "no": "04",
+   "id": "Georia",
+   "sprite": "04_Georia",
+   "texture": "04_Georia",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/04_georia.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": -4700461996160711233,
+   "hash": "3ee87236f1e5daf3",
+   "offset": 3116591,
+   "rogueTitanType": null,
+   "colorResolved": false,
+   "color": null
+  },
+  {
+   "no": "05",
+   "id": "Phageina",
+   "sprite": "05_Phageina",
+   "texture": "05_Phageina",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/05_phageina.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": -1861162232590438082,
+   "hash": "1a9b7d1385bd9489",
+   "offset": 3118783,
+   "rogueTitanType": 122,
+   "colorResolved": false,
+   "color": null
+  },
+  {
+   "no": "06",
+   "id": "Aigle",
+   "sprite": "06_Aigle",
+   "texture": "06_Aigle",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/06_aigle.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": 2970773724975757246,
+   "hash": "30621a78fa5e4c10",
+   "offset": 3120603,
+   "rogueTitanType": 126,
+   "colorResolved": false,
+   "color": null
+  },
+  {
+   "no": "07",
+   "id": "Kephale",
+   "sprite": "07_Kephale",
+   "texture": "07_Kephale",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/07_kephale.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": 3411786876874098121,
+   "hash": "9a5cefda9b09ef78",
+   "offset": 3122642,
+   "rogueTitanType": 128,
+   "colorResolved": false,
+   "color": null
+  },
+  {
+   "no": "08",
+   "id": "Cerces",
+   "sprite": "08_Cerces",
+   "texture": "08_Cerces",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/08_cerces.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": -2186701262950214526,
+   "hash": "e07016e1db3b48e2",
+   "offset": 3124772,
+   "rogueTitanType": 127,
+   "colorResolved": false,
+   "color": null
+  },
+  {
+   "no": "09",
+   "id": "Moneta",
+   "sprite": "09_Moneta",
+   "texture": "09_Moneta",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/09_moneta.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block",
+   "pathId": -4012484113561919756,
+   "hash": "7f60f423a7181297",
+   "offset": 3126777,
+   "rogueTitanType": 120,
+   "colorResolved": false,
+   "color": null
+  }
+ ]
+}
