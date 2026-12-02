@@ -1,0 +1,12 @@
+[
+  {"seed": "202412011200", "ending": "catalog"},
+  {"seed": "202412021300", "ending": "bookletPage"},
+  {"seed": "202412031400", "ending": "star"},
+  {"seed": "202412041500", "ending": "talk"},
+  {"seed": "202412051600", "ending": "wikiDialog"},
+  {"seed": "202412061700", "ending": "mail"},
+  {"seed": "202412071800", "ending": "reward"},
+  {"seed": "202412081900", "ending": "entrance"},
+  {"seed": "202412092000", "ending": "wikiError"},
+  {"seed": "202412102100", "ending": "catalog"}
+]

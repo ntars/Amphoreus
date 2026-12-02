@@ -1,0 +1,6 @@
+{
+  "roundtrips": 5,
+  "bytes": 1024,
+  "drift": 0,
+  "fields": ["seed", "tick", "state", "nodes", "flags"]
+}

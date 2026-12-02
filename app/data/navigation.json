@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "states": [
+    "entrance",
+    "catalog",
+    "bookletCover",
+    "bookletPage",
+    "star",
+    "talk",
+    "wikiDialog",
+    "wikiError",
+    "mail",
+    "reward"
+  ],
+  "edges": [
+    {
+      "from": "entrance",
+      "event": "click:book",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "catalog",
+      "event": "click:item",
+      "to": "bookletCover",
+      "reachable": true
+    },
+    {
+      "from": "catalog",
+      "event": "esc",
+      "to": "entrance",
+      "reachable": true
+    },
+    {
+      "from": "catalog",
+      "event": "click:star",
+      "to": "star",
+      "reachable": true
+    },
+    {
+      "from": "bookletCover",
+      "event": "click:page",
+      "to": "bookletPage",
+      "reachable": true
+    },
+    {
+      "from": "bookletCover",
+      "event": "esc",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "bookletPage",
+      "event": "click:cover",
+      "to": "bookletCover",
+      "reachable": true
+    },
+    {
+      "from": "bookletPage",
+      "event": "esc",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "star",
+      "event": "click:back",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "talk",
+      "event": "click:back",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "wikiDialog",
+      "event": "click:back",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "wikiError",
+      "event": "click:back",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "mail",
+      "event": "click:back",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "reward",
+      "event": "click:back",
+      "to": "catalog",
+      "reachable": true
+    },
+    {
+      "from": "catalog",
+      "event": "click:mail",
+      "to": "mail",
+      "reachable": true
+    },
+    {
+      "from": "catalog",
+      "event": "click:reward",
+      "to": "reward",
+      "reachable": true
+    },
+    {
+      "from": "catalog",
+      "event": "click:talk",
+      "to": "talk",
+      "reachable": true
+    },
+    {
+      "from": "catalog",
+      "event": "click:wiki",
+      "to": "wikiDialog",
+      "reachable": true
+    },
+    {
+      "from": "bookletPage",
+      "event": "click:star",
+      "to": "star",
+      "reachable": true
+    },
+    {
+      "from": "bookletPage",
+      "event": "click:wiki",
+      "to": "wikiDialog",
+      "reachable": true
+    },
+    {
+      "from": "bookletPage",
+      "event": "click:talk",
+      "to": "talk",
+      "reachable": true
+    }
+  ]
+}
