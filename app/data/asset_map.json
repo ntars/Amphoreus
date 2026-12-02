@@ -1,0 +1,2554 @@
+{
+  "prefabs": [
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletbasicpagecontent.prefab",
+      "basename": "tbbookletbasicpagecontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletcatalogcontent.prefab",
+      "basename": "tbbookletcatalogcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletcharacterpagecontent.prefab",
+      "basename": "tbbookletcharacterpagecontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletcoverpagecontent.prefab",
+      "basename": "tbbookletcoverpagecontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletendpagecontent.prefab",
+      "basename": "tbbookletendpagecontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletimageelement.prefab",
+      "basename": "tbbookletimageelement",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletmaincatalogcontent_1.prefab",
+      "basename": "tbbookletmaincatalogcontent_1",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletsentenceelement.prefab",
+      "basename": "tbbookletsentenceelement",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletsptextelement.prefab",
+      "basename": "tbbookletsptextelement",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletsubcatalogcontent.prefab",
+      "basename": "tbbookletsubcatalogcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate1pagebg_eff.prefab",
+      "basename": "tbbooklettemplate1pagebg_eff",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate1pagelcontent.prefab",
+      "basename": "tbbooklettemplate1pagelcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate1pagercontent.prefab",
+      "basename": "tbbooklettemplate1pagercontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate2pagelcontent.prefab",
+      "basename": "tbbooklettemplate2pagelcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate2pagercontent.prefab",
+      "basename": "tbbooklettemplate2pagercontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate3pagebg_eff.prefab",
+      "basename": "tbbooklettemplate3pagebg_eff",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate3pagelcontent.prefab",
+      "basename": "tbbooklettemplate3pagelcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate3pagercontent.prefab",
+      "basename": "tbbooklettemplate3pagercontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate4pagelcontent.prefab",
+      "basename": "tbbooklettemplate4pagelcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate4pagercontent.prefab",
+      "basename": "tbbooklettemplate4pagercontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate5pagelcontent.prefab",
+      "basename": "tbbooklettemplate5pagelcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate5pagercontent.prefab",
+      "basename": "tbbooklettemplate5pagercontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate6pagelcontent.prefab",
+      "basename": "tbbooklettemplate6pagelcontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettemplate6pagercontent.prefab",
+      "basename": "tbbooklettemplate6pagercontent",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettextelement.prefab",
+      "basename": "tbbooklettextelement",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbooklettitleelement.prefab",
+      "basename": "tbbooklettitleelement",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/booklet/tbbookletunderlinetextelement.prefab",
+      "basename": "tbbookletunderlinetextelement",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard01element.prefab",
+      "basename": "tarotbookcard01element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard03element.prefab",
+      "basename": "tarotbookcard03element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard04element.prefab",
+      "basename": "tarotbookcard04element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard05element.prefab",
+      "basename": "tarotbookcard05element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard06element.prefab",
+      "basename": "tarotbookcard06element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard07element.prefab",
+      "basename": "tarotbookcard07element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard08element.prefab",
+      "basename": "tarotbookcard08element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard09element.prefab",
+      "basename": "tarotbookcard09element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard10element.prefab",
+      "basename": "tarotbookcard10element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard11element.prefab",
+      "basename": "tarotbookcard11element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard12element.prefab",
+      "basename": "tarotbookcard12element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard13element.prefab",
+      "basename": "tarotbookcard13element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/card/tarotbookcard14element.prefab",
+      "basename": "tarotbookcard14element",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/eff_tarotbookmimiloop_lod0.prefab",
+      "basename": "eff_tarotbookmimiloop_lod0",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/eff_tarotbookmimiloop_lod1.prefab",
+      "basename": "eff_tarotbookmimiloop_lod1",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/eff_tarotbookmimiopen_lod0.prefab",
+      "basename": "eff_tarotbookmimiopen_lod0",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/eff_tarotbookmimiopen_lod1.prefab",
+      "basename": "eff_tarotbookmimiopen_lod1",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookbookletpage.prefab",
+      "basename": "tarotbookbookletpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookcarddetaildialog.prefab",
+      "basename": "tarotbookcarddetaildialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookcardlevelupdialog.prefab",
+      "basename": "tarotbookcardlevelupdialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookclosemainpage.prefab",
+      "basename": "tarotbookclosemainpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookenergydetaildialog.prefab",
+      "basename": "tarotbookenergydetaildialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookenergyhintdialog.prefab",
+      "basename": "tarotbookenergyhintdialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookguidebtntyperect.prefab",
+      "basename": "tarotbookguidebtntyperect",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookguidetalkhint.prefab",
+      "basename": "tarotbookguidetalkhint",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookguidetalksphint.prefab",
+      "basename": "tarotbookguidetalksphint",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookmaildialog.prefab",
+      "basename": "tarotbookmaildialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookmainentranceerrordialog.prefab",
+      "basename": "tarotbookmainentranceerrordialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookmainentrancepage.prefab",
+      "basename": "tarotbookmainentrancepage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookmimitalkpage.prefab",
+      "basename": "tarotbookmimitalkpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbooknewsigndialog.prefab",
+      "basename": "tarotbooknewsigndialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookopenmainpage.prefab",
+      "basename": "tarotbookopenmainpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookpagetruntest.prefab",
+      "basename": "tarotbookpagetruntest",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookquestrewardpage.prefab",
+      "basename": "tarotbookquestrewardpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookrealmainpage.prefab",
+      "basename": "tarotbookrealmainpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbooksigndialog.prefab",
+      "basename": "tarotbooksigndialog",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbooksptalkpage.prefab",
+      "basename": "tarotbooksptalkpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/tarotbookstarpanelpage.prefab",
+      "basename": "tarotbookstarpanelpage",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btnrealmainfunction.prefab",
+      "basename": "btnrealmainfunction",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btntarotbookcomreward.prefab",
+      "basename": "btntarotbookcomreward",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btntarotbookframetext2a.prefab",
+      "basename": "btntarotbookframetext2a",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btntarotbookmainentrance.prefab",
+      "basename": "btntarotbookmainentrance",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btntarotbookmainentrancesp.prefab",
+      "basename": "btntarotbookmainentrancesp",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btntbcatastory.prefab",
+      "basename": "btntbcatastory",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btntbchartoption.prefab",
+      "basename": "btntbchartoption",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/btntbsubcatabooktab.prefab",
+      "basename": "btntbsubcatabooktab",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/entrytarotbook.prefab",
+      "basename": "entrytarotbook",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbook_text3d.prefab",
+      "basename": "tarotbook_text3d",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookbtnarrow.prefab",
+      "basename": "tarotbookbtnarrow",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookbtnauto.prefab",
+      "basename": "tarotbookbtnauto",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookbtnclose.prefab",
+      "basename": "tarotbookbtnclose",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookbtngotoread.prefab",
+      "basename": "tarotbookbtngotoread",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookbtnreplay.prefab",
+      "basename": "tarotbookbtnreplay",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookcardupitem.prefab",
+      "basename": "tarotbookcardupitem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookcardupstaritem.prefab",
+      "basename": "tarotbookcardupstaritem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookcomhintpanel.prefab",
+      "basename": "tarotbookcomhintpanel",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookcomroundbtn.prefab",
+      "basename": "tarotbookcomroundbtn",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookerrortextitem.prefab",
+      "basename": "tarotbookerrortextitem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookguideline.prefab",
+      "basename": "tarotbookguideline",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmailinfoitem.prefab",
+      "basename": "tarotbookmailinfoitem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmailselecttab.prefab",
+      "basename": "tarotbookmailselecttab",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmainentrancebtnswitch.prefab",
+      "basename": "tarotbookmainentrancebtnswitch",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmainiconbook.prefab",
+      "basename": "tarotbookmainiconbook",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmainiconmail.prefab",
+      "basename": "tarotbookmainiconmail",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmainiconmem.prefab",
+      "basename": "tarotbookmainiconmem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmainiconpaper.prefab",
+      "basename": "tarotbookmainiconpaper",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmainiconstar.prefab",
+      "basename": "tarotbookmainiconstar",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookmainiconwiki.prefab",
+      "basename": "tarotbookmainiconwiki",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookrewardinfoitem.prefab",
+      "basename": "tarotbookrewardinfoitem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookrewardtab.prefab",
+      "basename": "tarotbookrewardtab",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookrewardtoptabarea.prefab",
+      "basename": "tarotbookrewardtoptabarea",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookscreenbg.prefab",
+      "basename": "tarotbookscreenbg",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbookstarline.prefab",
+      "basename": "tarotbookstarline",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbooktalkinfoitem.prefab",
+      "basename": "tarotbooktalkinfoitem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbooktalkselecttab.prefab",
+      "basename": "tarotbooktalkselecttab",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tarotbooktimelinetimeblock.prefab",
+      "basename": "tarotbooktimelinetimeblock",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbbookarrowpanel.prefab",
+      "basename": "tbbookarrowpanel",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbbookbtnarrow.prefab",
+      "basename": "tbbookbtnarrow",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbbookbtnarrowright.prefab",
+      "basename": "tbbookbtnarrowright",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbbooktabpanel.prefab",
+      "basename": "tbbooktabpanel",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbbtncheck.prefab",
+      "basename": "tbbtncheck",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbbtncrystal.prefab",
+      "basename": "tbbtncrystal",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbcarditem.prefab",
+      "basename": "tbcarditem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbmainbookpagging.prefab",
+      "basename": "tbmainbookpagging",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbmainbookstorypagepanel.prefab",
+      "basename": "tbmainbookstorypagepanel",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbmaincatatab.prefab",
+      "basename": "tbmaincatatab",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbmimitalkbtnchoose.prefab",
+      "basename": "tbmimitalkbtnchoose",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbmimitalkbtnreview.prefab",
+      "basename": "tbmimitalkbtnreview",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbstarpanelcarditem.prefab",
+      "basename": "tbstarpanelcarditem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbstarpanelcentercarditem.prefab",
+      "basename": "tbstarpanelcentercarditem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbstorydescrtext.prefab",
+      "basename": "tbstorydescrtext",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbstorystaritem.prefab",
+      "basename": "tbstorystaritem",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tbstorystarpanel.prefab",
+      "basename": "tbstorystarpanel",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/tarotbook/widget/tppopupcarddetail.prefab",
+      "basename": "tppopupcarddetail",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/ui3d/tarotbook/model/tbbookhalfopenpaper.prefab",
+      "basename": "tbbookhalfopenpaper",
+      "source_file": null,
+      "PathID": null
+    },
+    {
+      "container_path": "assets/asbres/ui/ui3d/tarotbook/model/tbbookmodel.prefab",
+      "basename": "tbbookmodel",
+      "source_file": null,
+      "PathID": null
+    }
+  ],
+  "anims": [
+    {
+      "name": "CardItemHintLoop",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -8623945835639570337
+    },
+    {
+      "name": "CardItemNone",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 8257193569641500689
+    },
+    {
+      "name": "CardItemShow",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 6449918222325266795
+    },
+    {
+      "name": "CardItemShowDown",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6041295706881048323
+    },
+    {
+      "name": "CardItemShowUp",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 4099188014492561085
+    },
+    {
+      "name": "CardUpStarLight",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1851452764702227045
+    },
+    {
+      "name": "Checked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -3252555416106183348
+    },
+    {
+      "name": "Checked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 5248087344596018938
+    },
+    {
+      "name": "Checked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -6165498039329151790
+    },
+    {
+      "name": "Checked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 673749150007030106
+    },
+    {
+      "name": "Checked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2984294292920757623
+    },
+    {
+      "name": "Checked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 3216186211570976346
+    },
+    {
+      "name": "Checked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -1380784269091823874
+    },
+    {
+      "name": "Checked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5858472476097693288
+    },
+    {
+      "name": "Checked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8551254749115767979
+    },
+    {
+      "name": "Checked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1388169546296549955
+    },
+    {
+      "name": "Checked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -9023798846118743256
+    },
+    {
+      "name": "Disabled",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 6223323530707948227
+    },
+    {
+      "name": "Disabled",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -6333168488932273652
+    },
+    {
+      "name": "Disabled",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2705553128085352443
+    },
+    {
+      "name": "Disabled",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -4007349877637958351
+    },
+    {
+      "name": "Disabled",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -650052637762293044
+    },
+    {
+      "name": "Disabled",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 5754509384849208941
+    },
+    {
+      "name": "Disabled",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -1009754497069420786
+    },
+    {
+      "name": "Disabled",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 5245265979321779064
+    },
+    {
+      "name": "Disabled",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 1568854786100302749
+    },
+    {
+      "name": "Disabled",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -8898104636517420795
+    },
+    {
+      "name": "Disabled",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -6356086361702588412
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5410593407391418197
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 325456204320588392
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 4162532866691920656
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2577390638453949930
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -2739083344109624313
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -367817655154611493
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 3259593436288128333
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 4775577647932893951
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6303677420989194222
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1110765002079495659
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6460563096544258942
+    },
+    {
+      "name": "Disabled",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1481199778694078194
+    },
+    {
+      "name": "Disabled",
+      "source_file": "accecae732b039494dd13c6b523e1c2a.block",
+      "PathID": 2677288043465155318
+    },
+    {
+      "name": "Disabled",
+      "source_file": "bb57c01f1127cb5be3cacd3004f8e3f9.block",
+      "PathID": -85881875839248470
+    },
+    {
+      "name": "EntryTarotBook_Loop",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 7688699559981861429
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -3356177187698810259
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 495623232384343322
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -8854359045188306735
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -8976525210222856783
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -8744278231125270701
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2135335874232647577
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 895075563096823000
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 3192167097655922946
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -6742956244108972284
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 734962870768416731
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -7053083369339691012
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7372707099538463640
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -8913704493583794877
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2324390747682430546
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -7233693316042645402
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1567709220503780679
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -8001440223694077688
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -4252056737816562468
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2968201355464126719
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5531070193177341751
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5283674807104722992
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5055091123417595127
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -8649440888370031416
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "accecae732b039494dd13c6b523e1c2a.block",
+      "PathID": -3769258750940665270
+    },
+    {
+      "name": "Highlighted",
+      "source_file": "bb57c01f1127cb5be3cacd3004f8e3f9.block",
+      "PathID": -4924309313952619871
+    },
+    {
+      "name": "KeywordPopUp",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 6490482883778816552
+    },
+    {
+      "name": "Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 97071033217442561
+    },
+    {
+      "name": "Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 3465048886652299630
+    },
+    {
+      "name": "Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -8943105132378914429
+    },
+    {
+      "name": "Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7600948415360574265
+    },
+    {
+      "name": "Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -3943949484196223828
+    },
+    {
+      "name": "Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 416485029269742339
+    },
+    {
+      "name": "Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 8157004262233342145
+    },
+    {
+      "name": "Normal",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -5733569226227317318
+    },
+    {
+      "name": "Normal",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 4284001232348992094
+    },
+    {
+      "name": "Normal",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 1716932357477935374
+    },
+    {
+      "name": "Normal",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -1273600592120166991
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1909903896670050725
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2703110342513213638
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5818535177242133166
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5774936800495401638
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1259744066232260660
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 6113428484361952354
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1754578642897079824
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5313601331375413222
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 6937207349237248380
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 6596306349153059606
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 878425153692350514
+    },
+    {
+      "name": "Normal",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1594054069480979812
+    },
+    {
+      "name": "Normal",
+      "source_file": "accecae732b039494dd13c6b523e1c2a.block",
+      "PathID": 5449848366008905802
+    },
+    {
+      "name": "Normal",
+      "source_file": "bb57c01f1127cb5be3cacd3004f8e3f9.block",
+      "PathID": 7278002023853815340
+    },
+    {
+      "name": "ParticleCardStandby_FadeIn",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 8888565435659252476
+    },
+    {
+      "name": "PopUpCardDetail_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1982371824943980469
+    },
+    {
+      "name": "Pressed",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -4618661448355424083
+    },
+    {
+      "name": "Pressed",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -8033474232322689566
+    },
+    {
+      "name": "Pressed",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 2967474394580745879
+    },
+    {
+      "name": "Pressed",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2053385845578472420
+    },
+    {
+      "name": "Pressed",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -5673689783557362387
+    },
+    {
+      "name": "Pressed",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 5698223553549653197
+    },
+    {
+      "name": "Pressed",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7882852118071612933
+    },
+    {
+      "name": "Pressed",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -8226395824449403919
+    },
+    {
+      "name": "Pressed",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -6754850697311273439
+    },
+    {
+      "name": "Pressed",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 922265911450266662
+    },
+    {
+      "name": "Pressed",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 1309268977449496572
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6356625178093840952
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2156022167897961631
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -7178873421323893634
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -4060477359634603368
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2498141119825151477
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5271144269471608107
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1439689931383207359
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1831884648702601754
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7749907363918014650
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8739880628527339263
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1308229689431526747
+    },
+    {
+      "name": "Pressed",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -360498993126527599
+    },
+    {
+      "name": "Pressed",
+      "source_file": "accecae732b039494dd13c6b523e1c2a.block",
+      "PathID": 7309214568953548761
+    },
+    {
+      "name": "Pressed",
+      "source_file": "bb57c01f1127cb5be3cacd3004f8e3f9.block",
+      "PathID": 3705657622524299484
+    },
+    {
+      "name": "Selected",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -3382915665514640674
+    },
+    {
+      "name": "Selected",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -6055745220125728817
+    },
+    {
+      "name": "Selected",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 2508664466767826929
+    },
+    {
+      "name": "Selected",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7928137215958549575
+    },
+    {
+      "name": "Selected",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7283312955050509851
+    },
+    {
+      "name": "Selected",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7982257875042443830
+    },
+    {
+      "name": "Selected",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 2335179938939967115
+    },
+    {
+      "name": "Selected",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -755750937332310861
+    },
+    {
+      "name": "Selected",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 3912319716073329323
+    },
+    {
+      "name": "Selected",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -2383982069853268593
+    },
+    {
+      "name": "Selected",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 1105201203679399548
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1647675869903453334
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8579989872789553448
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -136734627679175858
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -7074069554232740968
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2106889355857792072
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1984415152575805513
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1823485890557310
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -3150428783999087714
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8987492657382687569
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 394322978828968154
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -2334817650948176208
+    },
+    {
+      "name": "Selected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 6307087192321984321
+    },
+    {
+      "name": "Selected",
+      "source_file": "accecae732b039494dd13c6b523e1c2a.block",
+      "PathID": 382848589787820219
+    },
+    {
+      "name": "Selected",
+      "source_file": "bb57c01f1127cb5be3cacd3004f8e3f9.block",
+      "PathID": 3662972568019676158
+    },
+    {
+      "name": "TBBookAstrolabeIdle",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -4573172811501669343
+    },
+    {
+      "name": "TBBookAstrolabeToClose",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 5844751299711024742
+    },
+    {
+      "name": "TBBookAstrolabeToMain",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -1437933737694229888
+    },
+    {
+      "name": "TBBookBookHideControlBookClosed",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 8817200130879567255
+    },
+    {
+      "name": "TBBookBookHideControl_FirstFadeIn",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 8296498058797305653
+    },
+    {
+      "name": "TBBookBookHideControl_Hide",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -4473117503440969885
+    },
+    {
+      "name": "TBBookBookHideControl_HideToShow_Book",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 346803460344219498
+    },
+    {
+      "name": "TBBookBookHideControl_Show",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 8526770980477131630
+    },
+    {
+      "name": "TBBookBookHideControl_ShowToHide",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -5860305101740545102
+    },
+    {
+      "name": "TBBookBookStage1Show",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -2151543904421406050
+    },
+    {
+      "name": "TBBookCameraControl_Phase1",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -8782785325315393360
+    },
+    {
+      "name": "TBBookCameraControl_Phase2",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -217214023633356802
+    },
+    {
+      "name": "TBBookCameraControl_Phase2LoginFadeIn",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 6793864755104028681
+    },
+    {
+      "name": "TBBookCardIdle",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 8871830676286150446
+    },
+    {
+      "name": "TBBookCardLoop2_FadeIn",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 9190771861794218080
+    },
+    {
+      "name": "TBBookCardToHalfOpen",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -5576384376507258292
+    },
+    {
+      "name": "TBBookCardToMain",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -4344633914585942157
+    },
+    {
+      "name": "TBBookCloseFadeIn",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -6702831317253923941
+    },
+    {
+      "name": "TBBookEnv_Blue",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -1885456236847434084
+    },
+    {
+      "name": "TBBookEnv_Pink",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -2136806065918258796
+    },
+    {
+      "name": "TBBookHalfOpenIdle",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -7181841035716407038
+    },
+    {
+      "name": "TBBookHalfOpenToMain",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -7711267653438546641
+    },
+    {
+      "name": "TBBookLoginFadeIn",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -8107126212580821723
+    },
+    {
+      "name": "TBBookMImiToMain",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 1972854907748461959
+    },
+    {
+      "name": "TBBookMainEntraIdle",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 4582937719891003683
+    },
+    {
+      "name": "TBBookMainEntranceToCard",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -9181554470018463414
+    },
+    {
+      "name": "TBBookMainFadeIn",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 572584221076859488
+    },
+    {
+      "name": "TBBookMainFadeIn2",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -4118598086701841998
+    },
+    {
+      "name": "TBBookMainToAstrolabe",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 7067060964744503487
+    },
+    {
+      "name": "TBBookMainToHalfOpen",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -3229515603481380201
+    },
+    {
+      "name": "TBBookMainToMimi",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -5337618544447210765
+    },
+    {
+      "name": "TBBookMainToStory",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -1605083452534407762
+    },
+    {
+      "name": "TBBookMimiIdle",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 4671418202503894795
+    },
+    {
+      "name": "TBBookMimi_Loop",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -7294694233886494972
+    },
+    {
+      "name": "TBBookOpenToRead",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 8007987792984334101
+    },
+    {
+      "name": "TBBookReadIdle",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 4182265108779654842
+    },
+    {
+      "name": "TBBookReadToAstrolabe",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 1764870733353349273
+    },
+    {
+      "name": "TBBookReadToCard",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 1389867815434484768
+    },
+    {
+      "name": "TBBookReadToOpen",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -7609158629400190158
+    },
+    {
+      "name": "TBBookRing_Loop",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -3962411765058415176
+    },
+    {
+      "name": "TBBookStarCard",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -4834844819940225971
+    },
+    {
+      "name": "TBBookStarLoop",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 5716598470246443965
+    },
+    {
+      "name": "TBBookStarLoop_Reflect",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 4076484781093851400
+    },
+    {
+      "name": "TBBookStarPanelBg_Loop",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": -2688896855252054971
+    },
+    {
+      "name": "TBBookStoryToMain",
+      "source_file": "c7b2f65d4c4cf68f6019a10f5c535d2f.block",
+      "PathID": 3718966369786234355
+    },
+    {
+      "name": "TBBookletCatalogContent_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -4792954918354749100
+    },
+    {
+      "name": "TBBookletCatalogContent_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1476039053199965933
+    },
+    {
+      "name": "TBBookletCoverPageContent_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 17508817416534103
+    },
+    {
+      "name": "TBBookletCoverPageContent_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 3818989047698774500
+    },
+    {
+      "name": "TBBtnCataStory_Hint",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 5850110849157106084
+    },
+    {
+      "name": "TabControlFocused",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -2356301429795691665
+    },
+    {
+      "name": "TabControlFocused",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2475480758306662727
+    },
+    {
+      "name": "TabControlFocused",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8041898581622550737
+    },
+    {
+      "name": "TabControlUnfocused",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -8364377196223407687
+    },
+    {
+      "name": "TabControlUnfocused",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -4771145055766439829
+    },
+    {
+      "name": "TabControlUnfocused",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6576916684140223680
+    },
+    {
+      "name": "TarotBookAssistantIconLoop_Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 6559875468268183082
+    },
+    {
+      "name": "TarotBookAssistantIconLoop_SP",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -1193134675525014227
+    },
+    {
+      "name": "TarotBookBookletBtn_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1141814738319927389
+    },
+    {
+      "name": "TarotBookBookletPageRefresh_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 3899038378439334656
+    },
+    {
+      "name": "TarotBookBookletPageRefresh_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2959942582683852895
+    },
+    {
+      "name": "TarotBookBookletPage_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5905965392731775445
+    },
+    {
+      "name": "TarotBookBookletPage_FadeIn3",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 3754929157884524474
+    },
+    {
+      "name": "TarotBookBookletPage_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 4970690159955237615
+    },
+    {
+      "name": "TarotBookBookletTopBtn_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8214326425937996258
+    },
+    {
+      "name": "TarotBookBottomGoToHintFadeIn",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -5617853982584715486
+    },
+    {
+      "name": "TarotBookCardLevelUp0",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7298074238979245519
+    },
+    {
+      "name": "TarotBookCardLevelUp0to1",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1242065792351682557
+    },
+    {
+      "name": "TarotBookCardLevelUp1",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -9037696864768449122
+    },
+    {
+      "name": "TarotBookCardLevelUp1to2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5143895664948820128
+    },
+    {
+      "name": "TarotBookCardLevelUp2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5727725721748499600
+    },
+    {
+      "name": "TarotBookCardLevelUp2to3",
+      "source_file": "7d98cdec04f8c4d51e72236026762c3b.block",
+      "PathID": -8516839996200113112
+    },
+    {
+      "name": "TarotBookCardLevelUp2to3",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7458534214887688273
+    },
+    {
+      "name": "TarotBookCardLevelUp3",
+      "source_file": "7d98cdec04f8c4d51e72236026762c3b.block",
+      "PathID": -489787371309475341
+    },
+    {
+      "name": "TarotBookCardLevelUp3",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5925629082136343768
+    },
+    {
+      "name": "TarotBookCardLevelUp3to4",
+      "source_file": "7d98cdec04f8c4d51e72236026762c3b.block",
+      "PathID": 6337479617811209171
+    },
+    {
+      "name": "TarotBookCardLevelUp3to4",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1343821824349019399
+    },
+    {
+      "name": "TarotBookCardLevelUp4",
+      "source_file": "7d98cdec04f8c4d51e72236026762c3b.block",
+      "PathID": 7584767020596208376
+    },
+    {
+      "name": "TarotBookCardLevelUp4",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -7188393150256257111
+    },
+    {
+      "name": "TarotBookCardLevelUp4to5",
+      "source_file": "7d98cdec04f8c4d51e72236026762c3b.block",
+      "PathID": 6904878611642194020
+    },
+    {
+      "name": "TarotBookCardLevelUp4to5",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2693431719032044949
+    },
+    {
+      "name": "TarotBookCardLevelUp5",
+      "source_file": "7d98cdec04f8c4d51e72236026762c3b.block",
+      "PathID": -4318953642919249781
+    },
+    {
+      "name": "TarotBookCardLevelUp5",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1988678904239434511
+    },
+    {
+      "name": "TarotBookCardLevelUpBtnFadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -1703772992981317713
+    },
+    {
+      "name": "TarotBookCardLevelUpDialog_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 3991154411188604751
+    },
+    {
+      "name": "TarotBookCardLevelUpDialog_FadeOut",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -8553919940334951201
+    },
+    {
+      "name": "TarotBookCloseMainPage_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7129373359678905432
+    },
+    {
+      "name": "TarotBookCloseMainPage_FadeIn2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -4559324748416781455
+    },
+    {
+      "name": "TarotBookCloseMainPage_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -3701687695936293742
+    },
+    {
+      "name": "TarotBookClose_Show",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -8609378772714336288
+    },
+    {
+      "name": "TarotBookCollectReward_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -2560841872690672456
+    },
+    {
+      "name": "TarotBookComToast_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5536670606699548114
+    },
+    {
+      "name": "TarotBookComToast_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 3365434629782627026
+    },
+    {
+      "name": "TarotBookCrystal_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2625648743889361724
+    },
+    {
+      "name": "TarotBookDataInfoItemColor_Error",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2408241831088550401
+    },
+    {
+      "name": "TarotBookDataInfoItemColor_Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 2944966410462088043
+    },
+    {
+      "name": "TarotBookDataTitleInfoItemColor_Error",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -707773786961376166
+    },
+    {
+      "name": "TarotBookDataTitleInfoItemColor_Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -6216905505995545552
+    },
+    {
+      "name": "TarotBookDialogueSelectPanelFadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -1965804165981553251
+    },
+    {
+      "name": "TarotBookDialogueSelectPanelFadeOut",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2080583511560027891
+    },
+    {
+      "name": "TarotBookEnergyHintDialog_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -3744981570141681381
+    },
+    {
+      "name": "TarotBookEnergyHintDialog_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -3705319904822513922
+    },
+    {
+      "name": "TarotBookFinishText",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5367675925524565176
+    },
+    {
+      "name": "TarotBookFinishText_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -5977542953813647587
+    },
+    {
+      "name": "TarotBookGuideActionAni",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1940384690664704233
+    },
+    {
+      "name": "TarotBookGuideBtnTypeRect",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 8996893377495223729
+    },
+    {
+      "name": "TarotBookGuideBtnTypeRect_FadeOut",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2691598052311958585
+    },
+    {
+      "name": "TarotBookGuideBtnTypeRect_Loop",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7725790634673382324
+    },
+    {
+      "name": "TarotBookGuideTalkDialogFadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 3978399655110285919
+    },
+    {
+      "name": "TarotBookGuideTalkDialogFadeOut",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -863431988471861241
+    },
+    {
+      "name": "TarotBookMailDialog_FadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -5654767114269214088
+    },
+    {
+      "name": "TarotBookMailDialog_FadeOut",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 6586083426815303172
+    },
+    {
+      "name": "TarotBookMailDilalogShowLeftTab",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 6162103296116654429
+    },
+    {
+      "name": "TarotBookMailHintFadeIn",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 8502679896310993273
+    },
+    {
+      "name": "TarotBookMailHintLoop",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 28457797372096174
+    },
+    {
+      "name": "TarotBookMainEntranceBtnSwitch_MailLoop",
+      "source_file": "bb57c01f1127cb5be3cacd3004f8e3f9.block",
+      "PathID": -3110370579136552525
+    },
+    {
+      "name": "TarotBookMainEntranceErrorDialog_FadeIn",
+      "source_file": "22b414715c5a0476966b21c93cebf3a0.block",
+      "PathID": 7960924242090883041
+    },
+    {
+      "name": "TarotBookMainEntranceErrorDialog_FadeOut",
+      "source_file": "22b414715c5a0476966b21c93cebf3a0.block",
+      "PathID": 2666887949151907245
+    },
+    {
+      "name": "TarotBookMainEntranceErrorDialog_Loop",
+      "source_file": "22b414715c5a0476966b21c93cebf3a0.block",
+      "PathID": 1411014699472991244
+    },
+    {
+      "name": "TarotBookMainEntrancePage_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -4736332715189422498
+    },
+    {
+      "name": "TarotBookMainEntrancePage_FadeIn2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7747899767382204309
+    },
+    {
+      "name": "TarotBookMainEntrancePage_FadeIn3",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6010367200471069912
+    },
+    {
+      "name": "TarotBookMainEntrancePage_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 3226969120377107537
+    },
+    {
+      "name": "TarotBookMimiTalkPage_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -1956361736509140886
+    },
+    {
+      "name": "TarotBookMimiTalkPage_FadeIn2",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 815045385395397543
+    },
+    {
+      "name": "TarotBookMimiTalkPage_FadeOut",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -4214331841631592043
+    },
+    {
+      "name": "TarotBookOpenMainPage_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -3975699427790522667
+    },
+    {
+      "name": "TarotBookOpenMainPage_FadeIn2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 649711295988651301
+    },
+    {
+      "name": "TarotBookOpenMainPage_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 4757852489382143095
+    },
+    {
+      "name": "TarotBookQuestRewardPage_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8806233708075551548
+    },
+    {
+      "name": "TarotBookQuestRewardPage_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 2649473989060775218
+    },
+    {
+      "name": "TarotBookQuestRewardPage_LevelUp",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7856754964324678887
+    },
+    {
+      "name": "TarotBookReadReward_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1138224502121815373
+    },
+    {
+      "name": "TarotBookReadReward_Loop",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7229281716446458703
+    },
+    {
+      "name": "TarotBookRealMainFunctionDownloadHint",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 7084642297598130058
+    },
+    {
+      "name": "TarotBookRealMainFunctionSetupHint",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -347400310155613028
+    },
+    {
+      "name": "TarotBookRealMainPageIcon_Loop1",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -7156149636900865316
+    },
+    {
+      "name": "TarotBookRealMainPageIcon_Loop2",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -389671929474935403
+    },
+    {
+      "name": "TarotBookRealMainPageIcon_Loop3",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 4927677194291489811
+    },
+    {
+      "name": "TarotBookRealMainPageIcon_Loop4",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -7495626660342305986
+    },
+    {
+      "name": "TarotBookRealMainPageIcon_Loop5",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 9034510449440395332
+    },
+    {
+      "name": "TarotBookRealMainPageIcon_Loop6",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 1537900559992685397
+    },
+    {
+      "name": "TarotBookRealMainPage_FadeIn",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 4284040399891711245
+    },
+    {
+      "name": "TarotBookRealMainPage_FadeIn3",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -7171547236765627141
+    },
+    {
+      "name": "TarotBookRealMainPage_FadeIn_Error",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -2260026350989983162
+    },
+    {
+      "name": "TarotBookRealMainPage_FadeIn_FirstTime",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -562989918159202620
+    },
+    {
+      "name": "TarotBookRealMainPage_FadeIn_Switch",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": -7216336112613095288
+    },
+    {
+      "name": "TarotBookRealMainPage_FadeOut",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 487604554338391007
+    },
+    {
+      "name": "TarotBookRealMainPage_FadeOutAll",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 8694972904464946619
+    },
+    {
+      "name": "TarotBookRewardInfoItem_SP_Loop",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 6712160210195924223
+    },
+    {
+      "name": "TarotBookRewardInfoItem_Unlock",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -8423166307767097077
+    },
+    {
+      "name": "TarotBookSPTalkPage_FadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 8323838616805401419
+    },
+    {
+      "name": "TarotBookSPTalkPage_FadeOut",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2795049116947152053
+    },
+    {
+      "name": "TarotBookSPTalkPage_ScreenFadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -4165678503742295073
+    },
+    {
+      "name": "TarotBookSPTalkPage_ScreenFadeOut",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -1993018139769816678
+    },
+    {
+      "name": "TarotBookSignDialog_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -2053404904061004113
+    },
+    {
+      "name": "TarotBookSignDialog_FadeIn2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5252141107045910
+    },
+    {
+      "name": "TarotBookSignDialog_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -2773918835077165484
+    },
+    {
+      "name": "TarotBookSignDialog_FadeOut2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 1827494194743560895
+    },
+    {
+      "name": "TarotBookSignDialog_Input_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 595095113456592679
+    },
+    {
+      "name": "TarotBookSignDialog_Input_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1627828966402871163
+    },
+    {
+      "name": "TarotBookSignLongPress",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5195820710812812580
+    },
+    {
+      "name": "TarotBookSignLongPressNew",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 6665214946733632813
+    },
+    {
+      "name": "TarotBookSignLongPressStandBy",
+      "source_file": "bb57c01f1127cb5be3cacd3004f8e3f9.block",
+      "PathID": -9118240178159213326
+    },
+    {
+      "name": "TarotBookStarPanelPage_FadeIn",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 9206032731916137260
+    },
+    {
+      "name": "TarotBookStarPanelPage_FadeOut",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6645234685655179897
+    },
+    {
+      "name": "TarotBookStoryStarShow",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -4612969431241384822
+    },
+    {
+      "name": "TarotBookTalkInfoItem_FadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 459390905758089933
+    },
+    {
+      "name": "TarotBookTalkSelectTab_UnlockHint",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2039185983453763136
+    },
+    {
+      "name": "TarotBookTemplatePage1L_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -6667748027962254194
+    },
+    {
+      "name": "TarotBookTemplatePage1R_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 855208530982667290
+    },
+    {
+      "name": "TarotBookTemplatePage2L_Disable",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 4199618005196628146
+    },
+    {
+      "name": "TarotBookTemplatePage2L_Enable",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -7680288262539140340
+    },
+    {
+      "name": "TarotBookTemplatePage2L_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 326058758825291620
+    },
+    {
+      "name": "TarotBookTemplatePage3L_Disable",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -5937706642675110771
+    },
+    {
+      "name": "TarotBookTemplatePage3L_Enable",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -689146543975227840
+    },
+    {
+      "name": "TarotBookTemplatePage3L_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 2966135551882473285
+    },
+    {
+      "name": "TarotBookTemplatePage3R_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 193285585142983571
+    },
+    {
+      "name": "TarotBookTemplatePageEff_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -5429020922915112906
+    },
+    {
+      "name": "TarotBookTemplatePageImg_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -6626980035667991530
+    },
+    {
+      "name": "TarotBookTemplatePageImg_Hide",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 1734810802259091883
+    },
+    {
+      "name": "TarotBookTemplatePageImg_Show",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 5932027221428356202
+    },
+    {
+      "name": "TarotBookTemplatePageText_FadeIn",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 5114094119621357132
+    },
+    {
+      "name": "TarotBookTemplatePageText_Hide",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -5336639016833086807
+    },
+    {
+      "name": "TarotBookTemplatePageText_Show",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": 4183534828090539336
+    },
+    {
+      "name": "TarotBookTextRefresh",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -1305756757234898696
+    },
+    {
+      "name": "TarotBookTimelineInfoItemColor_Error",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -8505985940184895264
+    },
+    {
+      "name": "TarotBookTimelineInfoItemColor_Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7985486889738828687
+    },
+    {
+      "name": "TarotBookTimelineInfoItem_FadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -8501405320724920627
+    },
+    {
+      "name": "TarotBookTimelineTimeBlockColor_Error",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2745415748319776860
+    },
+    {
+      "name": "TarotBookTimelineTimeBlockColor_Normal",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 7176168381415257040
+    },
+    {
+      "name": "TarotBookUIScreenControl_Phase1",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -4040144657506036458
+    },
+    {
+      "name": "TarotBookUIScreenControl_Phase2",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 7969928197046250801
+    },
+    {
+      "name": "TarotBookVoiceLoop",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 6039898023812395936
+    },
+    {
+      "name": "TarotBookWaitingLoop",
+      "source_file": "346e1042a7f55e1526f23bb56a4e20a7.block",
+      "PathID": 5178481745508916354
+    },
+    {
+      "name": "TarotBookWikiDialog_ErrorToNormTransition",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 8380622535947625745
+    },
+    {
+      "name": "TarotBookWikiDialog_Error_FadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -5915941096463349680
+    },
+    {
+      "name": "TarotBookWikiDialog_FadeOut",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 65124705783504633
+    },
+    {
+      "name": "TarotBookWikiDialog_NormToErrorTransition",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7977076401974554263
+    },
+    {
+      "name": "TarotBookWikiDialog_Normal_FadeIn",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 6691445915179992505
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 3295696475851187548
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -1347478821476155680
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -2857550763554340329
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -7226811748347847010
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 2503531615187611436
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": -5853083648003453492
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "09cae973350acd1061df72ee6b8e13f1.block",
+      "PathID": 5486226507544798789
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 8524887303260914890
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 6427784551377583612
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -3723587011091422333
+    },
+    {
+      "name": "Unchecked",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 5343213425550779936
+    },
+    {
+      "name": "Unselected",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -8194569842786804817
+    },
+    {
+      "name": "Unselected",
+      "source_file": "6d124f7b3152d3adcb216ffb2c21a1f2.block",
+      "PathID": -614949000610021131
+    },
+    {
+      "name": "Unselected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": 4222591985709294381
+    },
+    {
+      "name": "Unselected",
+      "source_file": "a70f268126513a242ba88114eb240110.block",
+      "PathID": -6963339445374761207
+    }
+  ],
+  "summary": {
+    "exported_prefab_count": 123,
+    "sqlite_monobehaviour_count": 8076,
+    "animation_clip_count": 361
+  }
+}
