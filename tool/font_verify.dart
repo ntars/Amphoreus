@@ -1,9 +1,4 @@
-/// font_verify —— M2 素材层字体验证脚本（T-M2-04）。
-///
-/// 检查 `assets/fonts/` 中是否存在 RPG_CN.ttf 及 8 个 SDF atlas PNG。
-/// 输出每个字体的文件大小、尺寸（SDF）、是否存在。
-///
-/// 退出码：0 通过 / 1 有缺失字体
+// font_verify —— M2 素材层字体验证脚本（T-M2-04）。
 
 import 'dart:io';
 

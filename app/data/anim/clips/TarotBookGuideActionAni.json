@@ -1,0 +1,568 @@
+{
+ "name": "TarotBookGuideActionAni",
+ "source": "CAB-30ee39103e2274f2672f5024d7819f55@0x1058",
+ "duration": 3.666667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_AnchorMax.x",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.833333,
+     "v": 1.0
+    },
+    {
+     "t": 1.833333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMax.y",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.833333,
+     "v": 0.0
+    },
+    {
+     "t": 1.4,
+     "v": 0.758225
+    },
+    {
+     "t": 1.833333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMin.x",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.833333,
+     "v": 1.0
+    },
+    {
+     "t": 1.833333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMin.y",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.833333,
+     "v": 0.0
+    },
+    {
+     "t": 1.4,
+     "v": 0.758225
+    },
+    {
+     "t": 1.833333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "HandContainer",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.333333,
+     "v": 0.0
+    },
+    {
+     "t": 0.583333,
+     "v": 1.0
+    },
+    {
+     "t": 3.333333,
+     "v": 1.0
+    },
+    {
+     "t": 3.666667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "StartPoint",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.5
+    },
+    {
+     "t": 0.166667,
+     "v": 1.0
+    },
+    {
+     "t": 0.5,
+     "v": 1.0
+    },
+    {
+     "t": 0.716667,
+     "v": 0.5
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "StartPoint/OutlineIntro",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 0.0
+    },
+    {
+     "t": 0.133333,
+     "v": 1.0
+    },
+    {
+     "t": 0.333333,
+     "v": 1.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.x",
+   "path": "StartPoint/OutlineIntro",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 140.190277
+    },
+    {
+     "t": 0.133333,
+     "v": 152.840393
+    },
+    {
+     "t": 0.333333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "StartPoint/OutlineIntro",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 140.190277
+    },
+    {
+     "t": 0.133333,
+     "v": 152.840393
+    },
+    {
+     "t": 0.333333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "StartPoint/OutlineIntro",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.133333,
+     "v": 0.411765
+    },
+    {
+     "t": 0.333333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "StartPoint/OutlineIntro",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.133333,
+     "v": 0.678431
+    },
+    {
+     "t": 0.333333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "StartPoint/OutlineIntro",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.133333,
+     "v": 0.654902
+    },
+    {
+     "t": 0.333333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "StartPoint/GlowHint",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 0.0
+    },
+    {
+     "t": 0.233333,
+     "v": 1.0
+    },
+    {
+     "t": 0.483333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.a",
+   "path": "HandContainer/Trail/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 0.716667,
+     "v": 0.039216
+    },
+    {
+     "t": 2.116667,
+     "v": 0.039216
+    },
+    {
+     "t": 2.45,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.r",
+   "path": "HandContainer/Trail/Ashes/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.g",
+   "path": "HandContainer/Trail/Ashes/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.b",
+   "path": "HandContainer/Trail/Ashes/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.a",
+   "path": "HandContainer/Trail/Ashes/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 0.716667,
+     "v": 0.8
+    },
+    {
+     "t": 2.116667,
+     "v": 0.8
+    },
+    {
+     "t": 2.45,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.r",
+   "path": "HandContainer/Trail/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.g",
+   "path": "HandContainer/Trail/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.b",
+   "path": "HandContainer/Trail/Ashes",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.r",
+   "path": "HandContainer/Trail/Ashes/SmallP",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.g",
+   "path": "HandContainer/Trail/Ashes/SmallP",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.b",
+   "path": "HandContainer/Trail/Ashes/SmallP",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.a",
+   "path": "HandContainer/Trail/Ashes/SmallP",
+   "classId": 199,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 0.716667,
+     "v": 0.2
+    },
+    {
+     "t": 2.116667,
+     "v": 0.2
+    },
+    {
+     "t": 2.45,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.r",
+   "path": "HandContainer/Trail",
+   "classId": 96,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.g",
+   "path": "HandContainer/Trail",
+   "classId": 96,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.b",
+   "path": "HandContainer/Trail",
+   "classId": 96,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainColor.a",
+   "path": "HandContainer/Trail",
+   "classId": 96,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 0.716667,
+     "v": 0.078431
+    },
+    {
+     "t": 2.116667,
+     "v": 0.078431
+    },
+    {
+     "t": 2.45,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -6.1e-05
+    },
+    {
+     "t": 0.833333,
+     "v": 0.0
+    },
+    {
+     "t": 1.833333,
+     "v": 4e-06
+    }
+   ]
+  },
+  {
+   "attribute": "m_Pivot.x",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.833333,
+     "v": 1.0
+    },
+    {
+     "t": 1.833333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Pivot.y",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.833333,
+     "v": 0.0
+    },
+    {
+     "t": 1.833333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "HandContainer",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.833333,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

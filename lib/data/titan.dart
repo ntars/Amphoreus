@@ -156,6 +156,20 @@ class TitanTable {
     return null;
   }
 
+  /// 按两位编号查找（如 '01' → Ianos）。
+  Titan? byNo(String no) {
+    for (final t in titans) {
+      if (t.no == no) return t;
+    }
+    return null;
+  }
+
+  /// 按编号排序（字符串比较，'01' < '02' < ... < '09'）。
+  List<Titan> get sortedByNo => List<Titan>.from(titans)..sort((a, b) => a.no.compareTo(b.no));
+
+  /// 按名称排序。
+  List<Titan> get sortedById => List<Titan>.from(titans)..sort((a, b) => a.id.compareTo(b.id));
+
   Iterable<Titan> get withColor => titans.where((t) => t.colorResolved);
 
   /// 供 M6 材质层引用的 hex 表：只含已解出的条目。

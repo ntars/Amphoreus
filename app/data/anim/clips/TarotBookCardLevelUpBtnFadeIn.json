@@ -1,0 +1,24 @@
+{
+ "name": "TarotBookCardLevelUpBtnFadeIn",
+ "source": "CAB-18fa152811f231179396ddaba3d01112@0x1000",
+ "duration": 1.0,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

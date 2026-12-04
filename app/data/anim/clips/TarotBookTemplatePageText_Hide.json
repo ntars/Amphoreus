@@ -1,0 +1,42 @@
+{
+ "name": "TarotBookTemplatePageText_Hide",
+ "source": "CAB-9f6270697d94c23f108996d019c29305@0x1000",
+ "duration": 0.016667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "material._DissolveRate",
+   "path": "TBStoryDescrText",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "TBStoryDescrText",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Frame",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

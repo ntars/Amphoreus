@@ -1,0 +1,192 @@
+{
+ "name": "TarotBookSPTalkPage_ScreenFadeOut",
+ "source": "CAB-f04cfc0fbeed65639cc8ab6a13f87d7f@0x1130",
+ "duration": 0.333333,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.1,
+     "v": 1.0
+    },
+    {
+     "t": 0.333333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PageInfo",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.066667,
+     "v": 1.0
+    },
+    {
+     "t": 0.216667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Root/PageInfo",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -0.5
+    },
+    {
+     "t": 0.25,
+     "v": 13.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Enabled",
+   "path": "UIFrame/Audio",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.01,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "_TargetAlpha",
+   "path": "Bg/BgEff/EffLoop",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.166667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.1,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "Bg/ScreenBg/ScreenFrame/Frame",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Bg/ScreenBg/ScreenFrame/Frame",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Root/Contents/TitlePanel",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -50.0
+    },
+    {
+     "t": 0.166667,
+     "v": -38.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/ScreenFrame/Frame",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 1.0
+    },
+    {
+     "t": 0.25,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/ScreenFrame/Gra",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.25,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/ScreenFrame02",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Bg/BgEff/Line_1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.403922
+    },
+    {
+     "t": 0.183333,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

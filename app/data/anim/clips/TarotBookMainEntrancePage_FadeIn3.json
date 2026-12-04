@@ -1,0 +1,75 @@
+{
+ "name": "TarotBookMainEntrancePage_FadeIn3",
+ "source": "CAB-ff595963a6bb74dab20c65eba991a9fb@0x1000",
+ "duration": 0.016667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/FunctionPanel/BtnEntrance1/Root/ParticleOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/FunctionPanel/BtnEntrance2/Root/ParticleOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/FunctionPanel/BtnEntrance3/Root/ParticleOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Root/PanelContent/FunctionPanel/EndEntrance/Root/ParticleOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

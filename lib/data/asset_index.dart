@@ -202,6 +202,30 @@ class AssetIndex {
     return null;
   }
 
+  /// 按名称查找（返回第一条匹配）。
+  AssetEntry? byName(String name) {
+    for (final a in assets) {
+      if (a.name == name) return a;
+    }
+    return null;
+  }
+
+  /// 按 hash 查找（返回第一条匹配）。
+  AssetEntry? byHash(String hash) {
+    for (final a in assets) {
+      if (a.hash == hash) return a;
+    }
+    return null;
+  }
+
+  /// 按 pathId 查找（返回第一条匹配）。
+  AssetEntry? byPathId(int pathId) {
+    for (final a in assets) {
+      if (a.pathId == pathId) return a;
+    }
+    return null;
+  }
+
   /// 容器 -> 记录列表，保留文档顺序。
   Map<String, List<AssetEntry>> groupByContainer() {
     final out = <String, List<AssetEntry>>{};

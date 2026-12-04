@@ -56,6 +56,100 @@ class TextComp {
 
   bool get hasContent => raw.isNotEmpty || key.isNotEmpty;
 
+  /// 获取纯文本（不含富文本标签）。
+  String get plainText => raw.replaceAll(RegExp(r'<[^>]{1,40}>'), '');
+
+  /// 判断是否有富文本标签。
+  bool get hasRichTags => raw.contains('<');
+
+  /// 获取所有富文本标签。
+  List<String> get richTags => RegExp(r'<[^>]{1,40}>').allMatches(raw).map((m) => m.group(0)!).toList();
+
+  /// 获取文本长度（纯文本）。
+  int get textLength => plainText.length;
+
+  /// 获取字符数（纯文本）。
+  int get charCount => plainText.isEmpty ? 0 : plainText.runes.length;
+
+  /// 获取首选宽度。
+  double get preferredWidth => preferred.isEmpty ? 0 : preferred[0];
+
+  /// 获取首选高度。
+  double get preferredHeight => preferred.isEmpty ? 0 : (preferred.length > 1 ? preferred[1] : preferred[0]);
+
+  /// 获取首选尺寸。
+  List<double> get preferredSize => preferred.isEmpty ? <double>[0, 0] : (preferred.length == 1) ? <double>[preferred[0], preferred[0]] : preferred;
+
+  /// 判断是否有逐字几何（quads 非空）。
+  bool get hasQuads => quads.isNotEmpty;
+
+  /// 获取所有四边形数量。
+  int get quadCount => quads.length;
+
+  /// 获取所有字段名。
+  Set<String> get fieldNames => {
+        'raw', 'key', 'font', 'size', 'color', 'colorAlpha', 'align',
+        'lineSpacing', 'charSpacing', 'preferred', 'quads',
+      };
+
+  /// 获取所有非空字段名。
+  Set<String> get nonEmptyFields => {
+        if (raw.isNotEmpty) 'raw',
+        if (key.isNotEmpty) 'key',
+        if (font.isNotEmpty) 'font',
+        if (size > 0) 'size',
+        if (color.isNotEmpty) 'color',
+        if (colorAlpha > 0 && colorAlpha < 1) 'colorAlpha',
+        if (align.isNotEmpty) 'align',
+        if (lineSpacing > 0) 'lineSpacing',
+        if (charSpacing != 0) 'charSpacing',
+        if (preferred.isNotEmpty) 'preferred',
+        if (quads.isNotEmpty) 'quads',
+      };
+
+  /// 获取字段总数。
+  int get fieldCount => fieldNames.length;
+
+  /// 判断是否为空文本组件（所有字段都为默认值）。
+  bool get isEmpty => raw.isEmpty && key.isEmpty && font.isEmpty && size <= 0 && color.isEmpty && colorAlpha <= 0 && align.isEmpty;
+
+  /// 获取对齐方式描述。
+  String get alignDescription {
+    final a = align.toLowerCase();
+    if (a.contains('center')) return '居中对齐';
+    if (a.contains('right')) return '右对齐';
+    return '左对齐';
+  }
+
+  /// 获取字体名称。
+  String get fontName => font.isEmpty ? 'RPG_CN' : font;
+
+  /// 获取颜色十六进制字符串。
+  String get colorHex => color.isEmpty ? '#FFFFFF' : (color.startsWith('#') ? color : '#$color');
+
+  /// 获取颜色 alpha 值（0-1）。
+  double get colorAlphaValue => colorAlpha.clamp(0.0, 1.0);
+
+  /// 获取行间距描述。
+  String get lineSpacingDescription => lineSpacing <= 0 ? '默认' : '${lineSpacing.toStringAsFixed(1)}px';
+
+  /// 获取字符间距描述。
+  String get charSpacingDescription => charSpacing == 0 ? '默认' : '${charSpacing.toStringAsFixed(1)}px';
+
+  /// 获取文本尺寸描述。
+  String get sizeDescription => '${size.toStringAsFixed(1)}px';
+
+  /// 获取文本完整描述。
+  String get description {
+    final parts = <String>[];
+    if (hasContent) parts.add('text="${plainText.substring(0, plainText.length > 20 ? 20 : plainText.length)}${plainText.length > 20 ? '...' : ''}"');
+    if (key.isNotEmpty) parts.add('key="$key"');
+    if (font.isNotEmpty) parts.add('font="$fontName"');
+    parts.add('size=$sizeDescription');
+    parts.add('align=$alignDescription');
+    return 'TextComp(${parts.join(', ')})';
+  }
+
   Map<String, dynamic> toJson() => <String, dynamic>{
         'raw': raw,
         'key': key,

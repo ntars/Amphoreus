@@ -7,6 +7,7 @@
 ///
 ///   dart run tool/build_states.dart
 ///   dart run tool/build_states.dart --check   # 只校验，不写盘
+///   dart run tool/build_states.dart --stats   # 输出节点类型统计
 ///
 /// 退出码：0 通过 / 1 数据不合法 / 2 环境未就绪（源目录缺失）。
 library;
@@ -36,11 +37,17 @@ const Map<String, int> _expectedCounts = <String, int>{
 
 void main(List<String> args) {
   final bool check = args.contains('--check');
+  final bool statsOnly = args.contains('--stats');
   final Directory root = _repoRoot();
   final Directory src = Directory('${root.path}/$_srcDir');
   if (!src.existsSync()) {
     stderr.writeln('源目录不存在：$_srcDir（先跑解包）');
     exit(2);
+  }
+
+  if (statsOnly) {
+    _printStateStats(src, root);
+    exit(0);
   }
 
   final List<File> files = src
@@ -221,4 +228,79 @@ Directory _repoRoot() {
     }
     dir = parent;
   }
+}
+
+/// --stats：输出各状态的节点类型分布统计。
+void _printStateStats(Directory src, Directory root) {
+  final List<File> files = src
+      .listSync()
+      .whereType<File>()
+      .where((File f) => f.path.endsWith('.json') && !f.uri.pathSegments.last.startsWith('_'))
+      .toList()
+    ..sort((File a, File b) => a.path.compareTo(b.path));
+
+  if (files.isEmpty) {
+    stderr.writeln('源目录为空：$_srcDir');
+    exit(2);
+  }
+
+  final Map<String, Map<String, int>> typeCounts = <String, Map<String, int>>{};
+  int grandTotal = 0;
+
+  for (final File file in files) {
+    final String state = file.uri.pathSegments.last.replaceAll('.json', '');
+    late final Map<String, dynamic> json;
+    try {
+      json = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+    } on FormatException {
+      continue;
+    }
+
+    final List<dynamic> rawNodes = json['nodes'] as List<dynamic>? ?? const <dynamic>[];
+    final Map<String, int> counts = <String, int>{};
+
+    for (final dynamic raw in rawNodes) {
+      if (raw is! Map<String, dynamic>) continue;
+      final String? cls = raw['cls'] as String?;
+      if (cls == null) continue;
+      counts[cls] = (counts[cls] ?? 0) + 1;
+    }
+
+    typeCounts[state] = counts;
+    grandTotal += counts.values.fold<int>(0, (int a, int b) => a + b);
+  }
+
+  // 输出表格：状态 | 总节点 | 各类型计数
+  final List<String> states = typeCounts.keys.toList()..sort();
+  // 收集所有类型名
+  final Set<String> allTypes = <String>{};
+  for (final Map<String, int> counts in typeCounts.values) {
+    allTypes.addAll(counts.keys);
+  }
+  final List<String> sortedTypes = allTypes.toList()..sort();
+
+  // 表头
+  final StringBuffer header = StringBuffer('state');
+  for (final String type in sortedTypes) {
+    header.write('\t$type');
+  }
+  header.writeln('\ttotal');
+
+  // 数据行
+  final StringBuffer body = StringBuffer();
+  for (final String state in states) {
+    final Map<String, int> counts = typeCounts[state]!;
+    body.write(state);
+    int stateTotal = 0;
+    for (final String type in sortedTypes) {
+      final int count = counts[type] ?? 0;
+      stateTotal += count;
+      body.write('\t$count');
+    }
+    body.writeln('\t$stateTotal');
+  }
+
+  stdout.writeln(header.toString());
+  stdout.writeln(body.toString());
+  stdout.writeln('GRAND_TOTAL=$grandTotal');
 }

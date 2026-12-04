@@ -1,0 +1,242 @@
+{
+ "name": "TarotBookVoiceLoop",
+ "source": "CAB-af31a321556adf61f8c86a10cf511b95@0x1170",
+ "duration": 1.433333,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "LoopEffs/Outline_02",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 39.228046
+    },
+    {
+     "t": 0.666667,
+     "v": 62.424339
+    },
+    {
+     "t": 0.95,
+     "v": 24.699883
+    },
+    {
+     "t": 1.433333,
+     "v": 39.228046
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.x",
+   "path": "LoopEffs/Outline_02",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 39.228046
+    },
+    {
+     "t": 0.666667,
+     "v": 62.424339
+    },
+    {
+     "t": 0.95,
+     "v": 24.699883
+    },
+    {
+     "t": 1.433333,
+     "v": 39.228046
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.x",
+   "path": "LoopEffs/Outline_01",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 24.699883
+    },
+    {
+     "t": 0.566667,
+     "v": 42.672676
+    },
+    {
+     "t": 1.25,
+     "v": 61.462418
+    },
+    {
+     "t": 1.433333,
+     "v": 24.699883
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "LoopEffs/Outline_01",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 24.699883
+    },
+    {
+     "t": 0.566667,
+     "v": 42.672676
+    },
+    {
+     "t": 1.25,
+     "v": 61.462418
+    },
+    {
+     "t": 1.433333,
+     "v": 24.699883
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.x",
+   "path": "LoopEffs/Circle",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 26.51609
+    },
+    {
+     "t": 1.25,
+     "v": 62.187996
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "LoopEffs/Circle",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 26.51609
+    },
+    {
+     "t": 1.25,
+     "v": 62.187996
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "LoopEffs/Circle",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.566667,
+     "v": 0.3
+    },
+    {
+     "t": 1.25,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "LoopEffs/Outline_02",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.566667,
+     "v": 0.0
+    },
+    {
+     "t": 0.95,
+     "v": 0.0
+    },
+    {
+     "t": 1.433333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "LoopEffs/Outline_01",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.566667,
+     "v": 1.0
+    },
+    {
+     "t": 1.25,
+     "v": 0.0
+    },
+    {
+     "t": 1.433333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "IconPanel/Icon_1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.416667,
+     "v": 1.0
+    },
+    {
+     "t": 0.883333,
+     "v": 0.0
+    },
+    {
+     "t": 1.433333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "IconPanel/Icon_2",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.416667,
+     "v": 1.0
+    },
+    {
+     "t": 0.7,
+     "v": 1.0
+    },
+    {
+     "t": 1.25,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

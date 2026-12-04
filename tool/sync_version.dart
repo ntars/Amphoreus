@@ -7,6 +7,7 @@
 ///
 ///   dart run tool/sync_version.dart            # 写入三处
 ///   dart run tool/sync_version.dart --check    # 只校验，不一致退出 1
+///   dart run tool/sync_version.dart --dry-run  # 模拟执行，不写盘
 ///
 /// 退出码：0 一致 / 1 不一致 / 2 环境未就绪（pubspec 缺失或无 version）。
 library;
@@ -21,6 +22,7 @@ RegExp get _appConst => RegExp(r"const String appVersion = '([^']*)';");
 
 void main(List<String> args) {
   final bool check = args.contains('--check');
+  final bool dryRun = args.contains('--dry-run');
   final Directory root = repoRoot();
   final File pubspec = File('${root.path}/pubspec.yaml');
   if (!pubspec.existsSync()) {
@@ -112,6 +114,19 @@ void main(List<String> args) {
     }
     stdout.writeln('${problems.isEmpty ? 'OK' : 'FAILED'} version=$version problems=${problems.length}');
     exit(problems.isEmpty ? 0 : 1);
+  }
+
+  // --dry-run：模拟执行，不实际写盘。
+  if (dryRun) {
+    stdout.writeln('DRY-RUN version=$version');
+    for (final String line in applied) {
+      stdout.writeln('  $line -> would be synced');
+    }
+    for (final String problem in problems) {
+      stdout.writeln('  SKIP $problem');
+    }
+    stdout.writeln('DRY-RUN DONE version=$version applied=${applied.length} skipped=${problems.length}');
+    exit(0);
   }
 
   for (final String line in applied) {

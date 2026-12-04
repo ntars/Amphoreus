@@ -1,0 +1,106 @@
+{
+ "name": "TarotBookSignDialog_Input_FadeOut",
+ "source": "CAB-cdb72a26b87da0bbc40c0a57be7d4de5@0x1000",
+ "duration": 0.5,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.25,
+     "v": 1.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMax.x",
+   "path": "Bg",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMin.x",
+   "path": "Bg",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Bg/Eff_Input",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/Fill/FillWhite",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 1.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "InputText",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.25,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

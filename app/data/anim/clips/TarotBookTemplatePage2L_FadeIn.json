@@ -1,0 +1,138 @@
+{
+ "name": "TarotBookTemplatePage2L_FadeIn",
+ "source": "CAB-e5ff4692b698e3363f0f5f7e88ed5b51@0x1198",
+ "duration": 2.116667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Eff/Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Eff/Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Eff/Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -0.595871
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Eff/Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Frame/BotDeco",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Eff/Mask/Img",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "TBBookletTemplate3PageBg_Eff",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.2,
+     "v": 1.0
+    },
+    {
+     "t": 2.116667,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

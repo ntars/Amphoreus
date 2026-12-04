@@ -1,0 +1,529 @@
+{
+ "name": "TarotBookTimelineInfoItem_FadeIn",
+ "source": "CAB-78b7d73b387e757de50cc43036ca6b88@0x1000",
+ "duration": 0.583333,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/MainTitle",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.3,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Right2/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.15,
+     "v": 45.405994
+    },
+    {
+     "t": 0.483333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Left3/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 45.405979
+    },
+    {
+     "t": 0.383333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Active2/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.1,
+     "v": 45.405979
+    },
+    {
+     "t": 0.433333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Right3/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.166667,
+     "v": 45.405979
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Active3/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.116667,
+     "v": 45.405979
+    },
+    {
+     "t": 0.45,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Active1/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.083333,
+     "v": 45.405979
+    },
+    {
+     "t": 0.4,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Active4/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.133333,
+     "v": 45.405979
+    },
+    {
+     "t": 0.466667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Right1/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.15,
+     "v": 45.405979
+    },
+    {
+     "t": 0.466667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Left1/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 45.405979
+    },
+    {
+     "t": 0.333333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Main/DataList/Left2/Root",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.033333,
+     "v": 45.405979
+    },
+    {
+     "t": 0.35,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/IconPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.166667,
+     "v": 0.0
+    },
+    {
+     "t": 0.416667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Right1/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.15,
+     "v": 0.0
+    },
+    {
+     "t": 0.316667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Right3/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.166667,
+     "v": 0.0
+    },
+    {
+     "t": 0.333333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Right2/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.15,
+     "v": 0.0
+    },
+    {
+     "t": 0.316667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active4/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.133333,
+     "v": 0.0
+    },
+    {
+     "t": 0.3,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active3/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 0.283333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active2/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.1,
+     "v": 0.0
+    },
+    {
+     "t": 0.266667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Left3/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 0.0
+    },
+    {
+     "t": 0.216667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Left2/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.033333,
+     "v": 0.0
+    },
+    {
+     "t": 0.2,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Left1/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.166667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active1/Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Right1/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.15,
+     "v": 0.0
+    },
+    {
+     "t": 0.316667,
+     "v": 1.0
+    },
+    {
+     "t": 0.566667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Right3/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.166667,
+     "v": 0.0
+    },
+    {
+     "t": 0.333333,
+     "v": 1.0
+    },
+    {
+     "t": 0.583333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Right2/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.15,
+     "v": 0.0
+    },
+    {
+     "t": 0.316667,
+     "v": 1.0
+    },
+    {
+     "t": 0.566667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active4/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.133333,
+     "v": 0.0
+    },
+    {
+     "t": 0.3,
+     "v": 1.0
+    },
+    {
+     "t": 0.55,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active3/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 0.283333,
+     "v": 1.0
+    },
+    {
+     "t": 0.533333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active2/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.1,
+     "v": 0.0
+    },
+    {
+     "t": 0.266667,
+     "v": 1.0
+    },
+    {
+     "t": 0.516667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Left3/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.05,
+     "v": 0.0
+    },
+    {
+     "t": 0.216667,
+     "v": 1.0
+    },
+    {
+     "t": 0.466667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Left2/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.033333,
+     "v": 0.0
+    },
+    {
+     "t": 0.2,
+     "v": 1.0
+    },
+    {
+     "t": 0.45,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Left1/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.166667,
+     "v": 1.0
+    },
+    {
+     "t": 0.416667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Main/DataList/Active1/Root/Fill/Outline",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

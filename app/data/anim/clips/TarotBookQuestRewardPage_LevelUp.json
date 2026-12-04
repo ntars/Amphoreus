@@ -1,0 +1,112 @@
+{
+ "name": "TarotBookQuestRewardPage_LevelUp",
+ "source": "CAB-2a51e5a62f6d4edbbbd894b483c60f63@0x1138",
+ "duration": 1.7,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Glow_01",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": -249.899994
+    },
+    {
+     "t": 0.733333,
+     "v": -79.006851
+    },
+    {
+     "t": 0.933333,
+     "v": -0.666267
+    },
+    {
+     "t": 1.35,
+     "v": 129.800003
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Glow_01",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 0.733333,
+     "v": 0.0
+    },
+    {
+     "t": 0.933333,
+     "v": 0.0
+    },
+    {
+     "t": 1.35,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Glow_02",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": -249.899994
+    },
+    {
+     "t": 0.833333,
+     "v": -79.006851
+    },
+    {
+     "t": 1.033333,
+     "v": -0.666267
+    },
+    {
+     "t": 1.45,
+     "v": 129.800003
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/Wenli_01",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 0.8,
+     "v": 1.0
+    },
+    {
+     "t": 1.166667,
+     "v": 1.0
+    },
+    {
+     "t": 1.7,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "internal",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

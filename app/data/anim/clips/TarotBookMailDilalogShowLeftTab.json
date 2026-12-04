@@ -1,0 +1,179 @@
+{
+ "name": "TarotBookMailDilalogShowLeftTab",
+ "source": "CAB-a241c8b6badd1c6079ac029c1e35aa15@0x1198",
+ "duration": 0.666667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "Contents/LeftTabArea",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Contents/MailContent",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 64.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Contents/LeftTabArea/Bg",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 39.599998
+    },
+    {
+     "t": 0.416667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "Contents/LeftTabArea/Bg",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -636.651672
+    },
+    {
+     "t": 0.416667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Contents/LeftTabArea/ScrollView",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.333333,
+     "v": 0.0
+    },
+    {
+     "t": 0.583333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.r",
+   "path": "Contents/LeftTabArea/Bg/FillWhite",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.25,
+     "v": 0.192357
+    },
+    {
+     "t": 0.5,
+     "v": 0.36036
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.g",
+   "path": "Contents/LeftTabArea/Bg/FillWhite",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.25,
+     "v": 0.278396
+    },
+    {
+     "t": 0.5,
+     "v": 0.424232
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.b",
+   "path": "Contents/LeftTabArea/Bg/FillWhite",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.25,
+     "v": 0.603
+    },
+    {
+     "t": 0.5,
+     "v": 0.66
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Contents/LeftTabArea/Bg/FillWhite",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.166667,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 0.632204
+    },
+    {
+     "t": 0.4,
+     "v": 0.247747
+    },
+    {
+     "t": 0.5,
+     "v": 0.41015
+    },
+    {
+     "t": 0.666667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Contents/LeftTabArea/Bg/Fill",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    },
+    {
+     "t": 0.35,
+     "v": 0.411765
+    },
+    {
+     "t": 0.433333,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

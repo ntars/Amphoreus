@@ -1,0 +1,81 @@
+{
+ "name": "TarotBookFinishText",
+ "source": "CAB-503ddb25d181e78f3b74dc85c0cb45c0@0x1000",
+ "duration": 2.666667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "DecoLineL",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 1.0
+    },
+    {
+     "t": 2.666667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "DecoLineR",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 1.0
+    },
+    {
+     "t": 2.666667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DissolveRate",
+   "path": "Text",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.083333,
+     "v": 1.0
+    },
+    {
+     "t": 1.0,
+     "v": 0.0
+    },
+    {
+     "t": 2.666667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Text",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

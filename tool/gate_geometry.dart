@@ -4,6 +4,10 @@
 /// `app/data/geometry_measured.json`（运行时布局实测盒），每态一行汇总
 /// `state=<id> nodes=<n> maxError=<x.xxxx>`，最后一行汇总；任一态 > 1.000 即 FAIL。
 ///
+///   dart run tool/gate_geometry.dart              # 只输出每态汇总
+///   dart run tool/gate_geometry.dart --detail       # 输出每个节点的误差明细
+///   dart run tool/gate_geometry.dart --state=s1     # 只跑指定状态
+///
 /// 退出码：0 通过 / 1 断言失败 / 2 环境未就绪。
 library;
 
@@ -39,6 +43,7 @@ void main(List<String> args) {
   }
 
   final String only = cli.option('state');
+  final bool detail = args.contains('--detail');
 
   double worst = 0;
   int compared = 0;
@@ -60,10 +65,21 @@ void main(List<String> args) {
     }
 
     double nodeMax = 0;
+    String? worstKey;
     for (final String key in <String>['x', 'y', 'w', 'h']) {
       final double want = (box[key] as num?)?.toDouble() ?? 0;
       final double diff = (got[key]! - want).abs();
-      if (diff > nodeMax) nodeMax = diff;
+      if (diff > nodeMax) {
+        nodeMax = diff;
+        worstKey = key;
+      }
+    }
+
+    // --detail：输出每个节点的误差明细。
+    if (detail && nodeMax > 0.01) {
+      stdout.writeln(
+        '  NODE state=$state maxError=${nodeMax.toStringAsFixed(4)} key=$worstKey',
+      );
     }
 
     // Per-state aggregation

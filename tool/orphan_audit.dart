@@ -1,9 +1,4 @@
-/// orphan_audit —— M2 素材层审计脚本（T-M2-03）。
-///
-/// 检查 `app/data/assets.json` 中引用的 sprite 文件是否全部存在于 `assets/sprites/`。
-/// 输出孤儿清单（在磁盘但未被引用的 PNG）。
-///
-/// 退出码：0 通过 / 1 有孤儿 / 2 环境未就绪
+// orphan_audit —— M2 素材层审计脚本（T-M2-03）。
 
 import 'dart:convert';
 import 'dart:io';
