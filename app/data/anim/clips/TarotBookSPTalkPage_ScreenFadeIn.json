@@ -1,0 +1,294 @@
+{
+ "name": "TarotBookSPTalkPage_ScreenFadeIn",
+ "source": "CAB-d74659d893c1b4f9ce6632781a8aa070@0x1130",
+ "duration": 1.0,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.333333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/PageInfo",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.333333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Root/PageInfo",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 13.0
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Enabled",
+   "path": "UIFrame/Audio",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.01,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Bg/ScreenBg/ScreenFrame/Frame",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_SizeDelta.y",
+   "path": "Bg/ScreenBg/ScreenFrame/Frame",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/Contents/TitlePanel/TitleText",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.333333,
+     "v": 0.0
+    },
+    {
+     "t": 0.75,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/Contents/ScrollView",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 1.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/Contents/GoToPanel",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.666667,
+     "v": 0.0
+    },
+    {
+     "t": 0.916667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/AutoMode",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.666667,
+     "v": 0.0
+    },
+    {
+     "t": 0.916667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "_TargetAlpha",
+   "path": "Bg/BgEff/EffLoop",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Bg/BgEff/EffOpen",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.016667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/ScreenFrame/Frame",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.166667,
+     "v": 0.639108
+    },
+    {
+     "t": 0.266667,
+     "v": 0.282317
+    },
+    {
+     "t": 0.35,
+     "v": 0.828386
+    },
+    {
+     "t": 0.466667,
+     "v": 0.538279
+    },
+    {
+     "t": 0.566667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/ScreenFrame/Gra",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root/BtnClose",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.25,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Root",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Root/Contents/TitlePanel",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.166667,
+     "v": 0.0
+    },
+    {
+     "t": 0.833333,
+     "v": -50.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/ScreenBg/ScreenFrame02",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.6
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Color.a",
+   "path": "Bg/BgEff/Line_1",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.316667,
+     "v": 0.403922
+    }
+   ]
+  }
+ ]
+}

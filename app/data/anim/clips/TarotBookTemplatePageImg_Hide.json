@@ -1,0 +1,130 @@
+{
+ "name": "TarotBookTemplatePageImg_Hide",
+ "source": "CAB-74be3923a2e7ec089cc09dd84337155b@0x1130",
+ "duration": 0.016667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Frame/Mask/StoryImg/StoryImg1",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Frame/Mask/StoryImg/StoryImg1",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Frame/Mask/StoryImg/StoryImg1",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -0.6
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Frame/Mask/StoryImg/StoryImg1",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Frame/Mask/StoryImg/StoryImgAdd",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Frame/Mask/StoryImg/StoryImgAdd",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Frame/Mask/StoryImg/StoryImgAdd",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -0.5
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Frame/Mask/StoryImg/StoryImgAdd",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Frame/Mask/StoryImg/StoryImgAdd",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Frame/Mask/StoryImg/Particle",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Frame",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "TarotBookDialogueSelectPanelFadeIn",
+ "source": "CAB-9b032352b6382dccab1000ac6e892c6f@0x1000",
+ "duration": 0.45,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMax.y",
+   "path": "ListPanel/Bg",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.1,
+     "v": 0.149302
+    },
+    {
+     "t": 0.233333,
+     "v": 0.963475
+    },
+    {
+     "t": 0.45,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "ListPanel/Content",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.133333,
+     "v": 0.0
+    },
+    {
+     "t": 0.383333,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

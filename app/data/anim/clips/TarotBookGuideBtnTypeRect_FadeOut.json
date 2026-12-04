@@ -1,0 +1,39 @@
+{
+ "name": "TarotBookGuideBtnTypeRect_FadeOut",
+ "source": "CAB-2bdd5c03a3a670889bec027fa7e855de@0x1070",
+ "duration": 0.166667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.166667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "_TargetAlpha",
+   "path": "FrameLoop/EffLoop/NmlLoop",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.166667,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

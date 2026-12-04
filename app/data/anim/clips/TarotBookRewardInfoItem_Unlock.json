@@ -1,0 +1,120 @@
+{
+ "name": "TarotBookRewardInfoItem_Unlock",
+ "source": "CAB-3d26d891f1d737b3c1d5ec6760bdc9b0@0x1000",
+ "duration": 1.5,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "Effect",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.733333,
+     "v": 1.0
+    },
+    {
+     "t": 1.433333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Effect",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMax.x",
+   "path": "Effect/Arrow1",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -0.1
+    },
+    {
+     "t": 0.15,
+     "v": 0.065051
+    },
+    {
+     "t": 0.433333,
+     "v": 1.0
+    },
+    {
+     "t": 0.733333,
+     "v": 1.129428
+    },
+    {
+     "t": 1.0,
+     "v": 1.939044
+    },
+    {
+     "t": 1.433333,
+     "v": 2.046807
+    },
+    {
+     "t": 1.5,
+     "v": 2.1
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMin.x",
+   "path": "Effect/Arrow1",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -1.1
+    },
+    {
+     "t": 0.15,
+     "v": -0.934949
+    },
+    {
+     "t": 0.433333,
+     "v": 0.0
+    },
+    {
+     "t": 0.733333,
+     "v": 0.129428
+    },
+    {
+     "t": 1.0,
+     "v": 0.939044
+    },
+    {
+     "t": 1.433333,
+     "v": 1.046807
+    },
+    {
+     "t": 1.5,
+     "v": 1.1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Effect/Wenli_01",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.316667,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

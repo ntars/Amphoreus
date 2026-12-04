@@ -1,0 +1,35 @@
+{
+ "name": "TarotBookMainEntrancePage_FadeOut",
+ "source": "CAB-dad04c939e0da1f4e5392a0226e224db@0x11b0",
+ "duration": 0.25,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.25,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Enabled",
+   "path": "UIFrame/Audio",
+   "classId": 114,
+   "keyframes": [
+    {
+     "t": 0.01,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

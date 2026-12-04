@@ -1,0 +1,176 @@
+{
+ "name": "TarotBookRewardInfoItem_SP_Loop",
+ "source": "CAB-664bf3ac96d15a4152bf7f8794e6b6c4@0x1138",
+ "duration": 2.516667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/RightDeco/DecoFileAdd",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.25,
+     "v": 1.0
+    },
+    {
+     "t": 1.5,
+     "v": 1.0
+    },
+    {
+     "t": 2.516667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.x",
+   "path": "Mask/RightDeco/DecoFileAdd",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 8.0
+    },
+    {
+     "t": 1.5,
+     "v": -33.599998
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchoredPosition.y",
+   "path": "Mask/RightDeco/DecoFileAdd",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -5.0
+    },
+    {
+     "t": 1.5,
+     "v": 16.1
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/RightDeco/DecoFileAdd1",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.916667,
+     "v": 0.0
+    },
+    {
+     "t": 1.266667,
+     "v": 1.0
+    },
+    {
+     "t": 2.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/RightDeco/DecoFileAdd2",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.733333,
+     "v": 0.0
+    },
+    {
+     "t": 1.083333,
+     "v": 1.0
+    },
+    {
+     "t": 1.816667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/RightDeco/DecoFileAdd3",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.55,
+     "v": 0.0
+    },
+    {
+     "t": 0.916667,
+     "v": 1.0
+    },
+    {
+     "t": 1.633333,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/RightDeco/DecoFileAdd4",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.366667,
+     "v": 0.0
+    },
+    {
+     "t": 0.733333,
+     "v": 1.0
+    },
+    {
+     "t": 1.45,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/RightDeco/DecoFileAdd5",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.183333,
+     "v": 0.0
+    },
+    {
+     "t": 0.55,
+     "v": 1.0
+    },
+    {
+     "t": 1.266667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/RightDeco/DecoFileAdd6",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.366667,
+     "v": 1.0
+    },
+    {
+     "t": 1.083333,
+     "v": 0.0
+    }
+   ]
+  }
+ ]
+}

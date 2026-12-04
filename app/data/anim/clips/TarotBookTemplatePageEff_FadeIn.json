@@ -1,0 +1,120 @@
+{
+ "name": "TarotBookTemplatePageEff_FadeIn",
+ "source": "CAB-5a677e0266b3acbd3c73da777bdb21a8@0x1000",
+ "duration": 1.916667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.083333,
+     "v": 0.0
+    },
+    {
+     "t": 1.833333,
+     "v": 0.0
+    },
+    {
+     "t": 1.916667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.083333,
+     "v": 0.0
+    },
+    {
+     "t": 1.833333,
+     "v": 0.0
+    },
+    {
+     "t": 1.916667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.05
+    },
+    {
+     "t": 1.083333,
+     "v": -0.426093
+    },
+    {
+     "t": 1.833333,
+     "v": -0.5
+    },
+    {
+     "t": 1.916667,
+     "v": -0.5
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Mask/Img",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.083333,
+     "v": 0.0
+    },
+    {
+     "t": 1.833333,
+     "v": 0.0
+    },
+    {
+     "t": 1.916667,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Mask/Img",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 1.666667,
+     "v": 1.0
+    },
+    {
+     "t": 1.916667,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

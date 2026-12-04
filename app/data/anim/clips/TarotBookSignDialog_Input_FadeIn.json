@@ -1,0 +1,277 @@
+{
+ "name": "TarotBookSignDialog_Input_FadeIn",
+ "source": "CAB-4820c66b53068bc4bb1ba32f499034ef@0x1138",
+ "duration": 4.2,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_Alpha",
+   "path": "",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.133333,
+     "v": 1.0
+    },
+    {
+     "t": 0.216667,
+     "v": 0.856476
+    },
+    {
+     "t": 0.316667,
+     "v": 1.0
+    },
+    {
+     "t": 0.383333,
+     "v": 0.671318
+    },
+    {
+     "t": 0.5,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMax.x",
+   "path": "Bg",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.5
+    },
+    {
+     "t": 0.5,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_AnchorMin.x",
+   "path": "Bg",
+   "classId": 224,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.5
+    },
+    {
+     "t": 0.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Bg/Eff_Input",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.033333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/Fill/FillWhite",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 1.0
+    },
+    {
+     "t": 0.583333,
+     "v": 0.0
+    },
+    {
+     "t": 2.233333,
+     "v": 0.0
+    },
+    {
+     "t": 2.316667,
+     "v": 0.591709
+    },
+    {
+     "t": 2.433333,
+     "v": 0.207581
+    },
+    {
+     "t": 2.55,
+     "v": 1.0
+    },
+    {
+     "t": 2.666667,
+     "v": 0.253586
+    },
+    {
+     "t": 2.733333,
+     "v": 0.555224
+    },
+    {
+     "t": 2.9,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Bg/FillScan",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.216667,
+     "v": 1.0
+    },
+    {
+     "t": 0.333333,
+     "v": 0.0
+    },
+    {
+     "t": 0.5,
+     "v": 1.0
+    },
+    {
+     "t": 1.5,
+     "v": 1.0
+    },
+    {
+     "t": 2.5,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainTex_ST.x",
+   "path": "Bg/FillScan",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 0.8
+    },
+    {
+     "t": 3.166667,
+     "v": 0.8
+    },
+    {
+     "t": 4.2,
+     "v": 0.8
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainTex_ST.y",
+   "path": "Bg/FillScan",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 1.0
+    },
+    {
+     "t": 3.166667,
+     "v": 1.0
+    },
+    {
+     "t": 4.2,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainTex_ST.z",
+   "path": "Bg/FillScan",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 0.5
+    },
+    {
+     "t": 2.5,
+     "v": -0.5
+    },
+    {
+     "t": 3.166667,
+     "v": -0.5
+    },
+    {
+     "t": 4.2,
+     "v": -0.5
+    }
+   ]
+  },
+  {
+   "attribute": "material._MainTex_ST.w",
+   "path": "Bg/FillScan",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.5,
+     "v": 0.0
+    },
+    {
+     "t": 3.166667,
+     "v": 0.0
+    },
+    {
+     "t": 4.2,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "InputText",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.233333,
+     "v": 0.524608
+    },
+    {
+     "t": 0.383333,
+     "v": 0.142083
+    },
+    {
+     "t": 0.583333,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

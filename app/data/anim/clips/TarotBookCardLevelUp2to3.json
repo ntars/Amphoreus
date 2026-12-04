@@ -1,0 +1,1675 @@
+{
+ "name": "TarotBookCardLevelUp2to3",
+ "source": "CAB-de99a86cb14e0fbef24b57c2bd8f9ec8@0x1120",
+ "duration": 3.0,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "m_IsActive",
+   "path": "Back/BackBg/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Back/BackBg/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Back/BackDeco/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Back/BackDeco/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/BackCircle/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/CenterCircle/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 1.883333,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol1/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol1/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol2/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol2/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol3/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.783333,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol4/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Sp/SpSymbol/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Front/FrontBanner/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.65
+    },
+    {
+     "t": 3.0,
+     "v": 0.65
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Front/FrontCharacter/Active",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Front/FrontCharacter/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol3/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.783333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/CenterCircle/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Front/FrontBanner/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/BackCircle/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol4/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Sp/SpSymbol/UnActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol3/Eff_ShowUp",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.233333,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -1.0
+    },
+    {
+     "t": 0.083333,
+     "v": -1.0
+    },
+    {
+     "t": 0.116667,
+     "v": -0.75719
+    },
+    {
+     "t": 1.133333,
+     "v": 0.166492
+    },
+    {
+     "t": 1.883333,
+     "v": 0.65
+    },
+    {
+     "t": 3.0,
+     "v": 0.65
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.012
+    },
+    {
+     "t": 1.133333,
+     "v": 0.012
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Front/FrontBanner/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -1.0
+    },
+    {
+     "t": 0.083333,
+     "v": -1.0
+    },
+    {
+     "t": 0.116667,
+     "v": -0.75719
+    },
+    {
+     "t": 1.133333,
+     "v": 0.166492
+    },
+    {
+     "t": 1.883333,
+     "v": 0.65
+    },
+    {
+     "t": 3.0,
+     "v": 0.65
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 0.116667,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -1.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.012
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Back/BackBg/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -1.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.012
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Center/BackCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol1/Eff_ShowUp",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol2/Eff_ShowUp",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Normal/Symbol4/Eff_ShowUp",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/SymbolPanel/Sp/SpSymbol/Eff_ShowUp",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "ParticleUp",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Center/UV5",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Particle5Loop",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.012
+    },
+    {
+     "t": 1.133333,
+     "v": 0.012
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Center/CenterCircle/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 1.133333,
+     "v": 0.0
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    },
+    {
+     "t": 0.083333,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -1.0
+    },
+    {
+     "t": 0.116667,
+     "v": -0.57
+    },
+    {
+     "t": 1.133333,
+     "v": 0.16649
+    },
+    {
+     "t": 1.883333,
+     "v": 0.65
+    },
+    {
+     "t": 3.0,
+     "v": 0.65
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.012
+    },
+    {
+     "t": 0.116667,
+     "v": 0.012
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Back/BackDeco/Active",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Front/FrontCharacter/ActiveHead",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.65
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Front/FrontCharacter/ActiveHead",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Front/FrontCharacter/ActiveHead",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Front/FrontCharacter/ActiveHead",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Front/FrontCharacter/ActiveHead",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_IsActive",
+   "path": "Front/FrontCharacter/ActiveHead",
+   "classId": 1,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": -1.0
+    },
+    {
+     "t": 0.083333,
+     "v": -1.0
+    },
+    {
+     "t": 0.116667,
+     "v": -0.75719
+    },
+    {
+     "t": 1.133333,
+     "v": 0.16649
+    },
+    {
+     "t": 1.883333,
+     "v": 0.65
+    },
+    {
+     "t": 3.0,
+     "v": 0.65
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.x",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.y",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.012
+    },
+    {
+     "t": 0.083333,
+     "v": 0.012
+    },
+    {
+     "t": 1.133333,
+     "v": 0.012
+    },
+    {
+     "t": 1.883333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.012
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.z",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._SmoothStep.w",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 0.0
+    },
+    {
+     "t": 3.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Front/FrontCharacter/MainActive",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    },
+    {
+     "t": 0.083333,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

@@ -169,9 +169,35 @@ class Node {
   final Object? dev;
 
   bool get isRoot => parent == null;
-  bool get isLeaf => false; // 叶子判定需要全表，放在图层里做
+
+  /// 叶子判定需要全表，放在图层里做。
+  bool get isLeaf => false;
+
   double get area => abs.w * abs.h;
   bool get hasVisual => img != null || text != null || spine != null;
+
+  /// 节点是否可见：有视觉组件、active && selfActive、alpha > 0.004。
+  bool get isVisible => hasVisual && active && selfActive && alpha > 0.004;
+
+  /// 获取所有子节点（通过 parent ID 匹配）。
+  static List<Node> childrenOf(List<Node> all, String parentId) => <Node>[
+        for (final Node n in all)
+          if (n.parent == parentId) n,
+      ];
+
+  /// 获取所有后代节点（递归）。
+  static List<Node> descendantsOf(List<Node> all, String parentId) {
+    final List<Node> result = <Node>[];
+    final List<String> queue = <String>[parentId];
+    while (queue.isNotEmpty) {
+      final String currentId = queue.removeAt(0);
+      for (final Node n in childrenOf(all, currentId)) {
+        result.add(n);
+        queue.add(n.id);
+      }
+    }
+    return result;
+  }
 
   /// 源 AABB（`source.aabb`）；缺失返回 [Box.zero]。
   Box get sourceAabb {

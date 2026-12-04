@@ -63,8 +63,8 @@ class Curve {
 }
 
 /// 一个动画 clip。
-class Clip {
-  const Clip({
+class AnimClip {
+  const AnimClip({
     required this.name,
     required this.source,
     required this.duration,
@@ -73,7 +73,7 @@ class Clip {
     required this.curves,
   });
 
-  factory Clip.fromJson(Map<String, dynamic> json) => Clip(
+  factory AnimClip.fromJson(Map<String, dynamic> json) => AnimClip(
         name: _str(json, 'name'),
         source: _str(json, 'source'),
         duration: _num(json, 'duration'),
@@ -104,6 +104,67 @@ class Clip {
     }
     return null;
   }
+
+  /// 获取所有未绑定曲线（path 不匹配任何节点）。
+  List<Curve> get unboundCurves => curves.where((c) {
+        // 简单启发：path 以 'path_' 开头且数字很大（>10000）的通常未绑定
+        return c.path.startsWith('path_') && int.tryParse(c.path.substring(5)) != null;
+      }).toList(growable: false);
+
+  /// 在指定时间 t（秒）插值求值，返回 path → value 映射。
+  Map<String, double> evaluateAt(double t) {
+    final Map<String, double> result = <String, double>{};
+    for (final Curve curve in curves) {
+      if (curve.keyframes.isEmpty) continue;
+      // 线性插值
+      double value = curve.keyframes.first.v;
+      for (int i = 0; i < curve.keyframes.length - 1; i++) {
+        final Keyframe k0 = curve.keyframes[i];
+        final Keyframe k1 = curve.keyframes[i + 1];
+        if (t >= k0.t && t <= k1.t) {
+          final double ratio = (k1.t == k0.t) ? 0 : (t - k0.t) / (k1.t - k0.t);
+          value = k0.v + (k1.v - k0.v) * ratio;
+          break;
+        }
+      }
+      result[curve.path] = value;
+    }
+    return result;
+  }
+
+  /// 按 (属性, 路径) 两级求值：`path → attribute → value`。
+  ///
+  /// [evaluateAt] 只按 path 聚合，同一 path 上的 `m_Alpha` 与 `m_AnchoredPosition.x`
+  /// 会互相覆盖；驱动渲染必须区分属性，用这个版本。
+  Map<String, Map<String, double>> evaluateAttributed(double t) {
+    final Map<String, Map<String, double>> result =
+        <String, Map<String, double>>{};
+    for (final Curve curve in curves) {
+      if (curve.keyframes.isEmpty) continue;
+      double value = curve.keyframes.first.v;
+      for (int i = 0; i < curve.keyframes.length - 1; i++) {
+        final Keyframe k0 = curve.keyframes[i];
+        final Keyframe k1 = curve.keyframes[i + 1];
+        if (t >= k0.t && t <= k1.t) {
+          final double ratio = (k1.t == k0.t) ? 0 : (t - k0.t) / (k1.t - k0.t);
+          value = k0.v + (k1.v - k0.v) * ratio;
+          break;
+        }
+        if (t > k1.t) value = k1.v;
+      }
+      (result[curve.path] ??= <String, double>{})[curve.attribute] = value;
+    }
+    return result;
+  }
+
+  /// 获取所有唯一的 path（去重）。
+  Set<String> get uniquePaths => {for (final Curve c in curves) c.path};
+
+  /// 获取所有唯一的 attribute（去重）。
+  Set<String> get uniqueAttributes => {for (final Curve c in curves) c.attribute};
+
+  /// 获取所有唯一的 classId（去重）。
+  Set<int> get uniqueClassIds => {for (final Curve c in curves) c.classId};
 
   Map<String, dynamic> toJson() => <String, dynamic>{
         'name': name,

@@ -68,6 +68,23 @@
 
 ## 证据
 
+### 运行时资源束 + PWA 真实渲染（第 101 轮）
+
+- `dart tool/gate_all.dart` → `ALL PASS gates=11 failed=0`
+- `flutter analyze lib/ tool/ test/` → `No issues found!`
+- `flutter test` → `+171: All tests passed!`
+- `flutter build web --release` → `✓ Built build/web`
+- `python3 tool/web_probe.py` → 十态全部 OK，唯一颜色 29,207–159,117，主色各不相同
+  （entrance 58,367 / catalog 72,640 / bookletCover 102,258 / bookletPage 102,294 /
+  star 81,725 / talk 158,087 / wikiDialog 29,207 / wikiError 29,184 / mail 92,632 /
+  reward 159,117），报告 `build/web_probe/report.json`
+- 浏览器控制台在修复前：`[AMPHOREUS] load-fail=entrance err=Unsupported operation: _Namespace`
+  → 修复后：`SDF atlases loaded: 109/109`、`成功加载 37 个 clip`、逐张 `tex-ok=<file> WxH`
+- 新增门禁 `gate_bundle`：`declared=5 mirrored=372 drift=0 fontBytes=12125028`
+- 新增测试：`test/runtime_bundle_test.dart`（5 条，按资源键断言）、
+  `test/render_probe_test.dart`（4 态 painter 级像素探针）、
+  `test/load_timing_test.dart`（加载链 176ms：SDF 77ms / clips 25ms / 82 贴图 49ms）
+
 ### T-M3 几何门禁
 
 - `dart run tool/gate_geometry.dart` → 退出 0，states=10 maxError=0.0000（2886 nodes 逐节点比对，误差 0）
@@ -126,3 +143,72 @@
 - `docs/COVERAGE.md` 生成（63 行，十态 8/10 覆盖，全量分母/分子/差集清单）
 - 十态覆盖：8/10（`tarotbookwikidialog` 缺失，属不可降级 CAB）
 - 全量分母：MonoBehaviour=8076 Sprite=771 Texture2D=683 AnimationClip=361 Material=279 Animator=136 Mesh=10 Shader=8 合计 10074
+
+### T-M1-10 UnityFS 重封装（AssetRipper 桥）
+
+目标：让 AssetRipper（唯一带 il2cpp typetree 能力的本地工具）能读 hsrext 解出的节点，
+从而闭环 55 张待验贴图与 214 条缺口 `AnimationClip`。
+
+- 工具：`tool/pack_unityfs.py`（`--in-dir` 裸节点目录 / `--out` / `--pad` 对齐探测 / `--verify` 自洽回读）
+- `python3 tool/pack_unityfs.py --in-dir <...>/bundle-0001-0x00075b62 --out /tmp/pack23/b23.bundle --pad 16 --verify` → 退出 0
+  - `verify {'version': 6, 'unity': '2019.4.34f1', 'flags': 192, 'blocks': [54564, 4194304], 'nodes': 2}`
+- 反编译 `AssetRipperCommon.dll`（`ICSharpCode.Decompiler`）逐项确认布局：
+  - `BlocksInfo.Read`：UnityFS 先读 `Hash128`(16B)，再 `blockCount u32` + 每块 `u32 uncompressed + u32 compressed + u16 flags`
+  - `BundleMetadata.Read`：仅当 `flags & 0x40` 才继续读 `DirectoryInfo`（节点表）
+  - `Node.Read`：`offset i64 + size i64 + blobIndex i32 + path cstr`，`offset` **相对数据区起点**
+  - `BundleFileBlockReader.ReadEntry`：用 `StorageBlocks[i].UncompressedSize` 累加定位 → 块必须**紧排**
+  - `ReadMetadata` 会校验「消耗字节数 == UncompressedBlocksInfoSize」→ blocksInfo **不能补对齐**
+- AssetRipper 侧结果：`Asset bundle 'b22' has been found` → 完整解析 StorageBlocks + 2 个 Node →
+  进入 SerializedFile 阶段（`Import : Asset bundle` 之后不再报 bundle 层异常）
+- 残留：AR 0.1.9.9 读 CAB 内对象时 `End of stream. Read 184, expected 1914241028`，
+  且把 unity 版本读成 `2019.4.34f234`，说明 CAB 的 SerializedFile 还带 HSR 定制头，需 AR 2.0 或 Cpp2IL 直连
+
+### T-M1-11 CAB 元数据层打通（`tool/probe_mhy_cab.py`）
+
+- 新增 `tool/probe_mhy_cab.py`：解析官方 `CAB-*` 的 header / type 表 / object 表，输出 JSON 或可读摘要。
+- `python3 tool/probe_mhy_cab.py <CAB>` → 退出 0
+  - `size=54564 ver=21 unity='2019.4.34f1\n2' platform=19 typeTree=False`
+  - `types=[28, 142, 213] objects=3 objectBytes=50460 match=True`
+  - `pathID=4676371429673215316 start=4616 size=49948 class=213`（= `8007` 的 Sprite）
+- 批量：`find /tmp/gap -name 'CAB-*'`（9 个缺口块 → 887 个 CAB）全部解析成功，
+  明文 617 / 含编码段 270。
+- 结论：先前 `read_str out of bounds` 的根因是**端序**（header 大端、余下小端），非「缺 type tree」。
+  已写入 `STATUS.md`。
+- 下一步：用 `/tmp/ardec` 反编译 `Texture2D_2019_4_9.ReadRelease` 取精确字段顺序，
+  在明文 CAB 上直接导出像素；含编码段的 CAB 需 `Index/Sub` 表（UnityCN）。
+
+### T-M1-13 直接从 CAB 导出 Texture2D 像素
+
+- 新增 `tool/export_mhy_texture.py`：解析 `Texture2D`（字段顺序取自反编译
+  `Texture2D.Read` + `Texture.Read`），从同名 `.resS` 取 stream 数据，按
+  BC7/DXT5/DXT1/RGBA32 解码成 PNG。
+- 验证：`python3 tool/export_mhy_texture.py <CAB-d1843458…>` →
+  `export TarotBookCard02_BackBg_Active 360x624 BC7`，出图内容为塔罗卡背纹样（人工确认）。
+- 批量：`--dir /tmp/gap --out /tmp/mhytex_all` → `exported=590 errors=160`。
+  失败的 160 个 CAB 即「对象数据段被变换」那批。
+- 新增 `tool/verify_gap_sprites.py`：按 `assets.json` 的 `texture/rect` 裁剪后与项目 PNG 比对。
+  `--all` → `identical 22 / visual_identical 2 / mismatch 35 / texture_missing 174`。
+  mismatch 的差**只落在 R、B 通道且同值**（G、A 恒 0），是 BC7 解码器实现差，
+  不是几何错位 ⇒ 像素结论仍以 UnityPy 路径为准。
+- 结论：Texture2D 解析路径可用，但**无法绕过**对象数据段变换这一卡点；
+  52 张未复核 sprite 的 texture 全部落在被变换的 CAB 里。
+
+### T-M1-14 AnimationClip 从 CAB 直读
+
+- 新增 `tool/export_mhy_clip.py`：classID 74 的字段顺序照抄反编译的
+  `AnimationClip.Read` / `Curves/*.Read`，只解析到 `m_Bounds`（不碰 MuscleClip/ACL）。
+- 三处实测校正：单曲线尾部 20 B、`ClassID`(RectTransform=224/225)、六组曲线数组后多 4 B。
+- 5 个 clip 块 → 916 唯一名，导出 517（303 带曲线 / 214 仅 ACL），397 因 CAB 数据被变换失败。
+- **214 与 TODO 的「214 条缺失 clip」完全对应** ⇒ 缺口性质从"文件找不到"改为"只有 ACL 数据"。
+- TarotBook 67 个：50 带曲线、17 ACL。产物 `build/clips/` + `build/clips_index.json`。
+
+### T-M1-15 官方 clip 进项目动画层（37 → 83）
+
+- 新增 `tool/import_mhy_clips.py`：`build/clips/*.json` → `app/data/anim/clips/*.json`
+  + `anim_clips.json` + `clips/_index.json`（两份 `_index.json` 同步）。
+- 修 exporter：`source.sha256` = 官方 CAB 内对象字节哈希，import 直接沿用 ⇒ `gate_anim`
+  `missingSource=0`，门禁从 skeleton 变真实断言。
+- 修曲线字段歧义：`_is_property()` 归一化 `Path`/`Attribute` 先后不稳的问题。
+- 结果：clips 37→83、curves 802→2019、keyframes 1841→3944，全部 `maxError=0.0`。
+- 测试改为动态对账（`test/anim_parse_test.dart`、`test/runtime_bundle_test.dart`），
+  已知属性集合补 6 个 RectTransform 属性。

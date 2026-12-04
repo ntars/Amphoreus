@@ -54,10 +54,16 @@ dev_dependencies:
 flutter:
 
   assets:
+    # ── 运行时读取（rootBundle 键）──
+    - sprites/                      # 由 tool/sync_runtime_assets.dart 从 app/assets/sprites/ 镜像
+    - fonts/                        # 由 tool/sync_runtime_assets.dart 从 assets/fonts/ 镜像
+    - app/data/anim/clips/           # 官方 AnimationClip（83 个：37 手工对齐 + 46 从 CAB 直读导入）
+    - app/data/anim/bindings.json    # clip → 状态/节点路径绑定（tool/gen_anim_bindings.py）
+    - app/data/spine.json            # 官方 skeleton 数据
+    # ── 构建期/门禁读取 ──
     - assets/data/states/
     - assets/data/asset_index.json
-    - sprites/
-    - fonts/
+    - assets/data/sprite_parity.json
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

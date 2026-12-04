@@ -111,3 +111,39 @@ List<double> numListOrEmpty(Map<String, dynamic> json, String key) {
       if (item is num) item.toDouble(),
   ];
 }
+
+/// 读可空字符串列表。
+List<String>? strListOrNull(Map<String, dynamic> json, String key) {
+  final Object? value = json[key];
+  if (value is! List<dynamic>) return null;
+  return <String>[
+    for (final dynamic item in value)
+      if (item is String && item.isNotEmpty) item,
+  ];
+}
+
+/// 读嵌套对象，缺失时返回默认值。
+Map<String, dynamic> mapOrDefault(
+  Map<String, dynamic> json,
+  String key, {
+  Map<String, dynamic>? fallback,
+}) {
+  final Object? value = json[key];
+  if (value is Map<String, dynamic>) return value;
+  if (value is Map<dynamic, dynamic>) return value.cast<String, dynamic>();
+  return fallback ?? const <String, dynamic>{};
+}
+
+/// 读嵌套对象列表，缺失时返回空列表。
+List<Map<String, dynamic>> mapListOrDefault(
+  Map<String, dynamic> json,
+  String key, {
+  List<Map<String, dynamic>>? fallback,
+}) {
+  final Object? value = json[key];
+  if (value is! List<dynamic>) return fallback ?? const <Map<String, dynamic>>[];
+  return <Map<String, dynamic>>[
+    for (final dynamic item in value)
+      if (item is Map<String, dynamic>) item,
+  ];
+}

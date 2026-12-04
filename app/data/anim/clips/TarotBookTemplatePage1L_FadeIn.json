@@ -1,0 +1,75 @@
+{
+ "name": "TarotBookTemplatePage1L_FadeIn",
+ "source": "CAB-898494489c9868d907d19510aa3711f4@0x1000",
+ "duration": 0.016667,
+ "sampleRate": 60.0,
+ "loop": false,
+ "curves": [
+  {
+   "attribute": "material._DisRSpeed.x",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.y",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.z",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "material._DisRSpeed.w",
+   "path": "Frame/BotDeco",
+   "classId": 222,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 0.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Frame/CenterDeco",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  },
+  {
+   "attribute": "m_Alpha",
+   "path": "Frame/BotDeco",
+   "classId": 225,
+   "keyframes": [
+    {
+     "t": 0.0,
+     "v": 1.0
+    }
+   ]
+  }
+ ]
+}

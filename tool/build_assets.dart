@@ -1,8 +1,4 @@
-/// build_assets —— M2 素材层构建脚本（T-M2-01）。
-///
-/// 从源数据目录复制素材到 `assets/`，生成 `.manifest.sha256` 校验文件。
-///
-/// 退出码：0 通过 / 1 断言失败 / 2 源目录不存在
+// build_assets —— M2 素材层构建脚本（T-M2-01）。
 
 import 'dart:convert';
 import 'dart:io';

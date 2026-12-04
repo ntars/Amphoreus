@@ -37,6 +37,28 @@ class Box {
 
   bool contains(double x, double y) => x >= l && x < right && y >= t && y < bottom;
 
+  /// 中心点 [cx, cy]。
+  List<double> get center => <double>[l + w * 0.5, t + h * 0.5];
+
+  /// 平移后的新 Box（不修改原对象）。
+  Box translate(double dx, double dy) => Box(l + dx, t + dy, w, h);
+
+  /// 缩放后的新 Box（以中心为锚点）。
+  Box scaleBy(double factor) {
+    final double newW = w * factor;
+    final double newH = h * factor;
+    return Box(l + (w - newW) * 0.5, t + (h - newH) * 0.5, newW, newH);
+  }
+
+  /// 并集盒；无交集时返回包含两者的最小外接矩形。
+  Box union(Box other) {
+    final double left = l < other.l ? l : other.l;
+    final double top = t < other.t ? t : other.t;
+    final double r = right > other.right ? right : other.right;
+    final double b = bottom > other.bottom ? bottom : other.bottom;
+    return Box(left, top, r - left, b - top);
+  }
+
   /// 逐分量最大绝对差（几何门禁用）。
   double maxDelta(Box other) {
     double worst = (l - other.l).abs();

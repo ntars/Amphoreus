@@ -143,6 +143,79 @@ class MaterialDoc {
       };
 
   bool get needsWebGlReason => grade == MaterialGrade.c;
+
+  /// 获取所有颜色属性名。
+  Set<String> get colorNames => colors.keys.toSet();
+
+  /// 获取所有纹理属性名。
+  Set<String> get textureNames => textures.keys.toSet();
+
+  /// 获取所有标量属性名。
+  Set<String> get floatNames => floats.keys.toSet();
+
+  /// 获取所有唯一的 kind。
+  Set<String> get uniqueKinds => {kind};
+
+  /// 获取所有唯一的 sha1。
+  Set<String> get uniqueSha1 => {sha1};
+}
+
+/// 扩展：使 MaterialDoc 可迭代。
+extension MaterialDocIterable on Iterable<MaterialDoc> {
+  /// 按名称查找。
+  MaterialDoc? byName(String name) {
+    for (final m in this) {
+      if (m.name == name) return m;
+    }
+    return null;
+  }
+
+  /// 按 sha1 查找。
+  MaterialDoc? bySha1(String sha1) {
+    for (final m in this) {
+      if (m.sha1 == sha1) return m;
+    }
+    return null;
+  }
+
+  /// 按 kind 查找（返回第一条匹配）。
+  MaterialDoc? byKind(String kind) {
+    for (final m in this) {
+      if (m.kind == kind) return m;
+    }
+    return null;
+  }
+
+  /// 按 grade 过滤。
+  Iterable<MaterialDoc> whereGrade(MaterialGrade grade) =>
+      where((m) => m.grade == grade);
+
+  /// 获取所有 C 级材质（需要 WebGL 理由）。
+  Iterable<MaterialDoc> get cGrade => where((m) => m.needsWebGlReason);
+
+  /// 按 kind 分组。
+  Map<String, List<MaterialDoc>> groupByKind() {
+    final out = <String, List<MaterialDoc>>{};
+    for (final m in this) {
+      (out[m.kind] ??= <MaterialDoc>[]).add(m);
+    }
+    return out;
+  }
+
+  /// 按 grade 分组。
+  Map<MaterialGrade, List<MaterialDoc>> groupByGrade() {
+    final out = <MaterialGrade, List<MaterialDoc>>{};
+    for (final m in this) {
+      (out[m.grade] ??= <MaterialDoc>[]).add(m);
+    }
+    return out;
+  }
+
+  /// 获取所有唯一的 kind。
+  Set<String> get uniqueKinds => {for (final m in this) m.kind};
+
+  /// 获取所有唯一的 sha1。
+  Set<String> get uniqueSha1 => {for (final m in this) m.sha1};
 }
 
 double _num(Map<String, dynamic> json, String key) {

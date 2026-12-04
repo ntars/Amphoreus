@@ -1,4386 +1,995 @@
 {
- "bookletCover": {
-  "nodes": 410,
-  "clips": [
-   {
-    "name": "TarotBookBookletPage_FadeIn",
-    "duration": 3.5,
-    "loop": false,
-    "curves": 24,
-    "resolved": 24,
-    "targets": [
-     {
-      "path": "Root/PanelContent/FunctionPanel",
-      "nodeId": "n-0217",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_SizeDelta.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel",
-      "nodeId": "n-0145",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
-      "nodeId": "n-0198",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
-      "nodeId": "n-0009",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/AbovePage",
-      "nodeId": "n-0136",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
-      "nodeId": "n-0069",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookShadow",
-      "nodeId": "n-0057",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
-      "nodeId": "n-0060",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
-      "nodeId": "n-0063",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
-      "nodeId": "n-0066",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
-      "nodeId": "n-0067",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel",
-      "nodeId": "n-0006",
-      "attribute": "m_Enabled",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0395",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0402",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     }
+ "schema": "amphoreus/anim-bindings@1",
+ "generatedFrom": "app/data/anim/clips/*.json + assets/data/states/*.json",
+ "totalClips": 37,
+ "bound": 32,
+ "unbound": 5,
+ "ambiguous": 0,
+ "measured": 17,
+ "inferred": 15,
+ "states": {
+  "bookletCover": {
+   "clips": [
+    "TBBookletCoverPageContent_FadeIn",
+    "TBBookletCoverPageContent_FadeOut",
+    "TarotBookBookletPageRefresh_FadeIn",
+    "TarotBookBookletPageRefresh_FadeOut",
+    "TarotBookBookletPage_FadeIn",
+    "TarotBookBookletPage_FadeIn3",
+    "TarotBookBookletPage_FadeOut"
+   ],
+   "paths": {
+    "MainBookPanel/BookTabPanel/LeftTabArea": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookBookletPage_FadeIn3",
-    "duration": 3.8,
-    "loop": false,
-    "curves": 24,
-    "resolved": 24,
-    "targets": [
-     {
-      "path": "Root/PanelContent/FunctionPanel",
-      "nodeId": "n-0217",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_SizeDelta.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel",
-      "nodeId": "n-0145",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
-      "nodeId": "n-0198",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
-      "nodeId": "n-0009",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/AbovePage",
-      "nodeId": "n-0136",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
-      "nodeId": "n-0069",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookShadow",
-      "nodeId": "n-0057",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
-      "nodeId": "n-0060",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
-      "nodeId": "n-0063",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
-      "nodeId": "n-0066",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
-      "nodeId": "n-0067",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel",
-      "nodeId": "n-0006",
-      "attribute": "m_Enabled",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0402",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0395",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     }
+    "MainBookPanel/BookTabPanel/RightTabArea": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookBookletPage_FadeOut",
-    "duration": 1,
-    "loop": false,
-    "curves": 24,
-    "resolved": 24,
-    "targets": [
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel",
-      "nodeId": "n-0145",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
-      "nodeId": "n-0069",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
-      "nodeId": "n-0060",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
-      "nodeId": "n-0063",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge",
-      "nodeId": "n-0062",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge",
-      "nodeId": "n-0062",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
-      "nodeId": "n-0066",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
-      "nodeId": "n-0067",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
-      "nodeId": "n-0009",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel",
-      "nodeId": "n-0217",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
-      "nodeId": "n-0198",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_SizeDelta.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0402",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0395",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     }
+    "MainBookPanel/Frame/BackItemDeco": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut"
     ],
-    "unresolved": []
-   }
-  ]
- },
- "bookletPage": {
-  "nodes": 410,
-  "clips": [
-   {
-    "name": "TarotBookBookletPage_FadeIn",
-    "duration": 3.5,
-    "loop": false,
-    "curves": 24,
-    "resolved": 24,
-    "targets": [
-     {
-      "path": "Root/PanelContent/FunctionPanel",
-      "nodeId": "n-0217",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_SizeDelta.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel",
-      "nodeId": "n-0145",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
-      "nodeId": "n-0198",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
-      "nodeId": "n-0009",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/AbovePage",
-      "nodeId": "n-0136",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
-      "nodeId": "n-0069",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookShadow",
-      "nodeId": "n-0057",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
-      "nodeId": "n-0060",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
-      "nodeId": "n-0063",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
-      "nodeId": "n-0066",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
-      "nodeId": "n-0067",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel",
-      "nodeId": "n-0006",
-      "attribute": "m_Enabled",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0395",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0402",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     }
+    "MainBookPanel/Frame/BackItemDeco/Shadow": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookBookletPage_FadeIn3",
-    "duration": 3.8,
-    "loop": false,
-    "curves": 24,
-    "resolved": 24,
-    "targets": [
-     {
-      "path": "Root/PanelContent/FunctionPanel",
-      "nodeId": "n-0217",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_SizeDelta.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel",
-      "nodeId": "n-0145",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
-      "nodeId": "n-0198",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
-      "nodeId": "n-0009",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/AbovePage",
-      "nodeId": "n-0136",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
-      "nodeId": "n-0069",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookShadow",
-      "nodeId": "n-0057",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
-      "nodeId": "n-0060",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
-      "nodeId": "n-0063",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
-      "nodeId": "n-0066",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
-      "nodeId": "n-0067",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel",
-      "nodeId": "n-0006",
-      "attribute": "m_Enabled",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0402",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0395",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     }
+    "Outside/BtnBack": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookBookletPage_FadeOut",
-    "duration": 1,
-    "loop": false,
-    "curves": 24,
-    "resolved": 24,
-    "targets": [
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-      "nodeId": "n-0010",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel",
-      "nodeId": "n-0145",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-      "nodeId": "n-0008",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
-      "nodeId": "n-0069",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
-      "nodeId": "n-0060",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
-      "nodeId": "n-0063",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge",
-      "nodeId": "n-0062",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge",
-      "nodeId": "n-0062",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
-      "nodeId": "n-0066",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-      "nodeId": "n-0065",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
-      "nodeId": "n-0067",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
-      "nodeId": "n-0009",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel",
-      "nodeId": "n-0217",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
-      "nodeId": "n-0198",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/FunctionPanel/Root",
-      "nodeId": "n-0218",
-      "attribute": "m_SizeDelta.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0402",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0395",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0387",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     }
+    "Outside/BtnClose": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   }
-  ]
- },
- "catalog": {
-  "nodes": 457,
-  "clips": [
-   {
-    "name": "TarotBookBottomGoToHintFadeIn",
-    "duration": 1,
-    "loop": false,
-    "curves": 4,
-    "resolved": 4,
-    "host": "TarotBookRealMainPage/Root/PanelContent/GoToPanel",
-    "targets": [
-     {
-      "path": "HintPanel/Bg",
-      "nodeId": "n-0293",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "HintPanel/TextPanel/HintText",
-      "nodeId": "n-0297",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "HintPanel/BtnPanel",
-      "nodeId": "n-0301",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "HintPanel/MultiBg",
-      "nodeId": "n-0290",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     }
+    "Outside/PageInfo": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookMailHintFadeIn",
-    "duration": 1,
-    "loop": false,
-    "curves": 3,
-    "resolved": 3,
-    "host": "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint",
-    "targets": [
-     {
-      "path": "IconPanel",
-      "nodeId": "n-0249",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "BtnGo",
-      "nodeId": "n-0264",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "IconPanel/EffLoop",
-      "nodeId": "n-0260",
-      "attribute": "_TargetAlpha",
-      "how": "relative"
-     }
+    "Root/PanelContent/FunctionPanel": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookRealMainFunctionDownloadHint",
-    "duration": 2,
-    "loop": false,
-    "curves": 4,
-    "resolved": 4,
-    "host": "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root",
-    "targets": [
-     {
-      "path": "ExtraContent/DownloadHint",
-      "nodeId": "n-0240",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "ExtraContent/ProgressHint",
-      "nodeId": "n-0232",
-      "attribute": "m_FillAmount",
-      "how": "relative"
-     },
-     {
-      "path": "ExtraContent/WaitIcon",
-      "nodeId": "n-0234",
-      "attribute": "m_IsActive",
-      "how": "relative"
-     },
-     {
-      "path": "ExtraContent/DownloadHint/Mask/Arrow/Image",
-      "nodeId": "n-0243",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     }
+    "Root/PanelContent/FunctionPanel/Root": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookRealMainFunctionSetupHint",
-    "duration": 2.666667,
-    "loop": false,
-    "curves": 5,
-    "resolved": 5,
-    "host": "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root",
-    "targets": [
-     {
-      "path": "ExtraContent/ProgressHint",
-      "nodeId": "n-0232",
-      "attribute": "m_FillAmount",
-      "how": "relative"
-     },
-     {
-      "path": "ExtraContent/DownloadHint",
-      "nodeId": "n-0240",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "ExtraContent/WaitIcon",
-      "nodeId": "n-0234",
-      "attribute": "m_IsActive",
-      "how": "relative"
-     },
-     {
-      "path": "IconPanel/FrameGlow",
-      "nodeId": "n-0223",
-      "attribute": "m_Alpha",
-      "how": "relative"
-     },
-     {
-      "path": "ExtraContent/DownloadHint/Mask/Arrow",
-      "nodeId": "n-0242",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     }
+    "Root/PanelContent/MainBookPanel": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookRealMainPageIcon_Loop1",
-    "duration": 3.266667,
-    "loop": false,
-    "curves": 13,
-    "resolved": 13,
-    "host": "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook",
-    "targets": [
-     {
-      "path": "",
-      "nodeId": "n-0035",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon1",
-      "nodeId": "n-0036",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon1",
-      "nodeId": "n-0036",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon2",
-      "nodeId": "n-0037",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon2",
-      "nodeId": "n-0037",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon3",
-      "nodeId": "n-0038",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon3",
-      "nodeId": "n-0038",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon4",
-      "nodeId": "n-0039",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon4",
-      "nodeId": "n-0039",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon5",
-      "nodeId": "n-0040",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon5",
-      "nodeId": "n-0040",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon6",
-      "nodeId": "n-0041",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon6",
-      "nodeId": "n-0041",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     }
+    "Root/PanelContent/MainBookPanel/BookTabPanel": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookRealMainPageIcon_Loop3",
-    "duration": 4,
-    "loop": false,
-    "curves": 12,
-    "resolved": 12,
-    "host": "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem",
-    "targets": [
-     {
-      "path": "",
-      "nodeId": "n-0107",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "",
-      "nodeId": "n-0107",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon5/Icon4",
-      "nodeId": "n-0109",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon5/Icon4",
-      "nodeId": "n-0109",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon5/Icon6",
-      "nodeId": "n-0110",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon5/Icon6",
-      "nodeId": "n-0110",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon7",
-      "nodeId": "n-0111",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon7",
-      "nodeId": "n-0111",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon7/Icon2",
-      "nodeId": "n-0112",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon7/Icon2",
-      "nodeId": "n-0112",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon7/Icon3",
-      "nodeId": "n-0113",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon7/Icon3",
-      "nodeId": "n-0113",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     }
+    "Root/PanelContent/MainBookPanel/BtnPanel": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookRealMainPageIcon_Loop4",
-    "duration": 8,
-    "loop": false,
-    "curves": 9,
-    "resolved": 9,
-    "host": "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper",
-    "targets": [
-     {
-      "path": "",
-      "nodeId": "n-0144",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon1",
-      "nodeId": "n-0145",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon1",
-      "nodeId": "n-0145",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon1",
-      "nodeId": "n-0145",
-      "attribute": "m_Color.a",
-      "how": "relative"
-     },
-     {
-      "path": "Icon1/Icon4",
-      "nodeId": "n-0146",
-      "attribute": "m_Color.a",
-      "how": "relative"
-     },
-     {
-      "path": "Icon2",
-      "nodeId": "n-0147",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "relative"
-     },
-     {
-      "path": "Icon2",
-      "nodeId": "n-0147",
-      "attribute": "m_AnchoredPosition.y",
-      "how": "relative"
-     },
-     {
-      "path": "Icon2",
-      "nodeId": "n-0147",
-      "attribute": "m_Color.a",
-      "how": "relative"
-     },
-     {
-      "path": "Icon2/Icon3",
-      "nodeId": "n-0148",
-      "attribute": "m_Color.a",
-      "how": "relative"
-     }
+    "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": []
-   },
-   {
-    "name": "TarotBookRealMainPage_FadeIn",
-    "duration": 1.75,
-    "loop": false,
-    "curves": 39,
-    "resolved": 38,
-    "targets": [
-     {
-      "path": "Root",
-      "nodeId": "n-0004",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0442",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/Bg",
-      "nodeId": "n-0019",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
-      "nodeId": "n-0022",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
-      "nodeId": "n-0059",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
-      "nodeId": "n-0166",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
-      "nodeId": "n-0094",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
-      "nodeId": "n-0199",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/EffOpen",
-      "nodeId": "n-0361",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
-      "nodeId": "n-0337",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg",
-      "nodeId": "n-0332",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/BottomBar",
-      "nodeId": "n-0355",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg",
-      "nodeId": "n-0331",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel",
-      "nodeId": "n-0018",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/GoToPanel",
-      "nodeId": "n-0288",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     }
+    "Root/PanelContent/MainBookPanel/Frame/BackItemDeco": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": [
-     "(root)"
-    ]
-   },
-   {
-    "name": "TarotBookRealMainPage_FadeIn3",
-    "duration": 1.75,
-    "loop": false,
-    "curves": 39,
-    "resolved": 38,
-    "targets": [
-     {
-      "path": "Root",
-      "nodeId": "n-0004",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0442",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/Bg",
-      "nodeId": "n-0019",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
-      "nodeId": "n-0022",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
-      "nodeId": "n-0059",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
-      "nodeId": "n-0166",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
-      "nodeId": "n-0094",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
-      "nodeId": "n-0199",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel",
-      "nodeId": "n-0018",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg",
-      "nodeId": "n-0332",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/BottomBar",
-      "nodeId": "n-0355",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg",
-      "nodeId": "n-0331",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/EffOpen",
-      "nodeId": "n-0361",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
-      "nodeId": "n-0337",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/GoToPanel",
-      "nodeId": "n-0288",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     }
+    "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": [
-     "(root)"
-    ]
-   },
-   {
-    "name": "TarotBookRealMainPage_FadeIn_Error",
-    "duration": 13,
-    "loop": false,
-    "curves": 272,
-    "resolved": 271,
-    "targets": [
-     {
-      "path": "Bg",
-      "nodeId": "n-0331",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/EffOpen",
-      "nodeId": "n-0361",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg",
-      "nodeId": "n-0332",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/BottomBar",
-      "nodeId": "n-0355",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
-      "nodeId": "n-0337",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0442",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root",
-      "nodeId": "n-0004",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel",
-      "nodeId": "n-0018",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/Bg",
-      "nodeId": "n-0019",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
-      "nodeId": "n-0022",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error",
-      "nodeId": "n-0048",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error",
-      "nodeId": "n-0048",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/EffErrorIcon",
-      "nodeId": "n-0051",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0049",
-      "attribute": "material._DisTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0049",
-      "attribute": "material._DisTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0049",
-      "attribute": "material._DisTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0049",
-      "attribute": "material._DisTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
-      "nodeId": "n-0031",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
-      "nodeId": "n-0031",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
-      "nodeId": "n-0031",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame",
-      "nodeId": "n-0031",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
-      "nodeId": "n-0199",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error",
-      "nodeId": "n-0224",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error",
-      "nodeId": "n-0224",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/EffErrorIcon",
-      "nodeId": "n-0227",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0225",
-      "attribute": "material._DisTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0225",
-      "attribute": "material._DisTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0225",
-      "attribute": "material._DisTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0225",
-      "attribute": "material._DisTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0226",
-      "attribute": "material._MaskTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0226",
-      "attribute": "material._MaskTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0226",
-      "attribute": "material._MaskTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0226",
-      "attribute": "material._MaskTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
-      "nodeId": "n-0208",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
-      "nodeId": "n-0208",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
-      "nodeId": "n-0208",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame",
-      "nodeId": "n-0208",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
-      "nodeId": "n-0094",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error",
-      "nodeId": "n-0120",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error",
-      "nodeId": "n-0120",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/EffErrorIcon",
-      "nodeId": "n-0123",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0121",
-      "attribute": "material._DisTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0121",
-      "attribute": "material._DisTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0121",
-      "attribute": "material._DisTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0121",
-      "attribute": "material._DisTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0122",
-      "attribute": "material._MaskTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0122",
-      "attribute": "material._MaskTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0122",
-      "attribute": "material._MaskTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0122",
-      "attribute": "material._MaskTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
-      "nodeId": "n-0103",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
-      "nodeId": "n-0103",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
-      "nodeId": "n-0103",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame",
-      "nodeId": "n-0103",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error",
-      "nodeId": "n-0155",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error",
-      "nodeId": "n-0155",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/EffErrorIcon",
-      "nodeId": "n-0158",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0156",
-      "attribute": "material._DisTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0156",
-      "attribute": "material._DisTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0156",
-      "attribute": "material._DisTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0156",
-      "attribute": "material._DisTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0157",
-      "attribute": "material._MaskTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0157",
-      "attribute": "material._MaskTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0157",
-      "attribute": "material._MaskTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0157",
-      "attribute": "material._MaskTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
-      "nodeId": "n-0140",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
-      "nodeId": "n-0140",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
-      "nodeId": "n-0140",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame",
-      "nodeId": "n-0140",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
-      "nodeId": "n-0059",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error",
-      "nodeId": "n-0083",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error",
-      "nodeId": "n-0083",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/EffErrorIcon",
-      "nodeId": "n-0086",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0084",
-      "attribute": "material._DisTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0084",
-      "attribute": "material._DisTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0084",
-      "attribute": "material._DisTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0084",
-      "attribute": "material._DisTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0085",
-      "attribute": "material._MaskTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0085",
-      "attribute": "material._MaskTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0085",
-      "attribute": "material._MaskTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0085",
-      "attribute": "material._MaskTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
-      "nodeId": "n-0068",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
-      "nodeId": "n-0068",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
-      "nodeId": "n-0068",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame",
-      "nodeId": "n-0068",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
-      "nodeId": "n-0166",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error",
-      "nodeId": "n-0188",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error",
-      "nodeId": "n-0188",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/EffErrorIcon",
-      "nodeId": "n-0191",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0189",
-      "attribute": "material._DisTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0189",
-      "attribute": "material._DisTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0189",
-      "attribute": "material._DisTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch",
-      "nodeId": "n-0189",
-      "attribute": "material._DisTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0190",
-      "attribute": "material._MaskTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0190",
-      "attribute": "material._MaskTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0190",
-      "attribute": "material._MaskTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0190",
-      "attribute": "material._MaskTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
-      "nodeId": "n-0175",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
-      "nodeId": "n-0175",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
-      "nodeId": "n-0175",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame",
-      "nodeId": "n-0175",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/GoToPanel",
-      "nodeId": "n-0288",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3",
-      "nodeId": "n-0215",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3",
-      "nodeId": "n-0215",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3",
-      "nodeId": "n-0215",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1",
-      "nodeId": "n-0213",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1",
-      "nodeId": "n-0213",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1",
-      "nodeId": "n-0213",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2",
-      "nodeId": "n-0214",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2",
-      "nodeId": "n-0214",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2",
-      "nodeId": "n-0214",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4",
-      "nodeId": "n-0216",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4",
-      "nodeId": "n-0216",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4",
-      "nodeId": "n-0216",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2",
-      "nodeId": "n-0181",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2",
-      "nodeId": "n-0181",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2",
-      "nodeId": "n-0181",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1",
-      "nodeId": "n-0180",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1",
-      "nodeId": "n-0180",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1",
-      "nodeId": "n-0180",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2",
-      "nodeId": "n-0147",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2",
-      "nodeId": "n-0147",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2",
-      "nodeId": "n-0147",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1",
-      "nodeId": "n-0145",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1",
-      "nodeId": "n-0145",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1",
-      "nodeId": "n-0145",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4",
-      "nodeId": "n-0146",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4",
-      "nodeId": "n-0146",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4",
-      "nodeId": "n-0146",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3",
-      "nodeId": "n-0148",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3",
-      "nodeId": "n-0148",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3",
-      "nodeId": "n-0148",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6",
-      "nodeId": "n-0110",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6",
-      "nodeId": "n-0110",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6",
-      "nodeId": "n-0110",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4",
-      "nodeId": "n-0109",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4",
-      "nodeId": "n-0109",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4",
-      "nodeId": "n-0109",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2",
-      "nodeId": "n-0112",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2",
-      "nodeId": "n-0112",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2",
-      "nodeId": "n-0112",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3",
-      "nodeId": "n-0113",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3",
-      "nodeId": "n-0113",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3",
-      "nodeId": "n-0113",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5",
-      "nodeId": "n-0108",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5",
-      "nodeId": "n-0108",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5",
-      "nodeId": "n-0108",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7",
-      "nodeId": "n-0111",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7",
-      "nodeId": "n-0111",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7",
-      "nodeId": "n-0111",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3",
-      "nodeId": "n-0076",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3",
-      "nodeId": "n-0076",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3",
-      "nodeId": "n-0076",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1",
-      "nodeId": "n-0074",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1",
-      "nodeId": "n-0074",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1",
-      "nodeId": "n-0074",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2",
-      "nodeId": "n-0075",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2",
-      "nodeId": "n-0075",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2",
-      "nodeId": "n-0075",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1",
-      "nodeId": "n-0036",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1",
-      "nodeId": "n-0036",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1",
-      "nodeId": "n-0036",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2",
-      "nodeId": "n-0037",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2",
-      "nodeId": "n-0037",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2",
-      "nodeId": "n-0037",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6",
-      "nodeId": "n-0041",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6",
-      "nodeId": "n-0041",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6",
-      "nodeId": "n-0041",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4",
-      "nodeId": "n-0039",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4",
-      "nodeId": "n-0039",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4",
-      "nodeId": "n-0039",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3",
-      "nodeId": "n-0038",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3",
-      "nodeId": "n-0038",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3",
-      "nodeId": "n-0038",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5",
-      "nodeId": "n-0040",
-      "attribute": "m_Color.r",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5",
-      "nodeId": "n-0040",
-      "attribute": "m_Color.g",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5",
-      "nodeId": "n-0040",
-      "attribute": "m_Color.b",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/ErrorBg",
-      "nodeId": "n-0347",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/ErrorBg",
-      "nodeId": "n-0005",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/ErrorBg",
-      "nodeId": "n-0005",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/ErrorBg/EffErrorOpen",
-      "nodeId": "n-0007",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0050",
-      "attribute": "material._MaskTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0050",
-      "attribute": "material._MaskTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0050",
-      "attribute": "material._MaskTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline",
-      "nodeId": "n-0050",
-      "attribute": "material._MaskTex_ST.w",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/ErrorBg/Scanline",
-      "nodeId": "n-0016",
-      "attribute": "material._MaskTex_ST.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/ErrorBg/Scanline",
-      "nodeId": "n-0016",
-      "attribute": "material._MaskTex_ST.y",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/ErrorBg/Scanline",
-      "nodeId": "n-0016",
-      "attribute": "material._MaskTex_ST.z",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/ErrorBg/Scanline",
-      "nodeId": "n-0016",
-      "attribute": "material._MaskTex_ST.w",
-      "how": "absolute"
-     }
+    "Root/PanelContent/MainBookPanel/PagePanel/AbovePage": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3"
     ],
-    "unresolved": [
-     "(root)"
-    ]
-   },
-   {
-    "name": "TarotBookRealMainPage_FadeIn_FirstTime",
-    "duration": 4.25,
-    "loop": false,
-    "curves": 39,
-    "resolved": 38,
-    "targets": [
-     {
-      "path": "Bg/EffOpen",
-      "nodeId": "n-0361",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
-      "nodeId": "n-0337",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0442",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root",
-      "nodeId": "n-0004",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/Bg",
-      "nodeId": "n-0019",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
-      "nodeId": "n-0022",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
-      "nodeId": "n-0199",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
-      "nodeId": "n-0094",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
-      "nodeId": "n-0059",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
-      "nodeId": "n-0166",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg",
-      "nodeId": "n-0331",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg",
-      "nodeId": "n-0332",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/BottomBar",
-      "nodeId": "n-0355",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel",
-      "nodeId": "n-0018",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/GoToPanel",
-      "nodeId": "n-0288",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     }
+    "Root/PanelContent/MainBookPanel/PagePanel/BookPage": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": [
-     "(root)"
-    ]
-   },
-   {
-    "name": "TarotBookRealMainPage_FadeIn_Switch",
-    "duration": 2.25,
-    "loop": false,
-    "curves": 42,
-    "resolved": 41,
-    "targets": [
-     {
-      "path": "Root",
-      "nodeId": "n-0004",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0442",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/Bg",
-      "nodeId": "n-0019",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
-      "nodeId": "n-0022",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
-      "nodeId": "n-0059",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
-      "nodeId": "n-0166",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
-      "nodeId": "n-0094",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
-      "nodeId": "n-0199",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/EffOpen",
-      "nodeId": "n-0361",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
-      "nodeId": "n-0337",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg",
-      "nodeId": "n-0332",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/BottomBar",
-      "nodeId": "n-0355",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg",
-      "nodeId": "n-0331",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel",
-      "nodeId": "n-0018",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/GoToPanel",
-      "nodeId": "n-0288",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/NewMailHint",
-      "nodeId": "n-0248",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/Content",
-      "nodeId": "n-0367",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/EffLoop",
-      "nodeId": "n-0260",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     }
+    "Root/PanelContent/MainBookPanel/PagePanel/BookShadow": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3"
     ],
-    "unresolved": [
-     "(root)"
-    ]
-   },
-   {
-    "name": "TarotBookRealMainPage_FadeOut",
-    "duration": 1,
-    "loop": false,
-    "curves": 39,
-    "resolved": 38,
-    "targets": [
-     {
-      "path": "Root",
-      "nodeId": "n-0004",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel",
-      "nodeId": "n-0018",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0442",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/Bg",
-      "nodeId": "n-0019",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook",
-      "nodeId": "n-0022",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff",
-      "nodeId": "n-0043",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0045",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0044",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail",
-      "nodeId": "n-0199",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff",
-      "nodeId": "n-0218",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0220",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0219",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem",
-      "nodeId": "n-0094",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff",
-      "nodeId": "n-0115",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0117",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0116",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff",
-      "nodeId": "n-0150",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0152",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0151",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar",
-      "nodeId": "n-0059",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff",
-      "nodeId": "n-0078",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0080",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0079",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki",
-      "nodeId": "n-0166",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff",
-      "nodeId": "n-0183",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint",
-      "nodeId": "n-0185",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco",
-      "nodeId": "n-0184",
-      "attribute": "m_Color.a",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg",
-      "nodeId": "n-0332",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/BottomBar",
-      "nodeId": "n-0355",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg",
-      "nodeId": "n-0331",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/EffOpen",
-      "nodeId": "n-0361",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
-      "nodeId": "n-0337",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/GoToPanel",
-      "nodeId": "n-0288",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     }
+    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": [
-     "(root)"
-    ]
-   },
-   {
-    "name": "TarotBookRealMainPage_FadeOutAll",
-    "duration": 1,
-    "loop": false,
-    "curves": 15,
-    "resolved": 14,
-    "targets": [
-     {
-      "path": "Bg",
-      "nodeId": "n-0331",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/EffOpen",
-      "nodeId": "n-0361",
-      "attribute": "m_IsActive",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg",
-      "nodeId": "n-0332",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/BottomBar",
-      "nodeId": "n-0355",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Bg/ScreenBg/RevertMask/BgRoot/EffLoop",
-      "nodeId": "n-0337",
-      "attribute": "_TargetAlpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/BtnClose",
-      "nodeId": "n-0442",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0449",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/RewardPanel",
-      "nodeId": "n-0400",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     },
-     {
-      "path": "Root",
-      "nodeId": "n-0004",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel",
-      "nodeId": "n-0018",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/DesktopPanel/Bg",
-      "nodeId": "n-0019",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Root/PanelContent/GoToPanel",
-      "nodeId": "n-0288",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     }
+    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ],
-    "unresolved": [
-     "(root)"
+    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge": [
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
     ]
    }
-  ]
- },
- "entrance": {
-  "nodes": 342,
-  "clips": []
- },
- "mail": {
-  "nodes": 118,
-  "clips": []
- },
- "reward": {
-  "nodes": 336,
-  "clips": []
- },
- "star": {
-  "nodes": 147,
-  "clips": [
-   {
-    "name": "TarotBookStarPanelPage_FadeIn",
-    "duration": 4.45,
-    "loop": false,
-    "curves": 19,
-    "resolved": 3,
-    "targets": [
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0139",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0131",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     }
+  },
+  "bookletPage": {
+   "clips": [
+    "TBBookletCatalogContent_FadeIn",
+    "TBBookletCatalogContent_FadeOut",
+    "TarotBookBookletBtn_FadeIn",
+    "TarotBookBookletTopBtn_FadeIn"
+   ],
+   "paths": {}
+  },
+  "catalog": {
+   "clips": [
+    "TarotBookBottomGoToHintFadeIn",
+    "TarotBookRealMainFunctionDownloadHint",
+    "TarotBookRealMainFunctionSetupHint",
+    "TarotBookRealMainPageIcon_Loop1",
+    "TarotBookRealMainPageIcon_Loop3",
+    "TarotBookRealMainPageIcon_Loop4",
+    "TarotBookRealMainPageIcon_Loop5",
+    "TarotBookRealMainPageIcon_Loop6",
+    "TarotBookRealMainPage_FadeIn",
+    "TarotBookRealMainPage_FadeIn3",
+    "TarotBookRealMainPage_FadeIn_Error",
+    "TarotBookRealMainPage_FadeIn_FirstTime",
+    "TarotBookRealMainPage_FadeIn_Switch",
+    "TarotBookRealMainPage_FadeOut",
+    "TarotBookRealMainPage_FadeOutAll"
+   ],
+   "paths": {
+    "Bg/EffOpen": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
     ],
-    "unresolved": [
-     "Root/CenterPanel/Content/StarContent",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel6/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel4/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel10/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel9/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel3/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel5/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel11/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel8/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel1/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel2/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel12/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel7/Progress",
-     "Root/CenterPanel/Content/StarContentEff/ParticleOpen",
-     "Root/Page"
-    ]
-   },
-   {
-    "name": "TarotBookStarPanelPage_FadeOut",
-    "duration": 1,
-    "loop": false,
-    "curves": 18,
-    "resolved": 3,
-    "targets": [
-     {
-      "path": "Outside/BtnBack",
-      "nodeId": "n-0139",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0131",
-      "attribute": "m_Alpha",
-      "how": "absolute"
-     },
-     {
-      "path": "Outside/PageInfo",
-      "nodeId": "n-0131",
-      "attribute": "m_AnchoredPosition.x",
-      "how": "absolute"
-     }
+    "Bg/ScreenBg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
     ],
-    "unresolved": [
-     "Root/CenterPanel/Content/StarContent",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel1/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel10/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel11/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel12/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel2/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel3/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel4/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel5/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel6/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel7/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel8/Progress",
-     "Root/CenterPanel/Content/StarContent/StoryStarPanel9/Progress",
-     "Root/CenterPanel/Content/StarContentEff/ParticleOpen"
+    "Bg/ScreenBg/BottomBar": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "Bg/ScreenBg/RevertMask/BgRoot/EffLoop": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "Bg/ScreenBg/RevertMask/ErrorBg": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "ExtraContent/DownloadHint": [
+     "TarotBookRealMainFunctionDownloadHint",
+     "TarotBookRealMainFunctionSetupHint"
+    ],
+    "ExtraContent/DownloadHint/Mask/Arrow": [
+     "TarotBookRealMainFunctionSetupHint"
+    ],
+    "ExtraContent/DownloadHint/Mask/Arrow/Image": [
+     "TarotBookRealMainFunctionDownloadHint"
+    ],
+    "ExtraContent/ProgressHint": [
+     "TarotBookRealMainFunctionDownloadHint",
+     "TarotBookRealMainFunctionSetupHint"
+    ],
+    "ExtraContent/WaitIcon": [
+     "TarotBookRealMainFunctionDownloadHint",
+     "TarotBookRealMainFunctionSetupHint"
+    ],
+    "HintPanel/Bg": [
+     "TarotBookBottomGoToHintFadeIn"
+    ],
+    "HintPanel/BtnPanel": [
+     "TarotBookBottomGoToHintFadeIn"
+    ],
+    "HintPanel/MultiBg": [
+     "TarotBookBottomGoToHintFadeIn"
+    ],
+    "HintPanel/TextPanel/HintText": [
+     "TarotBookBottomGoToHintFadeIn"
+    ],
+    "Icon1/Icon4": [
+     "TarotBookRealMainPageIcon_Loop4"
+    ],
+    "Icon2/Icon3": [
+     "TarotBookRealMainPageIcon_Loop4"
+    ],
+    "Icon5/Icon4": [
+     "TarotBookRealMainPageIcon_Loop3"
+    ],
+    "Icon5/Icon6": [
+     "TarotBookRealMainPageIcon_Loop3"
+    ],
+    "Icon7/Icon2": [
+     "TarotBookRealMainPageIcon_Loop3"
+    ],
+    "Icon7/Icon3": [
+     "TarotBookRealMainPageIcon_Loop3"
+    ],
+    "IconPanel/FrameGlow": [
+     "TarotBookRealMainFunctionSetupHint"
+    ],
+    "Outside/BtnClose": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "Outside/Content": [
+     "TarotBookRealMainPage_FadeIn_Switch"
+    ],
+    "Outside/PageInfo": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "Outside/RewardPanel": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "Root/ErrorBg": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/ErrorBg/EffErrorOpen": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/ErrorBg/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "Root/PanelContent/DesktopPanel/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "Root/PanelContent/DesktopPanel/NewMailHint": [
+     "TarotBookRealMainPage_FadeIn_Switch"
+    ],
+    "Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/EffLoop": [
+     "TarotBookRealMainPage_FadeIn_Switch"
+    ],
+    "Root/PanelContent/GoToPanel": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
     ]
    }
-  ]
+  },
+  "entrance": {
+   "clips": [],
+   "paths": {}
+  },
+  "mail": {
+   "clips": [
+    "TarotBookMailHintFadeIn",
+    "TarotBookMailHintLoop"
+   ],
+   "paths": {}
+  },
+  "reward": {
+   "clips": [
+    "TarotBookSignLongPressNew"
+   ],
+   "paths": {}
+  },
+  "star": {
+   "clips": [
+    "TarotBookStarPanelPage_FadeIn",
+    "TarotBookStarPanelPage_FadeOut",
+    "TarotBookStoryStarShow"
+   ],
+   "paths": {}
+  },
+  "talk": {
+   "clips": [],
+   "paths": {}
+  },
+  "wikiDialog": {
+   "clips": [],
+   "paths": {}
+  },
+  "wikiError": {
+   "clips": [],
+   "paths": {}
+  }
  },
- "talk": {
-  "nodes": 271,
-  "clips": []
- },
- "wikiDialog": {
-  "nodes": 246,
-  "clips": []
- },
- "wikiError": {
-  "nodes": 246,
-  "clips": []
+ "clips": {
+  "Disabled": {
+   "verdict": "unbound",
+   "reason": "no non-root curve paths"
+  },
+  "Highlighted": {
+   "verdict": "unbound",
+   "reason": "no non-root curve paths"
+  },
+  "Normal": {
+   "verdict": "unbound",
+   "reason": "no non-root curve paths"
+  },
+  "Pressed": {
+   "verdict": "unbound",
+   "reason": "no non-root curve paths"
+  },
+  "Selected": {
+   "verdict": "unbound",
+   "reason": "no non-root curve paths"
+  },
+  "TBBookletCatalogContent_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.333
+  },
+  "TBBookletCatalogContent_FadeOut": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.333
+  },
+  "TBBookletCoverPageContent_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletCover",
+   "coverage": 0.333
+  },
+  "TBBookletCoverPageContent_FadeOut": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletCover",
+   "coverage": 0.333
+  },
+  "TarotBookBookletBtn_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": null,
+   "reason": "root-only curve paths"
+  },
+  "TarotBookBookletPageRefresh_FadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletCover",
+   "coverage": 1.0,
+   "paths": 4,
+   "duration": 1,
+   "loop": false
+  },
+  "TarotBookBookletPageRefresh_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletCover",
+   "coverage": 1.0,
+   "paths": 4,
+   "duration": 1,
+   "loop": false
+  },
+  "TarotBookBookletPage_FadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletCover",
+   "coverage": 1.0,
+   "paths": 19,
+   "duration": 3.5,
+   "loop": false
+  },
+  "TarotBookBookletPage_FadeIn3": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletCover",
+   "coverage": 1.0,
+   "paths": 19,
+   "duration": 3.8,
+   "loop": false
+  },
+  "TarotBookBookletPage_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletCover",
+   "coverage": 1.0,
+   "paths": 17,
+   "duration": 1,
+   "loop": false
+  },
+  "TarotBookBookletTopBtn_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": null,
+   "reason": "root-only curve paths"
+  },
+  "TarotBookBottomGoToHintFadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 4,
+   "duration": 1,
+   "loop": false
+  },
+  "TarotBookMailHintFadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "mail",
+   "coverage": 1.0,
+   "reason": "coverage 1.00 (1/1)"
+  },
+  "TarotBookMailHintLoop": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "mail",
+   "coverage": null,
+   "reason": "root-only curve paths"
+  },
+  "TarotBookRealMainFunctionDownloadHint": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 4,
+   "duration": 2,
+   "loop": false
+  },
+  "TarotBookRealMainFunctionSetupHint": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 5,
+   "duration": 2.666667,
+   "loop": false
+  },
+  "TarotBookRealMainPageIcon_Loop1": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": null,
+   "reason": "root-only curve paths"
+  },
+  "TarotBookRealMainPageIcon_Loop3": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 4,
+   "duration": 4,
+   "loop": false
+  },
+  "TarotBookRealMainPageIcon_Loop4": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 2,
+   "duration": 8,
+   "loop": false
+  },
+  "TarotBookRealMainPageIcon_Loop5": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": null,
+   "reason": "root-only curve paths"
+  },
+  "TarotBookRealMainPageIcon_Loop6": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookRealMainPage_FadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 34,
+   "duration": 1.75,
+   "loop": false
+  },
+  "TarotBookRealMainPage_FadeIn3": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 34,
+   "duration": 1.75,
+   "loop": false
+  },
+  "TarotBookRealMainPage_FadeIn_Error": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 93,
+   "duration": 13,
+   "loop": false
+  },
+  "TarotBookRealMainPage_FadeIn_FirstTime": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 34,
+   "duration": 4.25,
+   "loop": false
+  },
+  "TarotBookRealMainPage_FadeIn_Switch": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 37,
+   "duration": 2.25,
+   "loop": false
+  },
+  "TarotBookRealMainPage_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 34,
+   "duration": 1,
+   "loop": false
+  },
+  "TarotBookRealMainPage_FadeOutAll": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0,
+   "paths": 10,
+   "duration": 1,
+   "loop": false
+  },
+  "TarotBookSignLongPressNew": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "reward",
+   "coverage": null,
+   "reason": "root-only curve paths"
+  },
+  "TarotBookStarPanelPage_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "star",
+   "coverage": 0.118
+  },
+  "TarotBookStarPanelPage_FadeOut": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "star",
+   "coverage": 0.125
+  },
+  "TarotBookStoryStarShow": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "star",
+   "coverage": null,
+   "reason": "root-only curve paths"
+  }
  }
 }
