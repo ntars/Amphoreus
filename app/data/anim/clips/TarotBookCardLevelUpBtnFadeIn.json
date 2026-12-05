@@ -12,11 +12,15 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     },
     {
      "t": 1.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   }

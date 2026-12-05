@@ -86,7 +86,9 @@ def read_curve_floats(data: bytes, pos: int, dims: int) -> tuple[dict, int]:
     if not 0 <= count <= 4096:
         raise ValueError(f"关键帧数量异常 {count} @0x{pos - 4:x}")
     keys = []
-    stride = 4 + 4 * dims * 3  # time + value(dims) + inSlope(dims) + outSlope(dims)
+    # time + value(dims) + inSlope(dims) + outSlope(dims)（Vector3/Quaternion 曲线的 stride 仍未定死，
+    # 见 STATUS.md「已知限制」；解析结果会被下方 sanity 校验拦下，不产出脏数据）
+    stride = 4 + 4 * dims * 3
     for _ in range(count):
         time, = struct.unpack_from("<f", data, pos)
         base = pos + 4
@@ -150,6 +152,10 @@ def parse_clip(data: bytes, start: int) -> dict:
     pos += 12
     extent = struct.unpack_from("<3f", data, pos)
     pos += 12
+    if not (0 < sample_rate <= 300):
+        raise ValueError(f"{name}: m_SampleRate 异常 {sample_rate}")
+    if not 0 <= wrap_mode <= 16:
+        raise ValueError(f"{name}: m_WrapMode 异常 {wrap_mode}")
     result["sampleRate"] = round(sample_rate, 6)
     result["wrapMode"] = wrap_mode
     result["bounds"] = {"center": [round(x, 6) for x in center],

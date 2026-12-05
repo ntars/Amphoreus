@@ -5,10 +5,10 @@
 
 import 'dart:convert';
 
-import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 
 import 'clip.dart';
+import '../dev/log.dart';
 
 /// 动画播放状态。
 enum PlayState { stopped, playing, paused }
@@ -91,7 +91,7 @@ class AnimationPlayer {
       if (clip != null) result[name] = clip;
     }
 
-    debugPrint('[AMPHOREUS] 成功加载 ${result.length} 个 clip');
+    appLog('[AMPHOREUS] 成功加载 ${result.length} 个 clip');
     return result;
   }
 
@@ -108,10 +108,10 @@ class AnimationPlayer {
           if (e is Map<String, dynamic> && e['name'] is String) e['name'] as String,
       ];
       if (names.isNotEmpty) return names;
-      debugPrint('[AMPHOREUS] clip 索引为空');
+      appLog('[AMPHOREUS] clip 索引为空');
       return const <String>[];
     } catch (e) {
-      debugPrint('[AMPHOREUS] 资源束无 clip 索引（pubspec 未声明 app/data/anim/clips/）：$e');
+      appLog('[AMPHOREUS] 资源束无 clip 索引（pubspec 未声明 app/data/anim/clips/）：$e');
       return const <String>[];
     }
   }
@@ -122,7 +122,7 @@ class AnimationPlayer {
     try {
       raw = await rootBundle.loadString('$_clipDir/$name.json');
     } catch (e) {
-      debugPrint('[AMPHOREUS] clip 缺失：$name — $e');
+      appLog('[AMPHOREUS] clip 缺失：$name — $e');
       return null;
     }
     try {
@@ -130,7 +130,7 @@ class AnimationPlayer {
           (JsonDecoder().convert(raw) as Map).cast<String, dynamic>();
       return AnimClip.fromJson(json);
     } catch (e) {
-      debugPrint('[AMPHOREUS] Clip 解析失败：$name — $e');
+      appLog('[AMPHOREUS] Clip 解析失败：$name — $e');
       return null;
     }
   }
@@ -143,7 +143,7 @@ class AnimationPlayer {
           .map((dynamic e) => e as Map<String, dynamic>)
           .toList(growable: false) as Map<String, dynamic>;
     } catch (e) {
-      debugPrint('[AMPHOREUS] anim_clips.json 元数据加载失败：$e');
+      appLog('[AMPHOREUS] anim_clips.json 元数据加载失败：$e');
       return const <String, dynamic>{};
     }
   }
@@ -161,7 +161,7 @@ class AnimationPlayer {
   ClipInstance getOrCreate(String clipName) {
     final AnimClip? clip = clips[clipName];
     if (clip == null) {
-      debugPrint('[AMPHOREUS] Clip 不存在：$clipName');
+      appLog('[AMPHOREUS] Clip 不存在：$clipName');
       return ClipInstance(
         clip: const AnimClip(
           name: 'unknown',

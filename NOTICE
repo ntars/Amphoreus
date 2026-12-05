@@ -14,7 +14,7 @@ Copyright 2026 the Amphoreus contributors
    许可：**不属于上述任何许可**。版权归米哈游（miHoYo / HoYoverse）所有。
    本项目对这些素材不作任何权利主张，仅作研究、学习与非商业展示之用。
    **仓库不含游戏素材二进制**；素材由使用者从本机游戏客户端自行解包，
-   通过 tool/hsrext 生成到被 .gitignore 忽略的 paths（见 R-AMP-03）。
+   通过 tools/hsrext/ 与 tool/build_assets.dart 生成到被 .gitignore 忽略的 paths（见 R-AMP-03）。
 
 字体单独声明：
    assets/fonts/RPG_CN.ttf —— 版权归米哈游，**不属于 MIT**，也不属于 Apache-2.0。

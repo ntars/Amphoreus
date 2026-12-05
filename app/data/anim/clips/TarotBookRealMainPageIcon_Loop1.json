@@ -3,7 +3,7 @@
  "source": "TarotBookRealMainPageIcon_Loop1.anim",
  "duration": 3.266667,
  "sampleRate": 60,
- "loop": false,
+ "loop": true,
  "curves": [
   {
    "attribute": "m_AnchoredPosition.y",

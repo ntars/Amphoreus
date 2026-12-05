@@ -6,6 +6,7 @@ import 'dart:ui' as ui;
 import 'package:amphoreus/models/node.dart';
 import 'package:amphoreus/render/painter.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:flutter/services.dart' show FontLoader, rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
 /// 渲染探针：用真实状态数据 + 真实官方贴图，走真实 `NodePainter` 画一张 1920×1080，
@@ -19,27 +20,40 @@ import 'package:flutter_test/flutter_test.dart';
 /// 判据（防「门禁全绿、屏幕全黑 / 全是色块」）：
 ///   * 内容覆盖 ≥ 20%：塔罗书是满屏 UI，不可能只有几个色块；
 ///   * 唯一颜色 ≥ 512：真贴图有渐变与抗锯齿；纯色兜底只有几十种。
+Future<void> _loadOfficialFonts() async {
+  // `flutter_test` 的默认字体是 Ahem（所有字符都画成空心方块）。官方 UI 的
+  // `text.font == "RPG_CN"` 必须显式注册成字体族，否则整片中文渲染成 □□□——
+  // 这不是字符集问题，而是测试环境没有这个 family。
+  final FontLoader loader = FontLoader('RPG_CN');
+  loader.addFont(rootBundle.load('fonts/RPG_CN.ttf'));
+  await loader.load();
+}
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
-  const List<String> states = <String>['catalog', 'bookletPage', 'star', 'mail'];
+  // 全部状态都要有 probe 截图，否则 `render_official_ref.py --compare` 会静默
+  // `skip compare`，一半页面从来没被像素比对过。
+  const List<String> states = <String>[
+    'catalog', 'bookletPage', 'bookletCover', 'star', 'mail',
+    'entrance', 'reward', 'talk', 'wikiDialog', 'wikiError',
+  ];
   final Directory outDir = Directory('build/render_probe');
 
   for (final String state in states) {
     testWidgets('$state 用官方贴图渲染出满屏美术', (WidgetTester tester) async {
       await tester.runAsync(() async {
         outDir.createSync(recursive: true);
+        await _loadOfficialFonts();
 
         final Map<String, dynamic> json = jsonDecode(
             File('assets/data/states/$state.json').readAsStringSync()) as Map<String, dynamic>;
         final List<Node> nodes = <Node>[
           for (final dynamic e in (json['nodes'] as List<dynamic>))
             if (e is Map<String, dynamic>) Node.fromJson(e),
-        ]..sort((Node a, Node b) {
-            if (a.layer != b.layer) return a.layer.compareTo(b.layer);
-            if (a.depth != b.depth) return a.depth.compareTo(b.depth);
-            return a.order.compareTo(b.order);
-          });
+        ]..sort((Node a, Node b) => a.order.compareTo(b.order));
+        // 与运行时一致：只按官方 DFS 遍历序，`layer`/`depth` 不参与绘制顺序
+        // （见 `lib/stage/stage.dart` 里同一处排序的注释）。
 
         final Map<String, ui.Image> images = <String, ui.Image>{};
         final Set<String> files = <String>{
@@ -47,7 +61,14 @@ void main() {
             if (n.img != null && n.img!.file.isNotEmpty) n.img!.file,
         };
         for (final String file in files) {
-          final ByteData data = await File('sprites/$file').readAsBytes().then(ByteData.sublistView);
+          // `img.file` 是运行时资源路径（`sprites/xxx.png`），而物理目录
+          // 也是 `sprites/`，所以先剥前缀再拼，避免 `sprites/sprites/xxx.png`。
+          // 原来只写 `File('sprites/$file')`：`assets/data/states/` 重新生成后
+          // 9 条渲染探针全挂在这里（`PathNotFoundException`）。
+          final String rel =
+              file.startsWith('sprites/') ? file.substring(8) : file;
+          final File src = File('sprites/$rel');
+          final ByteData data = await src.readAsBytes().then(ByteData.sublistView);
           final ui.Codec codec = await ui.instantiateImageCodec(data.buffer.asUint8List());
           images[file] = (await codec.getNextFrame()).image;
         }
@@ -88,7 +109,12 @@ void main() {
             'coverage=${(coverage * 100).toStringAsFixed(1)}% colors=${colors.length} '
             'png=${outDir.path}/$state.png');
 
-        expect(coverage, greaterThan(0.20),
+        // `entrance` 是入场动画的起始姿态：342 个节点里 144 个未激活、其余多数 alpha
+        // 还在 0，静态第一帧本来就几乎全空（实测 4.8%）。它在这里的作用是给
+        // `tool/render_official_ref.py` 提供一张实渲染做逐像素对照（一致性 98.97%），
+        // 不适合套「满屏美术」的判据。
+        final double minCoverage = state == 'entrance' ? 0.03 : 0.20;
+        expect(coverage, greaterThan(minCoverage),
             reason: '$state 只有 ${(coverage * 100).toStringAsFixed(1)}% 面积有内容');
         expect(colors.length, greaterThanOrEqualTo(512),
             reason: '$state 只有 ${colors.length} 种颜色，像色块兜底而不是官方贴图');

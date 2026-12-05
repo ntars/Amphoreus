@@ -6,7 +6,7 @@
 import 'dart:convert';
 import 'package:flutter/services.dart';
 
-import 'package:flutter/foundation.dart';
+import '../dev/log.dart';
 
 class SpineSkeleton {
   final String key; // PathID 作为唯一标识
@@ -86,7 +86,7 @@ class SpineLoader {
       final String raw = await rootBundle.loadString(_spineDataPath);
       return (JsonDecoder().convert(raw) as Map).cast<String, dynamic>();
     } catch (e) {
-      debugPrint('[AMPHOREUS] Spine 数据缺失（跳过骨骼动画加载）：$_spineDataPath — $e');
+      appLog('[AMPHOREUS] Spine 数据缺失（跳过骨骼动画加载）：$_spineDataPath — $e');
       return null;
     }
   }
@@ -103,10 +103,10 @@ class SpineLoader {
       final Map<String, dynamic> skeletonJson = skeletons[key] as Map<String, dynamic>;
       result[key] = SpineSkeleton.fromJson(skeletonJson, key);
 
-      debugPrint('[AMPHOREUS] 加载骨骼: $key (version=${skeletonJson['version']}, animations=${result[key]!.animations})');
+      appLog('[AMPHOREUS] 加载骨骼: $key (version=${skeletonJson['version']}, animations=${result[key]!.animations})');
     }
 
-    debugPrint('[AMPHOREUS] 成功加载 ${result.length} 个骨骼');
+    appLog('[AMPHOREUS] 成功加载 ${result.length} 个骨骼');
     return result;
   }
 

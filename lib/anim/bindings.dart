@@ -13,6 +13,7 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import '../dev/log.dart';
 
 /// 绑定表：状态 → clip 名单 / 曲线路径 → clip 名单。
 @immutable
@@ -50,7 +51,7 @@ class AnimBindings {
       final String raw = await rootBundle.loadString(assetKey);
       return fromJson((jsonDecode(raw) as Map).cast<String, dynamic>());
     } catch (e) {
-      debugPrint('[AMPHOREUS] bindings 加载失败：$e');
+      appLog('[AMPHOREUS] bindings 加载失败：$e');
       return empty;
     }
   }

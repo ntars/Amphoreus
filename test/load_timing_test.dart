@@ -48,7 +48,10 @@ void main() {
       sw.reset();
 
       for (final String f in files) {
-        final ByteData d = await rootBundle.load('sprites/$f');
+        // `img.file` 可能已带 `sprites/` 前缀，直接拼会变成
+        // `sprites/sprites/xxx.png` 而加载失败（与运行时同样的坑）。
+        final ByteData d =
+            await rootBundle.load(f.startsWith('sprites/') ? f : 'sprites/$f');
         final ui.Codec c = await ui.instantiateImageCodec(d.buffer.asUint8List());
         await c.getNextFrame();
       }

@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "states": [
     "entrance",
     "catalog",
@@ -17,13 +17,15 @@
       "from": "entrance",
       "event": "click:book",
       "to": "catalog",
-      "reachable": true
+      "reachable": true,
+      "source": "TarotBookMainEntrancePage 的 BtnEntrance1"
     },
     {
       "from": "catalog",
       "event": "click:item",
       "to": "bookletCover",
-      "reachable": true
+      "reachable": true,
+      "source": "TarotBookRealMainPage 的图标列表项"
     },
     {
       "from": "catalog",
@@ -33,15 +35,45 @@
     },
     {
       "from": "catalog",
+      "event": "click:mail",
+      "to": "mail",
+      "reachable": true,
+      "source": "BtnMail"
+    },
+    {
+      "from": "catalog",
       "event": "click:star",
       "to": "star",
-      "reachable": true
+      "reachable": true,
+      "source": "BtnStar"
+    },
+    {
+      "from": "catalog",
+      "event": "click:reward",
+      "to": "reward",
+      "reachable": true,
+      "source": "BtnReward / BtnQuest"
+    },
+    {
+      "from": "catalog",
+      "event": "click:term",
+      "to": "wikiDialog",
+      "reachable": true,
+      "source": "Lua binder: TarotBookNewMainPageBinder maps BtnWiki -> btn_wiki -> _on_btn_wiki_click -> Ui.TarotBook.Wiki.TarotBookWikiDialog"
+    },
+    {
+      "from": "catalog",
+      "event": "click:mimi",
+      "to": "talk",
+      "reachable": true,
+      "source": "Lua binder: FunctionList/BtnMem -> btn_mem -> _on_btn_mem_click -> MimiButton:GetDefaultInteraction / TryPlayInteraction -> UI/TarotBook/TarotBookMimiTalkPage.prefab"
     },
     {
       "from": "bookletCover",
-      "event": "click:page",
+      "event": "click:cover",
       "to": "bookletPage",
-      "reachable": true
+      "reachable": true,
+      "source": "BtnEmptyNext + PagePanel/BookPage/BookPro/PageN/Frame/Bg (hit:true)"
     },
     {
       "from": "bookletCover",
@@ -51,92 +83,80 @@
     },
     {
       "from": "bookletPage",
-      "event": "click:cover",
+      "event": "click:term",
+      "to": "wikiDialog",
+      "reachable": false,
+      "source": "手册 13.1 声明；prefab 里无 Wiki 按钮节点，入口由运行时 Lua 驱动",
+      "declaredButUnreachable": true
+    },
+    {
+      "from": "bookletPage",
+      "event": "click:mimi",
+      "to": "talk",
+      "reachable": false,
+      "source": "手册 13.1 声明；prefab 里无 Mimi 按钮节点，入口由运行时 Lua 驱动",
+      "declaredButUnreachable": true
+    },
+    {
+      "from": "bookletPage",
+      "event": "esc",
       "to": "bookletCover",
       "reachable": true
     },
     {
-      "from": "bookletPage",
+      "from": "wikiDialog",
+      "event": "error",
+      "to": "wikiError",
+      "reachable": true,
+      "source": "TarotBookWikiDialog 的 Error 子树"
+    },
+    {
+      "from": "wikiDialog",
+      "event": "talk",
+      "to": "talk",
+      "reachable": true
+    },
+    {
+      "from": "wikiDialog",
+      "event": "esc",
+      "to": "bookletPage",
+      "reachable": true
+    },
+    {
+      "from": "wikiError",
+      "event": "retry",
+      "to": "wikiDialog",
+      "reachable": true,
+      "source": "Retry / Close 按钮"
+    },
+    {
+      "from": "wikiError",
+      "event": "esc",
+      "to": "bookletPage",
+      "reachable": true
+    },
+    {
+      "from": "talk",
+      "event": "esc",
+      "to": "bookletPage",
+      "reachable": true
+    },
+    {
+      "from": "mail",
       "event": "esc",
       "to": "catalog",
       "reachable": true
     },
     {
       "from": "star",
-      "event": "click:back",
-      "to": "catalog",
-      "reachable": true
-    },
-    {
-      "from": "talk",
-      "event": "click:back",
-      "to": "catalog",
-      "reachable": true
-    },
-    {
-      "from": "wikiDialog",
-      "event": "click:back",
-      "to": "catalog",
-      "reachable": true
-    },
-    {
-      "from": "wikiError",
-      "event": "click:back",
-      "to": "catalog",
-      "reachable": true
-    },
-    {
-      "from": "mail",
-      "event": "click:back",
+      "event": "esc",
       "to": "catalog",
       "reachable": true
     },
     {
       "from": "reward",
-      "event": "click:back",
+      "event": "esc",
       "to": "catalog",
-      "reachable": true
-    },
-    {
-      "from": "catalog",
-      "event": "click:mail",
-      "to": "mail",
-      "reachable": true
-    },
-    {
-      "from": "catalog",
-      "event": "click:reward",
-      "to": "reward",
-      "reachable": true
-    },
-    {
-      "from": "catalog",
-      "event": "click:talk",
-      "to": "talk",
-      "reachable": true
-    },
-    {
-      "from": "catalog",
-      "event": "click:wiki",
-      "to": "wikiDialog",
-      "reachable": true
-    },
-    {
-      "from": "bookletPage",
-      "event": "click:star",
-      "to": "star",
-      "reachable": true
-    },
-    {
-      "from": "bookletPage",
-      "event": "click:wiki",
-      "to": "wikiDialog",
-      "reachable": true
-    },
-    {
-      "from": "bookletPage",
-      "event": "click:talk",
-      "to": "talk",
       "reachable": true
     }
   ]
