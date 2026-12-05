@@ -1,134 +1,188 @@
 {
  "schema": "amphoreus/anim-bindings@1",
  "generatedFrom": "app/data/anim/clips/*.json + assets/data/states/*.json",
- "totalClips": 37,
- "bound": 32,
+ "totalClips": 83,
+ "bound": 78,
  "unbound": 5,
- "ambiguous": 0,
- "measured": 17,
- "inferred": 15,
+ "ambiguous": 2,
+ "measured": 51,
+ "inferred": 27,
  "states": {
   "bookletCover": {
    "clips": [
     "TBBookletCoverPageContent_FadeIn",
     "TBBookletCoverPageContent_FadeOut",
-    "TarotBookBookletPageRefresh_FadeIn",
-    "TarotBookBookletPageRefresh_FadeOut",
-    "TarotBookBookletPage_FadeIn",
-    "TarotBookBookletPage_FadeIn3",
-    "TarotBookBookletPage_FadeOut"
+    "TarotBookSignDialog_Input_FadeIn",
+    "TarotBookSignDialog_Input_FadeOut"
    ],
    "paths": {
-    "MainBookPanel/BookTabPanel/LeftTabArea": [
-     "TarotBookBookletPageRefresh_FadeIn",
-     "TarotBookBookletPageRefresh_FadeOut"
+    "TarotBookBookletPage/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "MainBookPanel/BookTabPanel/RightTabArea": [
-     "TarotBookBookletPageRefresh_FadeIn",
-     "TarotBookBookletPageRefresh_FadeOut"
+    "TarotBookBookletPage/Bg/ScreenBg/BottomBar/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "MainBookPanel/Frame/BackItemDeco": [
-     "TarotBookBookletPageRefresh_FadeIn",
-     "TarotBookBookletPageRefresh_FadeOut"
+    "TarotBookBookletPage/Outside/BtnBack/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "MainBookPanel/Frame/BackItemDeco/Shadow": [
-     "TarotBookBookletPageRefresh_FadeIn",
-     "TarotBookBookletPageRefresh_FadeOut"
+    "TarotBookBookletPage/Outside/BtnClose/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "Outside/BtnBack": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "Outside/BtnClose": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "Outside/PageInfo": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "Root/PanelContent/FunctionPanel": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/FunctionPanel/Root": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/Frame/Mask/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/BookTabPanel": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/BtnPanel": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/Frame/Mask/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/Frame/BackItemDeco": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/AbovePage": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/BookPage": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/Frame/Mask/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/BookShadow": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge": [
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/Frame/Mask/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
     ],
-    "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow": [
-     "TarotBookBookletPage_FadeIn",
-     "TarotBookBookletPage_FadeIn3",
-     "TarotBookBookletPage_FadeOut"
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Focused/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Root/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Root/Frame/Disable/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnReset/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnReset/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnSkip/Root": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnSkip/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page3/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page4/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame/Bg": [
+     "TarotBookSignDialog_Input_FadeIn",
+     "TarotBookSignDialog_Input_FadeOut"
+    ],
+    "TarotBookBookletPage/UIFrame/Audio": [
+     "TBBookletCoverPageContent_FadeIn",
+     "TBBookletCoverPageContent_FadeOut"
     ]
    }
   },
@@ -137,13 +191,420 @@
     "TBBookletCatalogContent_FadeIn",
     "TBBookletCatalogContent_FadeOut",
     "TarotBookBookletBtn_FadeIn",
-    "TarotBookBookletTopBtn_FadeIn"
+    "TarotBookBookletPageRefresh_FadeIn",
+    "TarotBookBookletPageRefresh_FadeOut",
+    "TarotBookBookletPage_FadeIn",
+    "TarotBookBookletPage_FadeIn3",
+    "TarotBookBookletPage_FadeOut",
+    "TarotBookBookletTopBtn_FadeIn",
+    "TarotBookFinishText",
+    "TarotBookFinishText_FadeOut",
+    "TarotBookGuideActionAni",
+    "TarotBookGuideBtnTypeRect_FadeOut",
+    "TarotBookGuideBtnTypeRect_Loop",
+    "TarotBookTemplatePage1L_FadeIn",
+    "TarotBookTemplatePage1R_FadeIn",
+    "TarotBookTemplatePage2L_Disable",
+    "TarotBookTemplatePage2L_Enable",
+    "TarotBookTemplatePage2L_FadeIn",
+    "TarotBookTemplatePageEff_FadeIn",
+    "TarotBookTemplatePageImg_FadeIn",
+    "TarotBookTemplatePageImg_Hide",
+    "TarotBookTemplatePageImg_Show",
+    "TarotBookTemplatePageText_FadeIn",
+    "TarotBookTemplatePageText_Hide",
+    "TarotBookTemplatePageText_Show",
+    "TarotBookTimelineInfoItem_FadeIn",
+    "TarotBookVoiceLoop"
    ],
-   "paths": {}
+   "paths": {
+    "TarotBookBookletPage/Bg/ScreenBg/ScreenFrame/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Bg/ScreenBg/ScreenFrame02/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Outside/BtnBack": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Outside/BtnBack/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Outside/BtnClose": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Outside/BtnClose/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Outside/PageInfo": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Outside/PageInfo/TitleType/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut",
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnLeft/Root/TextPanel/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/ArrowPanel/BtnRight/Root/TextPanel/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/HintPanel/KeyMapHIntInfo/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/HintPanel/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/NextBtn/Root/TextPanel/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/FunctionPanel/Root/BtnPanel/PreBtn/Root/TextPanel/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut",
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/LeftTabArea": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut",
+     "TarotBookBookletTopBtn_FadeIn"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut",
+     "TarotBookBookletTopBtn_FadeIn"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BookTabPanel/RightTabArea/TBMainCataTab/StatePanel/TextPanel/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnAuto/Root/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnReset": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnReset/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/BtnPanel/BtnSkip/Root": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/Frame/BackItemDeco": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut",
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow": [
+     "TarotBookBookletPageRefresh_FadeIn",
+     "TarotBookBookletPageRefresh_FadeOut",
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/AbovePage": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page0/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page1/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page2/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page3/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page3/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page4/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page4/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page5/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page6/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Frame": [
+     "TarotBookTemplatePageImg_FadeIn",
+     "TarotBookTemplatePageImg_Hide",
+     "TarotBookTemplatePageImg_Show",
+     "TarotBookTemplatePageText_FadeIn",
+     "TarotBookTemplatePageText_Hide",
+     "TarotBookTemplatePageText_Show"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookPage/BookPro/Page7/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/BookShadow": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineL": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/DecoLineR": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/FinishText/Text": [
+     "TarotBookFinishText",
+     "TarotBookFinishText_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/SpinePge": [
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow": [
+     "TarotBookBookletPage_FadeIn",
+     "TarotBookBookletPage_FadeIn3",
+     "TarotBookBookletPage_FadeOut"
+    ],
+    "TarotBookBookletPage/UIFrame/Audio": [
+     "TBBookletCatalogContent_FadeIn",
+     "TBBookletCatalogContent_FadeOut"
+    ]
+   }
   },
   "catalog": {
    "clips": [
     "TarotBookBottomGoToHintFadeIn",
+    "TarotBookCardLevelUp0",
+    "TarotBookCardLevelUp0to1",
+    "TarotBookCardLevelUp1",
+    "TarotBookCardLevelUp1to2",
+    "TarotBookCardLevelUp2",
+    "TarotBookCardLevelUp2to3",
+    "TarotBookCardLevelUp3",
+    "TarotBookCardLevelUp3to4",
+    "TarotBookCardLevelUp4",
+    "TarotBookCardLevelUp4to5",
+    "TarotBookCardLevelUp5",
+    "TarotBookCardLevelUpBtnFadeIn",
+    "TarotBookCloseMainPage_FadeOut",
     "TarotBookRealMainFunctionDownloadHint",
     "TarotBookRealMainFunctionSetupHint",
     "TarotBookRealMainPageIcon_Loop1",
@@ -160,7 +621,7 @@
     "TarotBookRealMainPage_FadeOutAll"
    ],
    "paths": {
-    "Bg/EffOpen": [
+    "TarotBookRealMainPage/Bg": [
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -169,7 +630,7 @@
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Bg/ScreenBg": [
+    "TarotBookRealMainPage/Bg/EffOpen": [
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -178,7 +639,8 @@
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Bg/ScreenBg/BottomBar": [
+    "TarotBookRealMainPage/Bg/EffOpen/Root": [
+     "TarotBookCloseMainPage_FadeOut",
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -187,7 +649,7 @@
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Bg/ScreenBg/RevertMask/BgRoot/EffLoop": [
+    "TarotBookRealMainPage/Bg/ScreenBg": [
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -196,61 +658,431 @@
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Bg/ScreenBg/RevertMask/ErrorBg": [
+    "TarotBookRealMainPage/Bg/ScreenBg/BottomBar": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Bg/ScreenBg/BottomBar/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Bg/ScreenBg/RevertMask/BgRoot/EffLoop": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Bg/ScreenBg/RevertMask/ErrorBg": [
      "TarotBookRealMainPage_FadeIn_Error"
     ],
-    "ExtraContent/DownloadHint": [
+    "TarotBookRealMainPage/Outside/BtnClose": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/BtnClose/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/Content": [
+     "TarotBookRealMainPage_FadeIn_Switch"
+    ],
+    "TarotBookRealMainPage/Outside/Content/SwitchPanel/BtnSwitch/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/Content/SwitchPanel/BtnSwitch/Root/Frame/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/Content/SwitchPanel/BtnSwitch/Root/TextPanel/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/Content/SwitchPanel/BtnSwitch/Root/TextPanel/IconPanel/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/PageInfo": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/RewardPanel": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/RewardPanel/BtnReward/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/RewardPanel/BtnReward/Root/Received/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/RewardPanel/BtnReward/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/RewardPanel/BtnReward/TextPanel/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Outside/RewardPanel/BtnReward/TextPanel/Root/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/ErrorBg": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/ErrorBg/EffErrorOpen": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/ErrorBg/EffErrorOpen/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/ErrorBg/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/EffErrorIcon/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop5",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/DownloadHint": [
      "TarotBookRealMainFunctionDownloadHint",
      "TarotBookRealMainFunctionSetupHint"
     ],
-    "ExtraContent/DownloadHint/Mask/Arrow": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/DownloadHint/Mask/Arrow": [
      "TarotBookRealMainFunctionSetupHint"
     ],
-    "ExtraContent/DownloadHint/Mask/Arrow/Image": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/DownloadHint/Mask/Arrow/Image": [
      "TarotBookRealMainFunctionDownloadHint"
     ],
-    "ExtraContent/ProgressHint": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/ProgressHint": [
      "TarotBookRealMainFunctionDownloadHint",
      "TarotBookRealMainFunctionSetupHint"
     ],
-    "ExtraContent/WaitIcon": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/WaitIcon": [
      "TarotBookRealMainFunctionDownloadHint",
      "TarotBookRealMainFunctionSetupHint"
     ],
-    "HintPanel/Bg": [
-     "TarotBookBottomGoToHintFadeIn"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/ExtraContent/WaitIcon/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
     ],
-    "HintPanel/BtnPanel": [
-     "TarotBookBottomGoToHintFadeIn"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
     ],
-    "HintPanel/MultiBg": [
-     "TarotBookBottomGoToHintFadeIn"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
     ],
-    "HintPanel/TextPanel/HintText": [
-     "TarotBookBottomGoToHintFadeIn"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
     ],
-    "Icon1/Icon4": [
-     "TarotBookRealMainPageIcon_Loop4"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
     ],
-    "Icon2/Icon3": [
-     "TarotBookRealMainPageIcon_Loop4"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
     ],
-    "Icon5/Icon4": [
-     "TarotBookRealMainPageIcon_Loop3"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/EffErrorIcon/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Icon5/Icon6": [
-     "TarotBookRealMainPageIcon_Loop3"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
     ],
-    "Icon7/Icon2": [
-     "TarotBookRealMainPageIcon_Loop3"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
     ],
-    "Icon7/Icon3": [
-     "TarotBookRealMainPageIcon_Loop3"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
     ],
-    "IconPanel/FrameGlow": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/FrameGlow": [
      "TarotBookRealMainFunctionSetupHint"
     ],
-    "Outside/BtnClose": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop5",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/Selected/ArrowContainer/Arrow/Bg": [
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -259,10 +1091,398 @@
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Outside/Content": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/EffErrorIcon/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop3",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop3",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7": [
+     "TarotBookRealMainPageIcon_Loop3",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop3",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop5",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop3",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/EffErrorIcon/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop5",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/EffErrorIcon/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop5",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/EffErrorIcon": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/EffErrorIcon/Root": [
+     "TarotBookCloseMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame": [
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop5",
+     "TarotBookRealMainPage_FadeIn_Error"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint": [
      "TarotBookRealMainPage_FadeIn_Switch"
     ],
-    "Outside/PageInfo": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/BtnGo/Selected/ArrowContainer/Arrow/Bg": [
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -271,7 +1491,7 @@
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Outside/RewardPanel": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/BtnGo/TextPanel/IconPanel/NeedHideRoot/Bg": [
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -280,397 +1500,27 @@
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
     ],
-    "Root/ErrorBg": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/ErrorBg/EffErrorOpen": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/ErrorBg/Scanline": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut",
-     "TarotBookRealMainPage_FadeOutAll"
-    ],
-    "Root/PanelContent/DesktopPanel/Bg": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut",
-     "TarotBookRealMainPage_FadeOutAll"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/BgHint": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Eff/Deco": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/EffErrorIcon": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Glitch": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Error/Scanline": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Frame": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon1": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon2": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon3": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon4": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon5": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnBook/Root/IconPanel/Icon/TarotBookMainIconBook/Icon6": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/BgHint": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Eff/Deco": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/EffErrorIcon": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Glitch": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Error/Scanline": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Frame": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon1": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon2": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon3": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMail/Root/IconPanel/Icon/TarotBookMainIconMail/Icon4": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/BgHint": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Eff/Deco": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/EffErrorIcon": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Glitch": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Error/Scanline": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Frame": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon4": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon5/Icon6": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon2": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnMem/Root/IconPanel/Icon/TarotBookMainIconMem/Icon7/Icon3": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/BgHint": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Eff/Deco": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/EffErrorIcon": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Glitch": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Error/Scanline": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Frame": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon1/Icon4": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnPaper/Root/IconPanel/Icon/TarotBookMainIconPaper/Icon2/Icon3": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/BgHint": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Eff/Deco": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/EffErrorIcon": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Glitch": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Error/Scanline": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Frame": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon1": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnStar/Root/IconPanel/Icon/TarotBookMainIconStar/Icon2/Icon3": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/BgHint": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Eff/Deco": [
-     "TarotBookRealMainPage_FadeIn",
-     "TarotBookRealMainPage_FadeIn3",
-     "TarotBookRealMainPage_FadeIn_Error",
-     "TarotBookRealMainPage_FadeIn_FirstTime",
-     "TarotBookRealMainPage_FadeIn_Switch",
-     "TarotBookRealMainPage_FadeOut"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/EffErrorIcon": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Glitch": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Error/Scanline": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Frame": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon1": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/FunctionList/BtnWiki/Root/IconPanel/Icon/TarotBookMainIconWiki/Icon2": [
-     "TarotBookRealMainPage_FadeIn_Error"
-    ],
-    "Root/PanelContent/DesktopPanel/NewMailHint": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/EffLoop": [
      "TarotBookRealMainPage_FadeIn_Switch"
     ],
-    "Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/EffLoop": [
-     "TarotBookRealMainPage_FadeIn_Switch"
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/Icon/TarotBookMainIconMail/Icon1": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop6"
     ],
-    "Root/PanelContent/GoToPanel": [
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/Icon/TarotBookMainIconMail/Icon2": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop4",
+     "TarotBookRealMainPageIcon_Loop5"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/Icon/TarotBookMainIconMail/Icon3": [
+     "TarotBookRealMainPageIcon_Loop1",
+     "TarotBookRealMainPageIcon_Loop6"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/DesktopPanel/NewMailHint/IconPanel/Icon/TarotBookMainIconMail/Icon4": [
+     "TarotBookRealMainPageIcon_Loop1"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/GoToPanel": [
      "TarotBookRealMainPage_FadeIn",
      "TarotBookRealMainPage_FadeIn3",
      "TarotBookRealMainPage_FadeIn_Error",
@@ -678,25 +1528,187 @@
      "TarotBookRealMainPage_FadeIn_Switch",
      "TarotBookRealMainPage_FadeOut",
      "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/Bg": [
+     "TarotBookBottomGoToHintFadeIn",
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel": [
+     "TarotBookBottomGoToHintFadeIn"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/BtnPanel/BtnGo/Selected/ArrowContainer/Arrow/Bg": [
+     "TarotBookRealMainPage_FadeIn",
+     "TarotBookRealMainPage_FadeIn3",
+     "TarotBookRealMainPage_FadeIn_Error",
+     "TarotBookRealMainPage_FadeIn_FirstTime",
+     "TarotBookRealMainPage_FadeIn_Switch",
+     "TarotBookRealMainPage_FadeOut",
+     "TarotBookRealMainPage_FadeOutAll"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/MultiBg": [
+     "TarotBookBottomGoToHintFadeIn"
+    ],
+    "TarotBookRealMainPage/Root/PanelContent/GoToPanel/HintPanel/TextPanel/HintText": [
+     "TarotBookBottomGoToHintFadeIn"
+    ],
+    "TarotBookRealMainPage/UIFrame/Audio": [
+     "TarotBookCloseMainPage_FadeOut"
     ]
    }
   },
   "entrance": {
-   "clips": [],
-   "paths": {}
+   "clips": [
+    "TarotBookMainEntrancePage_FadeIn3",
+    "TarotBookMainEntrancePage_FadeOut"
+   ],
+   "paths": {
+    "TarotBookMainEntrancePage/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/BtnClose/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance1/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance1/Root/ParticleOpen": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance2/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance2/Root/ParticleOpen": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance3/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/BtnEntrance3/Root/ParticleOpen": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/EndEntrance/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/FunctionPanel/EndEntrance/Root/ParticleOpen": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/HintPanel/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/RewardPanel/BtnReward/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/RewardPanel/BtnReward/TextPanel/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/PanelContent/SwitchPanel/BtnSwitch/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/TopBarArea/AreaPanel/ResBarArea/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/Root/TopBarArea/AreaPanel/TopBtnList/BtnRuleTip_ResBar/Root": [
+     "TarotBookMainEntrancePage_FadeIn3"
+    ],
+    "TarotBookMainEntrancePage/UIFrame/Audio": [
+     "TarotBookMainEntrancePage_FadeOut"
+    ]
+   }
   },
   "mail": {
    "clips": [
+    "TarotBookMailDialog_FadeOut",
+    "TarotBookMailDilalogShowLeftTab",
     "TarotBookMailHintFadeIn",
     "TarotBookMailHintLoop"
    ],
-   "paths": {}
+   "paths": {
+    "TarotBookMailDialog/Bg/BgEff/EffLoop": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Bg/BgEff/EffOpen/Root": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Bg/ScreenBg": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Bg/ScreenBg/ScreenFrame/Frame": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Bg/ScreenBg/ScreenFrame/Gra": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Bg/ScreenBg/ScreenFrame02": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Root": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Root/BtnClose/Root": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Root/Contents/LeftTabArea": [
+     "TarotBookMailDilalogShowLeftTab"
+    ],
+    "TarotBookMailDialog/Root/Contents/LeftTabArea/Bg": [
+     "TarotBookMailDilalogShowLeftTab"
+    ],
+    "TarotBookMailDialog/Root/Contents/LeftTabArea/Bg/Fill": [
+     "TarotBookMailDilalogShowLeftTab"
+    ],
+    "TarotBookMailDialog/Root/Contents/LeftTabArea/Bg/FillWhite": [
+     "TarotBookMailDilalogShowLeftTab"
+    ],
+    "TarotBookMailDialog/Root/Contents/LeftTabArea/ScrollView": [
+     "TarotBookMailDilalogShowLeftTab"
+    ],
+    "TarotBookMailDialog/Root/Contents/MailContent": [
+     "TarotBookMailDilalogShowLeftTab"
+    ],
+    "TarotBookMailDialog/Root/Contents/MailContent/BaseInfo/IconPanel": [
+     "TarotBookMailHintFadeIn"
+    ],
+    "TarotBookMailDialog/Root/PageInfo": [
+     "TarotBookMailDialog_FadeOut"
+    ],
+    "TarotBookMailDialog/Root/PageInfo/IconPanel": [
+     "TarotBookMailHintFadeIn"
+    ],
+    "TarotBookMailDialog/UIFrame/Audio": [
+     "TarotBookMailDialog_FadeOut"
+    ]
+   }
   },
   "reward": {
    "clips": [
+    "TarotBookQuestRewardPage_LevelUp",
+    "TarotBookRewardInfoItem_SP_Loop",
+    "TarotBookRewardInfoItem_Unlock",
     "TarotBookSignLongPressNew"
    ],
-   "paths": {}
+   "paths": {
+    "TarotBookQuestRewardPage/Bg/Effect": [
+     "TarotBookRewardInfoItem_Unlock"
+    ],
+    "TarotBookQuestRewardPage/Bg/Effect/LoopEffect/Effect": [
+     "TarotBookRewardInfoItem_Unlock"
+    ],
+    "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/EffPanel/Glow_01": [
+     "TarotBookQuestRewardPage_LevelUp"
+    ],
+    "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/EffPanel/Glow_02": [
+     "TarotBookQuestRewardPage_LevelUp"
+    ],
+    "TarotBookQuestRewardPage/Root/PanelContent/CollectRewardPanel/LeftPanel/HintPanel/EffPanel/Mask/Wenli_01": [
+     "TarotBookQuestRewardPage_LevelUp"
+    ]
+   }
   },
   "star": {
    "clips": [
@@ -704,15 +1716,123 @@
     "TarotBookStarPanelPage_FadeOut",
     "TarotBookStoryStarShow"
    ],
-   "paths": {}
+   "paths": {
+    "TarotBookStarPanelPage/Bg/ScreenBg/ScreenFrame/Frame": [
+     "TarotBookStoryStarShow"
+    ],
+    "TarotBookStarPanelPage/Bg/ScreenBg/ScreenFrame02/Frame": [
+     "TarotBookStoryStarShow"
+    ],
+    "TarotBookStarPanelPage/Outside/BtnBack": [
+     "TarotBookStarPanelPage_FadeIn",
+     "TarotBookStarPanelPage_FadeOut"
+    ],
+    "TarotBookStarPanelPage/Outside/PageInfo": [
+     "TarotBookStarPanelPage_FadeIn",
+     "TarotBookStarPanelPage_FadeOut"
+    ],
+    "TarotBookStarPanelPage/Root/HintPanel/Root/Frame": [
+     "TarotBookStoryStarShow"
+    ],
+    "TarotBookStarPanelPage/Root/SliderPanel/ButtonMinus/Root/Frame": [
+     "TarotBookStoryStarShow"
+    ],
+    "TarotBookStarPanelPage/Root/SliderPanel/ButtonPlus/Root/Frame": [
+     "TarotBookStoryStarShow"
+    ]
+   }
   },
   "talk": {
-   "clips": [],
-   "paths": {}
+   "clips": [
+    "TarotBookDialogueSelectPanelFadeIn",
+    "TarotBookDialogueSelectPanelFadeOut",
+    "TarotBookSPTalkPage_ScreenFadeIn",
+    "TarotBookSPTalkPage_ScreenFadeOut"
+   ],
+   "paths": {
+    "TarotBookMimiTalkPage/Bg/ScreenBg/ScreenFrame/Frame": [
+     "TarotBookSPTalkPage_ScreenFadeIn",
+     "TarotBookSPTalkPage_ScreenFadeOut"
+    ],
+    "TarotBookMimiTalkPage/Bg/ScreenBg/ScreenFrame02": [
+     "TarotBookSPTalkPage_ScreenFadeIn",
+     "TarotBookSPTalkPage_ScreenFadeOut"
+    ],
+    "TarotBookMimiTalkPage/Outside/BtnBack/Root": [
+     "TarotBookSPTalkPage_ScreenFadeIn",
+     "TarotBookSPTalkPage_ScreenFadeOut"
+    ],
+    "TarotBookMimiTalkPage/Outside/BtnClose/Root": [
+     "TarotBookSPTalkPage_ScreenFadeIn",
+     "TarotBookSPTalkPage_ScreenFadeOut"
+    ],
+    "TarotBookMimiTalkPage/Root": [
+     "TarotBookSPTalkPage_ScreenFadeIn",
+     "TarotBookSPTalkPage_ScreenFadeOut"
+    ],
+    "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/BtnPanel/BtnGo/Frame/Root": [
+     "TarotBookSPTalkPage_ScreenFadeIn",
+     "TarotBookSPTalkPage_ScreenFadeOut"
+    ],
+    "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/DialogueSelectPanel/ListPanel/Bg": [
+     "TarotBookDialogueSelectPanelFadeIn",
+     "TarotBookDialogueSelectPanelFadeOut"
+    ],
+    "TarotBookMimiTalkPage/Root/PanelContent/FunctionPanel/DialogueSelectPanel/ListPanel/Content": [
+     "TarotBookDialogueSelectPanelFadeIn",
+     "TarotBookDialogueSelectPanelFadeOut"
+    ],
+    "TarotBookMimiTalkPage/UIFrame/Audio": [
+     "TarotBookSPTalkPage_ScreenFadeIn",
+     "TarotBookSPTalkPage_ScreenFadeOut"
+    ]
+   }
   },
   "wikiDialog": {
-   "clips": [],
-   "paths": {}
+   "clips": [
+    "TarotBookWikiDialog_FadeOut"
+   ],
+   "paths": {
+    "TarotBookWikiDialog/Bg/EffErrorOpen/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Bg/EffErrorTran/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Bg/EffNmlOpen/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Bg/Error/BgEffError/EffLoop": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Bg/Normal/BgEffNormal/EffLoop": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Root/BtnClose/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Root/Contents/DetailPanel/LeftPanel/Content/TitleItem/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Root/Contents/Timeline/ArrowPanel/BtnLeft/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Root/Contents/Timeline/ArrowPanel/BtnRight/Root": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Root/Contents/Timeline/ScrollView/Viewport/Content": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/Root/PageInfo": [
+     "TarotBookWikiDialog_FadeOut"
+    ],
+    "TarotBookWikiDialog/UIFrame/Audio": [
+     "TarotBookWikiDialog_FadeOut"
+    ]
+   }
   },
   "wikiError": {
    "clips": [],
@@ -722,274 +1842,499 @@
  "clips": {
   "Disabled": {
    "verdict": "unbound",
-   "reason": "no non-root curve paths"
+   "reason": "root-only curve paths"
   },
   "Highlighted": {
    "verdict": "unbound",
-   "reason": "no non-root curve paths"
+   "reason": "root-only curve paths"
   },
   "Normal": {
    "verdict": "unbound",
-   "reason": "no non-root curve paths"
+   "reason": "root-only curve paths"
   },
   "Pressed": {
    "verdict": "unbound",
-   "reason": "no non-root curve paths"
+   "reason": "root-only curve paths"
   },
   "Selected": {
    "verdict": "unbound",
-   "reason": "no non-root curve paths"
+   "reason": "root-only curve paths"
   },
   "TBBookletCatalogContent_FadeIn": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "bookletPage",
-   "coverage": 0.333
+   "coverage": 0.111
   },
   "TBBookletCatalogContent_FadeOut": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "bookletPage",
-   "coverage": 0.333
+   "coverage": 0.118
   },
   "TBBookletCoverPageContent_FadeIn": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "bookletCover",
-   "coverage": 0.333
+   "coverage": 0.111
   },
   "TBBookletCoverPageContent_FadeOut": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "bookletCover",
-   "coverage": 0.333
+   "coverage": 0.118
   },
   "TarotBookBookletBtn_FadeIn": {
    "verdict": "bound",
    "via": "name",
    "state": "bookletPage",
-   "coverage": null,
-   "reason": "root-only curve paths"
+   "coverage": 0.0
   },
   "TarotBookBookletPageRefresh_FadeIn": {
    "verdict": "bound",
    "via": "paths",
-   "state": "bookletCover",
-   "coverage": 1.0,
-   "paths": 4,
-   "duration": 1,
-   "loop": false
+   "state": "bookletPage",
+   "coverage": 1.0
   },
   "TarotBookBookletPageRefresh_FadeOut": {
    "verdict": "bound",
    "via": "paths",
-   "state": "bookletCover",
-   "coverage": 1.0,
-   "paths": 4,
-   "duration": 1,
-   "loop": false
+   "state": "bookletPage",
+   "coverage": 1.0
   },
   "TarotBookBookletPage_FadeIn": {
    "verdict": "bound",
    "via": "paths",
-   "state": "bookletCover",
-   "coverage": 1.0,
-   "paths": 19,
-   "duration": 3.5,
-   "loop": false
+   "state": "bookletPage",
+   "coverage": 1.0
   },
   "TarotBookBookletPage_FadeIn3": {
    "verdict": "bound",
    "via": "paths",
-   "state": "bookletCover",
-   "coverage": 1.0,
-   "paths": 19,
-   "duration": 3.8,
-   "loop": false
+   "state": "bookletPage",
+   "coverage": 1.0
   },
   "TarotBookBookletPage_FadeOut": {
    "verdict": "bound",
    "via": "paths",
-   "state": "bookletCover",
-   "coverage": 1.0,
-   "paths": 17,
-   "duration": 1,
-   "loop": false
+   "state": "bookletPage",
+   "coverage": 1.0
   },
   "TarotBookBookletTopBtn_FadeIn": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "bookletPage",
-   "coverage": null,
-   "reason": "root-only curve paths"
+   "coverage": 0.667
   },
   "TarotBookBottomGoToHintFadeIn": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 4,
-   "duration": 1,
-   "loop": false
+   "coverage": 1.0
   },
-  "TarotBookMailHintFadeIn": {
-   "verdict": "bound",
-   "via": "name",
-   "state": "mail",
-   "coverage": 1.0,
-   "reason": "coverage 1.00 (1/1)"
-  },
-  "TarotBookMailHintLoop": {
-   "verdict": "bound",
-   "via": "name",
-   "state": "mail",
-   "coverage": null,
-   "reason": "root-only curve paths"
-  },
-  "TarotBookRealMainFunctionDownloadHint": {
-   "verdict": "bound",
-   "via": "paths",
-   "state": "catalog",
-   "coverage": 1.0,
-   "paths": 4,
-   "duration": 2,
-   "loop": false
-  },
-  "TarotBookRealMainFunctionSetupHint": {
-   "verdict": "bound",
-   "via": "paths",
-   "state": "catalog",
-   "coverage": 1.0,
-   "paths": 5,
-   "duration": 2.666667,
-   "loop": false
-  },
-  "TarotBookRealMainPageIcon_Loop1": {
-   "verdict": "bound",
-   "via": "name",
-   "state": "catalog",
-   "coverage": null,
-   "reason": "root-only curve paths"
-  },
-  "TarotBookRealMainPageIcon_Loop3": {
-   "verdict": "bound",
-   "via": "paths",
-   "state": "catalog",
-   "coverage": 1.0,
-   "paths": 4,
-   "duration": 4,
-   "loop": false
-  },
-  "TarotBookRealMainPageIcon_Loop4": {
-   "verdict": "bound",
-   "via": "paths",
-   "state": "catalog",
-   "coverage": 1.0,
-   "paths": 2,
-   "duration": 8,
-   "loop": false
-  },
-  "TarotBookRealMainPageIcon_Loop5": {
-   "verdict": "bound",
-   "via": "name",
-   "state": "catalog",
-   "coverage": null,
-   "reason": "root-only curve paths"
-  },
-  "TarotBookRealMainPageIcon_Loop6": {
+  "TarotBookCardLevelUp0": {
    "verdict": "bound",
    "via": "name",
    "state": "catalog",
    "coverage": 0.0
   },
+  "TarotBookCardLevelUp0to1": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp1": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp1to2": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp2": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp2to3": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp3": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp3to4": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp4": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp4to5": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUp5": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCardLevelUpBtnFadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "catalog",
+   "coverage": 0.0
+  },
+  "TarotBookCloseMainPage_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 0.4
+  },
+  "TarotBookDialogueSelectPanelFadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "talk",
+   "coverage": 0.667
+  },
+  "TarotBookDialogueSelectPanelFadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "talk",
+   "coverage": 0.667
+  },
+  "TarotBookFinishText": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 1.0
+  },
+  "TarotBookFinishText_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 1.0
+  },
+  "TarotBookGuideActionAni": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookGuideBtnTypeRect_FadeOut": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookGuideBtnTypeRect_Loop": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookMailDialog_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "mail",
+   "coverage": 0.929
+  },
+  "TarotBookMailDilalogShowLeftTab": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "mail",
+   "coverage": 1.0
+  },
+  "TarotBookMailHintFadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "mail",
+   "coverage": 0.333
+  },
+  "TarotBookMailHintLoop": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "mail",
+   "coverage": 0.0
+  },
+  "TarotBookMainEntrancePage_FadeIn3": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "entrance",
+   "coverage": 0.833
+  },
+  "TarotBookMainEntrancePage_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "entrance",
+   "coverage": 0.5
+  },
+  "TarotBookQuestRewardPage_LevelUp": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "reward",
+   "coverage": 0.8
+  },
+  "TarotBookRealMainFunctionDownloadHint": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0
+  },
+  "TarotBookRealMainFunctionSetupHint": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0
+  },
+  "TarotBookRealMainPageIcon_Loop1": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 0.923
+  },
+  "TarotBookRealMainPageIcon_Loop3": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 0.833
+  },
+  "TarotBookRealMainPageIcon_Loop4": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 0.889
+  },
+  "TarotBookRealMainPageIcon_Loop5": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 1.0
+  },
+  "TarotBookRealMainPageIcon_Loop6": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "catalog",
+   "coverage": 0.4
+  },
   "TarotBookRealMainPage_FadeIn": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 34,
-   "duration": 1.75,
-   "loop": false
+   "coverage": 0.974
   },
   "TarotBookRealMainPage_FadeIn3": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 34,
-   "duration": 1.75,
-   "loop": false
+   "coverage": 0.974
   },
   "TarotBookRealMainPage_FadeIn_Error": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 93,
-   "duration": 13,
-   "loop": false
+   "coverage": 0.996
   },
   "TarotBookRealMainPage_FadeIn_FirstTime": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 34,
-   "duration": 4.25,
-   "loop": false
+   "coverage": 0.974
   },
   "TarotBookRealMainPage_FadeIn_Switch": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 37,
-   "duration": 2.25,
-   "loop": false
+   "coverage": 0.976
   },
   "TarotBookRealMainPage_FadeOut": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 34,
-   "duration": 1,
-   "loop": false
+   "coverage": 0.974
   },
   "TarotBookRealMainPage_FadeOutAll": {
    "verdict": "bound",
    "via": "paths",
    "state": "catalog",
-   "coverage": 1.0,
-   "paths": 10,
-   "duration": 1,
-   "loop": false
+   "coverage": 0.933
+  },
+  "TarotBookRewardInfoItem_SP_Loop": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "reward",
+   "coverage": 0.0
+  },
+  "TarotBookRewardInfoItem_Unlock": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "reward",
+   "coverage": 0.4
+  },
+  "TarotBookSPTalkPage_ScreenFadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "talk",
+   "coverage": 0.316
+  },
+  "TarotBookSPTalkPage_ScreenFadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "talk",
+   "coverage": 0.462
+  },
+  "TarotBookSignDialog_Input_FadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletCover",
+   "coverage": 0.333,
+   "ambiguous": [
+    "bookletCover",
+    "bookletPage"
+   ]
+  },
+  "TarotBookSignDialog_Input_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletCover",
+   "coverage": 0.571,
+   "ambiguous": [
+    "bookletCover",
+    "bookletPage"
+   ]
   },
   "TarotBookSignLongPressNew": {
    "verdict": "bound",
    "via": "name",
    "state": "reward",
-   "coverage": null,
-   "reason": "root-only curve paths"
+   "coverage": 0.0
   },
   "TarotBookStarPanelPage_FadeIn": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "star",
-   "coverage": 0.118
+   "coverage": 0.158
   },
   "TarotBookStarPanelPage_FadeOut": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "star",
-   "coverage": 0.125
+   "coverage": 0.167
   },
   "TarotBookStoryStarShow": {
    "verdict": "bound",
-   "via": "name",
+   "via": "paths",
    "state": "star",
-   "coverage": null,
-   "reason": "root-only curve paths"
+   "coverage": 0.5
+  },
+  "TarotBookTemplatePage1L_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookTemplatePage1R_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookTemplatePage2L_Disable": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookTemplatePage2L_Enable": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookTemplatePage2L_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookTemplatePageEff_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookTemplatePageImg_FadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 0.091
+  },
+  "TarotBookTemplatePageImg_Hide": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 0.091
+  },
+  "TarotBookTemplatePageImg_Show": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 0.091
+  },
+  "TarotBookTemplatePageText_FadeIn": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 0.333
+  },
+  "TarotBookTemplatePageText_Hide": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 0.333
+  },
+  "TarotBookTemplatePageText_Show": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "bookletPage",
+   "coverage": 0.333
+  },
+  "TarotBookTimelineInfoItem_FadeIn": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookVoiceLoop": {
+   "verdict": "bound",
+   "via": "name",
+   "state": "bookletPage",
+   "coverage": 0.0
+  },
+  "TarotBookWikiDialog_FadeOut": {
+   "verdict": "bound",
+   "via": "paths",
+   "state": "wikiDialog",
+   "coverage": 0.875
   }
  }
 }

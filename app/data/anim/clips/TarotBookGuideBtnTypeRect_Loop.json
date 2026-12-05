@@ -3,7 +3,7 @@
  "source": "CAB-56afc57e468b2074755d91f498ac4607@0x1000",
  "duration": 1.333333,
  "sampleRate": 60.0,
- "loop": false,
+ "loop": true,
  "curves": [
   {
    "attribute": "m_Alpha",
@@ -12,15 +12,21 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.3
+     "v": 0.3,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     },
     {
      "t": 0.666667,
-     "v": 0.9
+     "v": 0.9,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     },
     {
      "t": 1.333333,
-     "v": 0.3
+     "v": 0.3,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -31,15 +37,21 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.008544
+     "v": 0.008544,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     },
     {
      "t": 0.666667,
-     "v": 1.003798
+     "v": 1.003798,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     },
     {
      "t": 1.333333,
-     "v": 0.008544
+     "v": 0.008544,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -50,23 +62,33 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     },
     {
      "t": 0.3,
-     "v": 0.639908
+     "v": 0.639908,
+     "inSlope": 0.400613,
+     "outSlope": 0.400613
     },
     {
      "t": 0.6,
-     "v": 0.7
+     "v": 0.7,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     },
     {
      "t": 0.883333,
-     "v": 0.650798
+     "v": 0.650798,
+     "inSlope": -0.268376,
+     "outSlope": -0.268376
     },
     {
      "t": 1.333333,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   }

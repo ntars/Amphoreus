@@ -246,7 +246,7 @@
    "curves": 33,
    "keyframes": 82,
    "duration": 3.666667,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookGuideBtnTypeRect_FadeOut",
@@ -260,7 +260,7 @@
    "curves": 3,
    "keyframes": 11,
    "duration": 1.333333,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookMailDialog_FadeOut",
@@ -288,7 +288,7 @@
    "curves": 2,
    "keyframes": 6,
    "duration": 1.883333,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookMainEntrancePage_FadeIn3",
@@ -330,35 +330,35 @@
    "curves": 13,
    "keyframes": 39,
    "duration": 3.266667,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookRealMainPageIcon_Loop3",
    "curves": 12,
    "keyframes": 68,
    "duration": 4,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookRealMainPageIcon_Loop4",
    "curves": 9,
    "keyframes": 49,
    "duration": 8,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookRealMainPageIcon_Loop5",
    "curves": 2,
    "keyframes": 14,
    "duration": 5.5,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookRealMainPageIcon_Loop6",
    "curves": 5,
    "keyframes": 21,
    "duration": 10,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookRealMainPage_FadeIn",
@@ -414,7 +414,7 @@
    "curves": 9,
    "keyframes": 26,
    "duration": 2.516667,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookRewardInfoItem_Unlock",
@@ -575,7 +575,7 @@
    "curves": 11,
    "keyframes": 39,
    "duration": 1.433333,
-   "loop": false
+   "loop": true
   },
   {
    "name": "TarotBookWikiDialog_FadeOut",

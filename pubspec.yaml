@@ -60,6 +60,7 @@ flutter:
     - app/data/anim/clips/           # 官方 AnimationClip（83 个：37 手工对齐 + 46 从 CAB 直读导入）
     - app/data/anim/bindings.json    # clip → 状态/节点路径绑定（tool/gen_anim_bindings.py）
     - app/data/spine.json            # 官方 skeleton 数据
+    - app/data/about.json            # 应用内「关于」页（R-AMP-13 三处声明之一）
     # ── 构建期/门禁读取 ──
     - assets/data/states/
     - assets/data/asset_index.json
@@ -69,6 +70,14 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
+  # 官方 UI 字体（`assets/data/states/*.json` 的 `text.font == "RPG_CN"`）。
+  # 之前只在 `assets:` 里声明为普通资源、走 rootBundle 手读，没有注册字体族，
+  # 于是 painter 的 `fontFamily: "RPG_CN"` 落到 fallback，中文整片渲染成方块。
+  fonts:
+    - family: RPG_CN
+      fonts:
+        - asset: fonts/RPG_CN.ttf
 
   # To add assets to your application, add an assets section, like this:
   # assets:

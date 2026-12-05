@@ -1,11 +1,11 @@
 import 'package:amphoreus/fsm/transitions.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-/// FSM 转换完整性测试（手册 T-M4-01）。
+/// FSM 转换完整性测试（手册 T-M4-01，权威边集 = attic/js-2026-11/js/fsm.js §6.2，共 22 条）。
 void main() {
-  test('状态数 = 10，边数 = 20', () {
+  test('状态数 = 10，边数 = 22', () {
     expect(Transitions.stateCount, 10);
-    expect(Transitions.edgeCount, 20);
+    expect(Transitions.edgeCount, 22);
   });
 
   test('所有 stateIds 都在至少一条边中出现', () {
@@ -42,51 +42,52 @@ void main() {
     }
   });
 
-  test('所有子视图（talk/wikiDialog/wikiError/mail/reward）都返回 catalog', () {
-    const List<String> subViews = <String>[
-      'talk',
-      'wikiDialog',
-      'wikiError',
-      'mail',
-      'reward',
-    ];
+  test('所有子视图的 esc 返回各自权威目标', () {
+    const Map<String, String> subViewEscTargets = <String, String>{
+      'talk': 'bookletPage',
+      'wikiDialog': 'bookletPage',
+      'wikiError': 'bookletPage',
+      'mail': 'catalog',
+      'reward': 'catalog',
+    };
 
-    for (final String subView in subViews) {
-      final List<Transition> outgoing = Transitions.transitionsFrom(subView);
-      final Transition backEdge = outgoing.firstWhere(
-        (e) => e.event == 'click:back',
-        orElse: () => throw StateError('$subView 没有 click:back 转换'),
+    for (final MapEntry<String, String> entry in subViewEscTargets.entries) {
+      final Transition escEdge = Transitions.edges.firstWhere(
+        (e) => e.from == entry.key && e.event == 'esc',
+        orElse: () => throw StateError('${entry.key} 没有 esc 转换'),
       );
-      expect(backEdge.to, 'catalog', reason: '$subView 的 click:back 不返回 catalog');
+      expect(escEdge.to, entry.value,
+          reason: '${entry.key} 的 esc 应返回 ${entry.value}');
     }
   });
 
-  test('entrance 的 esc 转换到自身（idle）', () {
-    final Transition entranceEsc = Transitions.edges.firstWhere(
-      (e) => e.from == 'entrance' && e.event == 'esc',
-      orElse: () => throw StateError('entrance 的 esc 转换缺失'),
+  test('entrance 没有 esc 自环（权威边集只有 click:book）', () {
+    expect(
+      Transitions.edges.any((e) => e.from == 'entrance' && e.event == 'esc'),
+      isFalse,
+      reason: '权威边集中 entrance 只有 click:book → catalog，不存在 esc 自环',
     );
-    expect(entranceEsc.to, 'entrance', reason: 'entrance 的 esc 应回到自身');
   });
 
   test('catalog 到所有子视图的转换都存在', () {
-    const List<String> subViews = <String>[
-      'talk',
-      'wikiDialog',
-      'mail',
-      'reward',
-    ];
+    const Map<String, String> subViewEvents = <String, String>{
+      'wikiDialog': 'click:term',
+      'talk': 'click:mimi',
+      'mail': 'click:mail',
+      'reward': 'click:reward',
+    };
 
-    for (final String subView in subViews) {
+    for (final MapEntry<String, String> entry in subViewEvents.entries) {
       final Transition transition = Transitions.edges.firstWhere(
-        (e) => e.from == 'catalog' && e.to == subView,
-        orElse: () => throw StateError('catalog 到 $subView 的转换缺失'),
+        (e) => e.from == 'catalog' && e.to == entry.key,
+        orElse: () => throw StateError('catalog 到 ${entry.key} 的转换缺失'),
       );
-      expect(transition.event, isNotNull);
+      expect(transition.event, entry.value,
+          reason: 'catalog 到 ${entry.key} 应使用事件 ${entry.value}');
     }
   });
 
-  test('catalog 有 7 条出边（click:item, esc, click:star, click:wiki, click:mail, click:reward, click:talk）', () {
+  test('catalog 有 7 条出边（click:item, esc, click:star, click:term, click:mail, click:reward, click:mimi）', () {
     final List<Transition> catalogOut = Transitions.transitionsFrom('catalog');
     expect(catalogOut.length, 7);
 
@@ -94,10 +95,10 @@ void main() {
       'click:item',
       'esc',
       'click:star',
-      'click:wiki',
+      'click:term',
       'click:mail',
       'click:reward',
-      'click:talk',
+      'click:mimi',
     };
 
     final Set<String> actualEvents = <String>{
@@ -112,13 +113,13 @@ void main() {
       (e) => e.from == 'bookletCover' && e.to == 'bookletPage',
       orElse: () => throw StateError('bookletCover 到 bookletPage 的转换缺失'),
     );
-    expect(coverToPage.event, 'click:page');
+    expect(coverToPage.event, 'click:cover');
 
     final Transition pageToCover = Transitions.edges.firstWhere(
       (e) => e.from == 'bookletPage' && e.to == 'bookletCover',
       orElse: () => throw StateError('bookletPage 到 bookletCover 的转换缺失'),
     );
-    expect(pageToCover.event, 'click:cover');
+    expect(pageToCover.event, 'esc');
   });
 
   test('star 状态返回 catalog', () {
@@ -126,7 +127,7 @@ void main() {
       (e) => e.from == 'star' && e.to == 'catalog',
       orElse: () => throw StateError('star 到 catalog 的转换缺失'),
     );
-    expect(starToCatalog.event, 'click:back');
+    expect(starToCatalog.event, 'esc');
   });
 
   test('catalog 的 esc 转换到 entrance（不是 catalog）', () {
@@ -137,24 +138,26 @@ void main() {
     expect(catalogEsc.to, 'entrance', reason: 'catalog 的 esc 应返回 entrance');
   });
 
-  test('所有非 leaf 状态都有 esc 返回 catalog（除了 entrance）', () {
-    const List<String> statesWithEsc = <String>[
-      'catalog',
-      'bookletCover',
-      'bookletPage',
-    ];
+  test('各状态的 esc 按权威边集返回目标', () {
+    const Map<String, String> escTargets = <String, String>{
+      'catalog': 'entrance',
+      'bookletCover': 'catalog',
+      'bookletPage': 'bookletCover',
+      'wikiDialog': 'bookletPage',
+      'wikiError': 'bookletPage',
+      'talk': 'bookletPage',
+      'mail': 'catalog',
+      'star': 'catalog',
+      'reward': 'catalog',
+    };
 
-    for (final String state in statesWithEsc) {
+    for (final MapEntry<String, String> entry in escTargets.entries) {
       final Transition escTransition = Transitions.edges.firstWhere(
-        (e) => e.from == state && e.event == 'esc',
-        orElse: () => throw StateError('$state 的 esc 转换缺失'),
+        (e) => e.from == entry.key && e.event == 'esc',
+        orElse: () => throw StateError('${entry.key} 的 esc 转换缺失'),
       );
-      // catalog 的 esc 返回 entrance，其他返回 catalog
-      if (state == 'catalog') {
-        expect(escTransition.to, 'entrance', reason: '$state 的 esc 应返回 entrance');
-      } else {
-        expect(escTransition.to, 'catalog', reason: '$state 的 esc 应返回 catalog');
-      }
+      expect(escTransition.to, entry.value,
+          reason: '${entry.key} 的 esc 应返回 ${entry.value}');
     }
   });
 
@@ -164,9 +167,9 @@ void main() {
   });
 
   test('所有状态都有入边（无真正的起始态）', () {
-    // entrance 有来自自身的入边，其他状态都有从 catalog 的入边
+    // entrance 的入边来自 catalog 的 esc，其他状态也都有入边
     expect(Transitions.startStates, isEmpty,
-        reason: 'entrance 有来自自身的入边，所以没有起始态');
+        reason: '所有状态都有入边，所以没有起始态');
   });
 
   test('endStates 为空（所有状态都有出边）', () {
@@ -179,10 +182,10 @@ void main() {
       'click:item',
       'esc',
       'click:star',
-      'click:wiki',
+      'click:term',
       'click:mail',
       'click:reward',
-      'click:talk',
+      'click:mimi',
     ];
 
     for (final String event in expectedEvents) {
@@ -191,18 +194,14 @@ void main() {
     }
   });
 
-  test('transitionsTo(catalog) 包含所有子视图返回', () {
+  test('transitionsTo(catalog) 包含所有指向 catalog 的来源', () {
     final List<Transition> catalogIn = Transitions.transitionsTo('catalog');
 
-    // catalog 的入边来源：entrance, bookletCover, bookletPage, star, talk, wikiDialog, wikiError, mail, reward
+    // 权威边集中 catalog 的入边来源：entrance, bookletCover, star, mail, reward
     const List<String> expectedSources = <String>[
       'entrance',
       'bookletCover',
-      'bookletPage',
       'star',
-      'talk',
-      'wikiDialog',
-      'wikiError',
       'mail',
       'reward',
     ];
@@ -215,12 +214,11 @@ void main() {
         reason: 'catalog 的入边来源不匹配：实际=$actualSources，期望=$expectedSources');
   });
 
-  test('transitionsTo(entrance) 包含 catalog 和 entrance', () {
+  test('transitionsTo(entrance) 只包含 catalog（权威边集中无 entrance 自环）', () {
     final List<Transition> entranceIn = Transitions.transitionsTo('entrance');
 
     const Set<String> expectedSources = <String>{
       'catalog',
-      'entrance',
     };
 
     final Set<String> actualSources = <String>{
@@ -233,21 +231,21 @@ void main() {
   test('canTransition() 对已知转换返回 true', () {
     expect(Transitions.canTransition('entrance', 'click:book'), isTrue);
     expect(Transitions.canTransition('catalog', 'esc'), isTrue);
-    expect(Transitions.canTransition('bookletCover', 'click:page'), isTrue);
-    expect(Transitions.canTransition('star', 'click:back'), isTrue);
+    expect(Transitions.canTransition('bookletCover', 'click:cover'), isTrue);
+    expect(Transitions.canTransition('star', 'esc'), isTrue);
   });
 
   test('canTransition() 对未知转换返回 false', () {
     expect(Transitions.canTransition('entrance', 'click:star'), isFalse);
     expect(Transitions.canTransition('catalog', 'click:book'), isFalse);
-    expect(Transitions.canTransition('star', 'esc'), isFalse);
+    expect(Transitions.canTransition('star', 'click:back'), isFalse);
   });
 
   test('next() 对已知转换返回目标状态', () {
     expect(Transitions.next('entrance', 'click:book'), 'catalog');
     expect(Transitions.next('catalog', 'esc'), 'entrance');
-    expect(Transitions.next('bookletCover', 'click:page'), 'bookletPage');
-    expect(Transitions.next('star', 'click:back'), 'catalog');
+    expect(Transitions.next('bookletCover', 'click:cover'), 'bookletPage');
+    expect(Transitions.next('star', 'esc'), 'catalog');
   });
 
   test('next() 对未知转换返回 null', () {
@@ -276,37 +274,38 @@ void main() {
     }
   });
 
-  test('wikiDialog 有两条出边：click:back → catalog, click:error → wikiError', () {
+  test('wikiDialog 有三条出边：error → wikiError, talk → talk, esc → bookletPage', () {
     final List<Transition> wikiOut = Transitions.transitionsFrom('wikiDialog');
-    expect(wikiOut.length, 2);
+    expect(wikiOut.length, 3);
 
     final Set<String> actualTargets = <String>{
       for (final Transition e in wikiOut) e.to,
     };
 
-    expect(actualTargets, <String>{'catalog', 'wikiError'});
+    expect(actualTargets, <String>{'wikiError', 'talk', 'bookletPage'});
   });
 
-  test('所有 leaf 状态（talk/wikiDialog/wikiError/mail/reward/star）的 click:back 都返回 catalog', () {
-    const List<String> leafStates = <String>[
-      'talk',
-      'wikiDialog',
-      'wikiError',
-      'mail',
-      'reward',
-      'star',
-    ];
+  test('所有 leaf 状态（talk/wikiDialog/wikiError/mail/reward/star）的 esc 返回权威目标', () {
+    const Map<String, String> leafEscTargets = <String, String>{
+      'talk': 'bookletPage',
+      'wikiDialog': 'bookletPage',
+      'wikiError': 'bookletPage',
+      'mail': 'catalog',
+      'reward': 'catalog',
+      'star': 'catalog',
+    };
 
-    for (final String state in leafStates) {
-      final Transition backEdge = Transitions.edges.firstWhere(
-        (e) => e.from == state && e.event == 'click:back',
-        orElse: () => throw StateError('$state 没有 click:back 转换'),
+    for (final MapEntry<String, String> entry in leafEscTargets.entries) {
+      final Transition escEdge = Transitions.edges.firstWhere(
+        (e) => e.from == entry.key && e.event == 'esc',
+        orElse: () => throw StateError('${entry.key} 没有 esc 转换'),
       );
-      expect(backEdge.to, 'catalog', reason: '$state 的 click:back 应返回 catalog');
+      expect(escEdge.to, entry.value,
+          reason: '${entry.key} 的 esc 应返回 ${entry.value}');
     }
   });
 
-  test('bookletCover/bookletPage 的 esc 都返回 catalog', () {
+  test('bookletCover 的 esc 返回 catalog，bookletPage 的 esc 返回 bookletCover', () {
     final Transition coverEsc = Transitions.edges.firstWhere(
       (e) => e.from == 'bookletCover' && e.event == 'esc',
       orElse: () => throw StateError('bookletCover 的 esc 转换缺失'),
@@ -317,12 +316,12 @@ void main() {
       (e) => e.from == 'bookletPage' && e.event == 'esc',
       orElse: () => throw StateError('bookletPage 的 esc 转换缺失'),
     );
-    expect(pageEsc.to, 'catalog');
+    expect(pageEsc.to, 'bookletCover');
   });
 
-  test('entrance 有两条出边：click:book → catalog, esc → entrance', () {
+  test('entrance 只有一条出边：click:book → catalog（无 esc 自环）', () {
     final List<Transition> entranceOut = Transitions.transitionsFrom('entrance');
-    expect(entranceOut.length, 2);
+    expect(entranceOut.length, 1);
 
     final Transition clickBook = entranceOut.firstWhere(
       (e) => e.event == 'click:book',
@@ -330,11 +329,11 @@ void main() {
     );
     expect(clickBook.to, 'catalog');
 
-    final Transition esc = entranceOut.firstWhere(
-      (e) => e.event == 'esc',
-      orElse: () => throw StateError('entrance 的 esc 转换缺失'),
+    expect(
+      entranceOut.any((e) => e.event == 'esc'),
+      isFalse,
+      reason: '权威边集中 entrance 没有 esc 自环',
     );
-    expect(esc.to, 'entrance');
   });
 
   test('所有状态转换的完整性：每个 (from, event) 对最多只有一条边', () {
@@ -402,18 +401,13 @@ void main() {
         reason: '状态机图不是连通的，以下状态不可达：${Transitions.stateIds.difference(visited)}');
   });
 
-  test('状态机图中只有 entrance 有自环，其他状态无自环', () {
+  test('状态机图无自环（权威边集中没有 from == to 的边）', () {
     for (final Transition e in Transitions.edges) {
-      if (e.from == e.to) {
-        // 只有 entrance 的自环是预期的
-        expect(e.from, 'entrance', reason: '只有 entrance 可以有自环');
-      } else {
-        // 其他状态不应有自环（但可以有到自身的间接路径，如 catalog→bookletCover→catalog）
-        expect(e.from, isNot(e.to), reason: '${e.from} 不应有自环到 ${e.to}');
-      }
+      expect(e.from, isNot(e.to),
+          reason: '${e.from} 不应有自环到 ${e.to}');
     }
 
-    // 验证 catalog→bookletCover→catalog 这样的间接路径存在（这是预期的）
+    // 验证权威边集中的典型路径仍然存在
     expect(Transitions.canTransition('catalog', 'click:item'), isTrue); // catalog → bookletCover
     expect(Transitions.canTransition('bookletCover', 'esc'), isTrue); // bookletCover → catalog
   });

@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -61,7 +62,20 @@ def build_clip(source_json: dict) -> dict:
     max_t = 0.0
     for field in CURVE_FIELDS:
         for curve in source_json.get(field, []):
-            keys = [{"t": round(k["t"], 6), "v": round(k["v"], 6)} for k in curve["keys"]]
+            # Unity AnimationCurve 的切线是 Hermite 插值的端点导数（每秒变化量）。
+            # 旧转译只保留 t/v，运行时退化成线性插值，丢失缓动——误差可达几十像素。
+            # 这里保留有限斜率；inf/NaN 是 Unity 常数曲线的哨兵，归一为 0。
+            keys = []
+            for k in curve["keys"]:
+                row = {"t": round(k["t"], 6), "v": round(k["v"], 6)}
+                for src_key, dst_key in (("inSlope", "inSlope"),
+                                         ("outSlope", "outSlope")):
+                    val = k.get(src_key, 0.0)
+                    if isinstance(val, (int, float)) and math.isfinite(val):
+                        row[dst_key] = round(val, 6)
+                    else:
+                        row[dst_key] = 0.0
+                keys.append(row)
             keyframes += len(keys)
             if keys:
                 max_t = max(max_t, keys[-1]["t"])
@@ -74,6 +88,8 @@ def build_clip(source_json: dict) -> dict:
             })
     sample_rate = source_json.get("sampleRate") or 60.0
     duration = max_t if max_t > 0 else round(1.0 / sample_rate, 6)
+    # Unity WrapMode: 0=Default 1=Once 2=Loop 4=PingPong 8=ClampForever
+    loop = source_json.get("wrapMode") == 2
     name = source_json["name"]
     src = source_json.get("source", {})
     return {
@@ -81,7 +97,7 @@ def build_clip(source_json: dict) -> dict:
         "source": f"{src.get('cab', '?')}@0x{src.get('byteStart', 0):x}",
         "duration": round(duration, 6),
         "sampleRate": sample_rate,
-        "loop": False,
+        "loop": loop,
         "curves": curves,
     }
 
@@ -91,10 +107,41 @@ def main() -> int:
     ap.add_argument("--filter", default="TarotBook", help="只导入名字含该子串的 clip")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", action="store_true", help="覆盖已存在的 clip 文件")
+    ap.add_argument("--reloop", action="store_true",
+                    help="只按官方 m_WrapMode 重判已导入 clip 的 loop 标记")
     args = ap.parse_args()
 
     summary = json.loads(SUMMARY.read_text())
     existing = {row["name"] for row in summary}
+
+    if args.reloop:
+        changed = 0
+        for row in summary:
+            src_path = CLIP_SRC / f"{row['name']}.json"
+            if src_path.exists():
+                want = json.loads(src_path.read_text()).get("wrapMode") == 2
+            else:
+                # 无官方同源（项目自制/改名）时按命名约定推断：含 `Loop` 即循环
+                want = "Loop" in row["name"]
+            if bool(row["loop"]) != want:
+                row["loop"] = want
+                changed += 1
+            clip_path = CLIP_DST / f"{row['name']}.json"
+            if clip_path.exists():
+                clip = json.loads(clip_path.read_text())
+                if bool(clip.get("loop")) != want:
+                    clip["loop"] = want
+                    clip_path.write_text(json.dumps(clip, ensure_ascii=False, indent=1) + "\n")
+        SUMMARY.write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n")
+        index = json.loads(INDEX.read_text()) if INDEX.exists() else {"clips": 0, "curves": 0, "keyframes": 0, "entries": []}
+        index["entries"] = [
+            {"name": r["name"], "curves": r["curves"], "keyframes": r["keyframes"],
+             "duration": r["duration"], "loop": r["loop"]} for r in summary]
+        payload = json.dumps(index, ensure_ascii=False, indent=1) + "\n"
+        INDEX.write_text(payload)
+        INDEX_TOP.write_text(payload)
+        print(f"reloop changed={changed} loopNow={sum(1 for r in summary if r['loop'])}")
+        return 0
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {"clips": 0, "curves": 0, "keyframes": 0, "entries": []}
 
     imported = skipped = 0
@@ -124,7 +171,7 @@ def main() -> int:
             "curves": len(clip["curves"]),
             "keyframes": keyframes,
             "duration": clip["duration"],
-            "loop": False,
+            "loop": clip["loop"],
             "sourceFile": f"anim/clips/{name}.json",
             "sourceHash": digest,
             "frames": keyframes,

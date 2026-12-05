@@ -1,12 +1,42 @@
 [
-  {"seed": "202412011200", "ending": "catalog"},
-  {"seed": "202412021300", "ending": "bookletPage"},
-  {"seed": "202412031400", "ending": "star"},
-  {"seed": "202412041500", "ending": "talk"},
-  {"seed": "202412051600", "ending": "wikiDialog"},
-  {"seed": "202412061700", "ending": "mail"},
-  {"seed": "202412071800", "ending": "reward"},
-  {"seed": "202412081900", "ending": "entrance"},
-  {"seed": "202412092000", "ending": "wikiError"},
-  {"seed": "202412102100", "ending": "catalog"}
+  {
+    "seed": "202412011200",
+    "ending": "2de6e16c682cfd91"
+  },
+  {
+    "seed": "202412021300",
+    "ending": "ce0f2985b21ecc6d"
+  },
+  {
+    "seed": "202412031400",
+    "ending": "4c3ee5ede3b3dc44"
+  },
+  {
+    "seed": "202412041500",
+    "ending": "9259758bec9c64ff"
+  },
+  {
+    "seed": "202412051600",
+    "ending": "f7b42511cbe29769"
+  },
+  {
+    "seed": "202412061700",
+    "ending": "1d96228736c9c3e5"
+  },
+  {
+    "seed": "202412071800",
+    "ending": "b8337bd1c62bedda"
+  },
+  {
+    "seed": "202412081900",
+    "ending": "7a98c54f41bcf708"
+  },
+  {
+    "seed": "202412092000",
+    "ending": "cd132674bbb65e81"
+  },
+  {
+    "seed": "202412102100",
+    "ending": "c439061a8b69a3a9"
+  }
 ]

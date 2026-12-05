@@ -1,0 +1,6769 @@
+{
+ "schema": 1,
+ "generatedBy": "tool/gen_texture_coverage.py",
+ "sourceDir": "build/mhy_textures",
+ "counts": {
+  "denominator": 698,
+  "numerator": 408,
+  "missing": 290
+ },
+ "percent": 58.45,
+ "exported": [
+  {
+   "name": "01_Ianos",
+   "files": [
+    "01_Ianos.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/01_ianos.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "02_Talentum",
+   "files": [
+    "02_Talentum.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/02_talentum.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "03_Olonyx",
+   "files": [
+    "03_Olonyx.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/03_olonyx.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "04_Georia",
+   "files": [
+    "04_Georia.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/04_georia.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "05_Phageina",
+   "files": [
+    "05_Phageina.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/05_phageina.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "06_Aigle",
+   "files": [
+    "06_Aigle.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/06_aigle.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "07_Kephale",
+   "files": [
+    "07_Kephale.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/07_kephale.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "08_Cerces",
+   "files": [
+    "08_Cerces.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/08_cerces.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "09_Moneta",
+   "files": [
+    "09_Moneta.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/09_moneta.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "100503",
+   "files": [
+    "100503.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100503.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "100505",
+   "files": [
+    "100505.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100505.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "10303",
+   "files": [
+    "10303.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10303.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "10402",
+   "files": [
+    "10402.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10402.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "110102",
+   "files": [
+    "110102.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110102.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "110103",
+   "files": [
+    "110103.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110103.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "110105",
+   "files": [
+    "110105.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110105.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "110301",
+   "files": [
+    "110301.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110301.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "110302",
+   "files": [
+    "110302.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110302.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "110304",
+   "files": [
+    "110304.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110304.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "110504",
+   "files": [
+    "110504.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110504.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "11_Xenatos",
+   "files": [
+    "11_Xenatos.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/11_xenatos.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "120302",
+   "files": [
+    "120302.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120302.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "120305",
+   "files": [
+    "120305.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120305.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "120505",
+   "files": [
+    "120505.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120505.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "12_Zagreus",
+   "files": [
+    "12_Zagreus.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/12_zagreus.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "13103",
+   "files": [
+    "13103.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13103.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "13402",
+   "files": [
+    "13402.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13402.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "20204",
+   "files": [
+    "20204.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/20204.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "30105",
+   "files": [
+    "30105.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30105.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "30201",
+   "files": [
+    "30201.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30201.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "30302",
+   "files": [
+    "30302.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30302.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "30304",
+   "files": [
+    "30304.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30304.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "30401",
+   "files": [
+    "30401.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30401.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "30404_2",
+   "files": [
+    "30404_2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30404_2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "40105",
+   "files": [
+    "40105.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40105.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "40203",
+   "files": [
+    "40203.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40203.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "40503",
+   "files": [
+    "40503.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40503.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "50505",
+   "files": [
+    "50505.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50505.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "60205",
+   "files": [
+    "60205.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60205.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "60501",
+   "files": [
+    "60501.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60501.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "60505",
+   "files": [
+    "60505.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60505.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70101",
+   "files": [
+    "70101.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70101.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70203",
+   "files": [
+    "70203.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70203.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70305",
+   "files": [
+    "70305.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70305.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70403",
+   "files": [
+    "70403.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70403.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70504",
+   "files": [
+    "70504.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70504.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70505_1",
+   "files": [
+    "70505_1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70505_1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70505_2",
+   "files": [
+    "70505_2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70505_2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "70505_3",
+   "files": [
+    "70505_3.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70505_3.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "80104",
+   "files": [
+    "80104.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80104.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "80205",
+   "files": [
+    "80205.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80205.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "80304",
+   "files": [
+    "80304.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80304.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "90305",
+   "files": [
+    "90305.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90305.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "BigCircle511R4px",
+   "files": [
+    "BigCircle511R4px.png"
+   ],
+   "container": "assets/asbres/ui/tarotbook/tarotbooknewsigndialog.prefab",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Chap04_GameplayProp_TarotBook_01a_PackAlbedoMetal",
+   "files": [
+    "Chap04_GameplayProp_TarotBook_01a_PackAlbedoMetal.png"
+   ],
+   "container": "assets/asbres/stages/originalrespos/interactiveprop/chapter04/chap04_gameplayprop_tarotbook_01/texture/chap04_gameplayprop_tarotbook_01a_packalbedometal.tga",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Chap04_GameplayProp_TarotBook_01a_PackNormalSmooth",
+   "files": [
+    "Chap04_GameplayProp_TarotBook_01a_PackNormalSmooth.png"
+   ],
+   "container": "assets/asbres/stages/originalrespos/interactiveprop/chapter04/chap04_gameplayprop_tarotbook_01/texture/chap04_gameplayprop_tarotbook_01a_packnormalsmooth.tga",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Chap04_GameplayProp_TarotBook_01b_PackAlbedoMetal",
+   "files": [
+    "Chap04_GameplayProp_TarotBook_01b_PackAlbedoMetal.png"
+   ],
+   "container": "assets/asbres/stages/originalrespos/interactiveprop/chapter04/chap04_gameplayprop_tarotbook_01/texture/chap04_gameplayprop_tarotbook_01b_packalbedometal.tga",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Chap04_GameplayProp_TarotBook_01b_PackNormalSmooth",
+   "files": [
+    "Chap04_GameplayProp_TarotBook_01b_PackNormalSmooth.png"
+   ],
+   "container": "assets/asbres/stages/originalrespos/interactiveprop/chapter04/chap04_gameplayprop_tarotbook_01/texture/chap04_gameplayprop_tarotbook_01b_packnormalsmooth.tga",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Chap04_GameplayProp_TarotBook_01b_Special",
+   "files": [
+    "Chap04_GameplayProp_TarotBook_01b_Special.png"
+   ],
+   "container": "assets/asbres/stages/originalrespos/interactiveprop/chapter04/chap04_gameplayprop_tarotbook_01/texture/chap04_gameplayprop_tarotbook_01b_special.tga",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "EntryTarotBookIcon",
+   "files": [
+    "EntryTarotBookIcon.png"
+   ],
+   "container": "assets/asbres/ui/materials/tarotbook/ui_tarotbookentry_1001_glitch.mat",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "HintLightCom",
+   "files": [
+    "HintLightCom.png"
+   ],
+   "container": "assets/asbres/ui/materials/tarotbook/ui_tarotbook_addtive_light.mat",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "HollowGlow",
+   "files": [
+    "HollowGlow.png"
+   ],
+   "container": "assets/asbres/ui/tarotbook/widget/tarotbookguideline.prefab",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "Outline2px42R@3x",
+   "files": [
+    "Outline2px42R@3x.png"
+   ],
+   "container": "assets/asbres/ui/materials/tarotbook/ui_tarotbooksiri_1002_ring.mat",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBBookletCoverPageBg",
+   "files": [
+    "TBBookletCoverPageBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbbookletcoverpagebg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBBookletCoverPageBgPattern",
+   "files": [
+    "TBBookletCoverPageBgPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbbookletcoverpagebgpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBBookletCoverPageDecoItem",
+   "files": [
+    "TBBookletCoverPageDecoItem.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbbookletcoverpagedecoitem.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBBookletEndPageDecoPattern",
+   "files": [
+    "TBBookletEndPageDecoPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbbookletendpagedecopattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBBtnCloseIcon",
+   "files": [
+    "TBBtnCloseIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbbtncloseicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBCardUpDecoDotBg",
+   "files": [
+    "TBCardUpDecoDotBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbcardupdecodotbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBCardUpDecoHalfCircle",
+   "files": [
+    "TBCardUpDecoHalfCircle.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbcardupdecohalfcircle.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBCardUpLightIcon",
+   "files": [
+    "TBCardUpLightIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbcarduplighticon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBCardUpLightStar",
+   "files": [
+    "TBCardUpLightStar.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbcarduplightstar.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBCardUpPattern",
+   "files": [
+    "TBCardUpPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbcarduppattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBCardUpStarOutline",
+   "files": [
+    "TBCardUpStarOutline.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbcardupstaroutline.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBDiamondPattern",
+   "files": [
+    "TBDiamondPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbdiamondpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBEnergyHintBg",
+   "files": [
+    "TBEnergyHintBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbenergyhintbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBEnergyHintBgPattern",
+   "files": [
+    "TBEnergyHintBgPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbenergyhintbgpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBEnergyHintDecoItem",
+   "files": [
+    "TBEnergyHintDecoItem.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbenergyhintdecoitem.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBEnergyHintDecoPattern",
+   "files": [
+    "TBEnergyHintDecoPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbenergyhintdecopattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBEnergyHintStarDeco1",
+   "files": [
+    "TBEnergyHintStarDeco1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbenergyhintstardeco1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalog13BgCardMask",
+   "files": [
+    "TBMainCatalog13BgCardMask.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbmaincatalog13bgcardmask.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogBg",
+   "files": [
+    "TBMainCatalogBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbmaincatalogbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogBgDeco",
+   "files": [
+    "TBMainCatalogBgDeco.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbmaincatalogbgdeco.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogItem13Mask",
+   "files": [
+    "TBMainCatalogItem13Mask.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbmaincatalogitem13mask.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogItemMask",
+   "files": [
+    "TBMainCatalogItemMask.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbmaincatalogitemmask.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum1",
+   "files": [
+    "TBMainCatalogNum1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum10",
+   "files": [
+    "TBMainCatalogNum10.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum10.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum11",
+   "files": [
+    "TBMainCatalogNum11.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum11.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum12",
+   "files": [
+    "TBMainCatalogNum12.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum12.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum2",
+   "files": [
+    "TBMainCatalogNum2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum3",
+   "files": [
+    "TBMainCatalogNum3.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum3.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum5",
+   "files": [
+    "TBMainCatalogNum5.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum5.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum6",
+   "files": [
+    "TBMainCatalogNum6.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum6.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum7",
+   "files": [
+    "TBMainCatalogNum7.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum7.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum8",
+   "files": [
+    "TBMainCatalogNum8.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum8.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBMainCatalogNum9",
+   "files": [
+    "TBMainCatalogNum9.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum9.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCardBgBack",
+   "files": [
+    "TBStarPanelCardBgBack.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcardbgback.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCardBgFront",
+   "files": [
+    "TBStarPanelCardBgFront.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcardbgfront.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCardCenterBgBack",
+   "files": [
+    "TBStarPanelCardCenterBgBack.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcardcenterbgback.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCardCenterBgItem",
+   "files": [
+    "TBStarPanelCardCenterBgItem.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcardcenterbgitem.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCardCenterItem",
+   "files": [
+    "TBStarPanelCardCenterItem.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcardcenteritem.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCardIcon1",
+   "files": [
+    "TBStarPanelCardIcon1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcardicon1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCenterCardBackBg",
+   "files": [
+    "TBStarPanelCenterCardBackBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcentercardbackbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCenterCardBg",
+   "files": [
+    "TBStarPanelCenterCardBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcentercardbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCenterCardIcon",
+   "files": [
+    "TBStarPanelCenterCardIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcentercardicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCenterCardMask",
+   "files": [
+    "TBStarPanelCenterCardMask.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcentercardmask.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelCenterCardOutline",
+   "files": [
+    "TBStarPanelCenterCardOutline.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcentercardoutline.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelStarItemCircle",
+   "files": [
+    "TBStarPanelStarItemCircle.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelstaritemcircle.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelStarItemEmptyStar",
+   "files": [
+    "TBStarPanelStarItemEmptyStar.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelstaritememptystar.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelStarItemLightStar",
+   "files": [
+    "TBStarPanelStarItemLightStar.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelstaritemlightstar.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelStarItemOutline4px",
+   "files": [
+    "TBStarPanelStarItemOutline4px.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelstaritemoutline4px.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBStarPanelStarLightItemOutline",
+   "files": [
+    "TBStarPanelStarLightItemOutline.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelstarlightitemoutline.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TBTitleDecoItem",
+   "files": [
+    "TBTitleDecoItem.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbtitledecoitem.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBookDecoItem",
+   "files": [
+    "TarotBookBookDecoItem.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbookdecoitem.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBookTabNum01",
+   "files": [
+    "TarotBookBookTabNum01.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotbookbooktabnum01.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBookTabNum02",
+   "files": [
+    "TarotBookBookTabNum02.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotbookbooktabnum02.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBookTabNum03",
+   "files": [
+    "TarotBookBookTabNum03.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotbookbooktabnum03.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBookTabNum05",
+   "files": [
+    "TarotBookBookTabNum05.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotbookbooktabnum05.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBookTabNum06",
+   "files": [
+    "TarotBookBookTabNum06.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotbookbooktabnum06.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnCheckBg",
+   "files": [
+    "TarotBookBtnCheckBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtncheckbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnCheckDecoCircle",
+   "files": [
+    "TarotBookBtnCheckDecoCircle.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtncheckdecocircle.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnComDecoIcon1",
+   "files": [
+    "TarotBookBtnComDecoIcon1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtncomdecoicon1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnComDecoIcon2",
+   "files": [
+    "TarotBookBtnComDecoIcon2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtncomdecoicon2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnDecoIcon",
+   "files": [
+    "TarotBookBtnDecoIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtndecoicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnDecoItem",
+   "files": [
+    "TarotBookBtnDecoItem.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtndecoitem.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnDecoPattern",
+   "files": [
+    "TarotBookBtnDecoPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtndecopattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnPattern",
+   "files": [
+    "TarotBookBtnPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtnpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnSwitchMailIcon",
+   "files": [
+    "TarotBookBtnSwitchMailIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtnswitchmailicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnSwitchMailOutline2px",
+   "files": [
+    "TarotBookBtnSwitchMailOutline2px.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtnswitchmailoutline2px.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnSwitchMailOutline3px",
+   "files": [
+    "TarotBookBtnSwitchMailOutline3px.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtnswitchmailoutline3px.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnTBCataStoryBgOutline",
+   "files": [
+    "TarotBookBtnTBCataStoryBgOutline.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtntbcatastorybgoutline.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnTBCataStoryFinishIcon",
+   "files": [
+    "TarotBookBtnTBCataStoryFinishIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtntbcatastoryfinishicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnTBCataStoryHintIcon",
+   "files": [
+    "TarotBookBtnTBCataStoryHintIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtntbcatastoryhinticon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnTBCataStoryLeftDecoIcon",
+   "files": [
+    "TarotBookBtnTBCataStoryLeftDecoIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtntbcatastoryleftdecoicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookBtnTBCataStoryRightDeco",
+   "files": [
+    "TarotBookBtnTBCataStoryRightDeco.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookbtntbcatastoryrightdeco.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_BackBg_Active",
+   "files": [
+    "TarotBookCard02_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_BackBg_UnActive",
+   "files": [
+    "TarotBookCard02_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_Banner_UnActive",
+   "files": [
+    "TarotBookCard02_Banner_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_banner_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard02_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard02_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_CenterCircle_Active",
+   "files": [
+    "TarotBookCard02_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_Character_Active",
+   "files": [
+    "TarotBookCard02_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_Character_UnActive",
+   "files": [
+    "TarotBookCard02_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_DecoItem_Active",
+   "files": [
+    "TarotBookCard02_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard02_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_MainCharacter01_Active",
+   "files": [
+    "TarotBookCard02_MainCharacter01_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_maincharacter01_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_MainCharacter02_Active",
+   "files": [
+    "TarotBookCard02_MainCharacter02_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_maincharacter02_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_MainCharacter_Active",
+   "files": [
+    "TarotBookCard02_MainCharacter_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_maincharacter_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard02_SpSymbol_UnActive",
+   "files": [
+    "TarotBookCard02_SpSymbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_spsymbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_BackBg_Active",
+   "files": [
+    "TarotBookCard03_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_BackBg_UnActive",
+   "files": [
+    "TarotBookCard03_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard03_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard03_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_CenterCircle_Active",
+   "files": [
+    "TarotBookCard03_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard03_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_Character_Active",
+   "files": [
+    "TarotBookCard03_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_Character_UnActive",
+   "files": [
+    "TarotBookCard03_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_DecoItem_Active",
+   "files": [
+    "TarotBookCard03_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard03_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_MainCharacter_Active",
+   "files": [
+    "TarotBookCard03_MainCharacter_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_maincharacter_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard03_Symbol_Active",
+   "files": [
+    "TarotBookCard03_Symbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_symbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_BackBg_Active",
+   "files": [
+    "TarotBookCard04_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_BackBg_UnActive",
+   "files": [
+    "TarotBookCard04_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard04_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard04_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_CenterCircle_Active",
+   "files": [
+    "TarotBookCard04_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard04_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_Character_Active",
+   "files": [
+    "TarotBookCard04_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_Character_UnActive",
+   "files": [
+    "TarotBookCard04_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_DecoItem_Active",
+   "files": [
+    "TarotBookCard04_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard04_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_SpSymbol_Active",
+   "files": [
+    "TarotBookCard04_SpSymbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_spsymbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard04_Symbol_Active",
+   "files": [
+    "TarotBookCard04_Symbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_symbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_BackBg_Active",
+   "files": [
+    "TarotBookCard05_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_BackBg_UnActive",
+   "files": [
+    "TarotBookCard05_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard05_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard05_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_CenterCircle_Active",
+   "files": [
+    "TarotBookCard05_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard05_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_Character_Active",
+   "files": [
+    "TarotBookCard05_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_Character_UnActive",
+   "files": [
+    "TarotBookCard05_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_DecoItem_Active",
+   "files": [
+    "TarotBookCard05_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard05_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_SpSymbol_UnActive",
+   "files": [
+    "TarotBookCard05_SpSymbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_spsymbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_Symbol_Active",
+   "files": [
+    "TarotBookCard05_Symbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_symbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard05_Symbol_UnActive",
+   "files": [
+    "TarotBookCard05_Symbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_symbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_BackBg_Active",
+   "files": [
+    "TarotBookCard06_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_BackBg_UnActive",
+   "files": [
+    "TarotBookCard06_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_Banner_Active",
+   "files": [
+    "TarotBookCard06_Banner_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_banner_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard06_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard06_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_CenterCircle_Active",
+   "files": [
+    "TarotBookCard06_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard06_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_Character_Active",
+   "files": [
+    "TarotBookCard06_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_Character_UnActive",
+   "files": [
+    "TarotBookCard06_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_DecoItem_Active",
+   "files": [
+    "TarotBookCard06_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard06_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_SpSymbol_Active",
+   "files": [
+    "TarotBookCard06_SpSymbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_spsymbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_SpSymbol_UnActive",
+   "files": [
+    "TarotBookCard06_SpSymbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_spsymbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard06_Symbol_Active",
+   "files": [
+    "TarotBookCard06_Symbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_symbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard07_BackBg",
+   "files": [
+    "TarotBookCard07_BackBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card07/tarotbookcard07_backbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard07_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard07_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card07/tarotbookcard07_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard07_CenterCircle_Active",
+   "files": [
+    "TarotBookCard07_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card07/tarotbookcard07_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard07_Character_UnActive",
+   "files": [
+    "TarotBookCard07_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card07/tarotbookcard07_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard07_DecoItem_Active",
+   "files": [
+    "TarotBookCard07_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card07/tarotbookcard07_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_BackBg_Active",
+   "files": [
+    "TarotBookCard08_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_BackBg_UnActive",
+   "files": [
+    "TarotBookCard08_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_Banner_Active",
+   "files": [
+    "TarotBookCard08_Banner_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_banner_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard08_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard08_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_CenterCircle_Active",
+   "files": [
+    "TarotBookCard08_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard08_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_Character_Active",
+   "files": [
+    "TarotBookCard08_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_Character_UnActive",
+   "files": [
+    "TarotBookCard08_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_DecoItem_Active",
+   "files": [
+    "TarotBookCard08_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard08_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_SpSymbol_UnActive",
+   "files": [
+    "TarotBookCard08_SpSymbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_spsymbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_Symbol_Active",
+   "files": [
+    "TarotBookCard08_Symbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_symbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard08_Symbol_UnActive",
+   "files": [
+    "TarotBookCard08_Symbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_symbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard09_BackBg_Active",
+   "files": [
+    "TarotBookCard09_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard09_BackBg_UnActive",
+   "files": [
+    "TarotBookCard09_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard09_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard09_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard09_CenterCircle_Active",
+   "files": [
+    "TarotBookCard09_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard09_Character_Active",
+   "files": [
+    "TarotBookCard09_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard09_Character_UnActive",
+   "files": [
+    "TarotBookCard09_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard09_DecoItem_Active",
+   "files": [
+    "TarotBookCard09_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard10_BackBg",
+   "files": [
+    "TarotBookCard10_BackBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card10/tarotbookcard10_backbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard10_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard10_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card10/tarotbookcard10_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard10_CenterCircle_Active",
+   "files": [
+    "TarotBookCard10_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card10/tarotbookcard10_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard10_Character_UnActive",
+   "files": [
+    "TarotBookCard10_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card10/tarotbookcard10_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard10_DecoItem_Active",
+   "files": [
+    "TarotBookCard10_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card10/tarotbookcard10_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_BackBg_Active",
+   "files": [
+    "TarotBookCard11_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_BackBg_UnActive",
+   "files": [
+    "TarotBookCard11_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_Banner_UnActive",
+   "files": [
+    "TarotBookCard11_Banner_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_banner_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard11_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard11_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_CenterCircle_Active",
+   "files": [
+    "TarotBookCard11_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard11_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_Character_Active",
+   "files": [
+    "TarotBookCard11_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_Character_UnActive",
+   "files": [
+    "TarotBookCard11_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_DecoItem_Active",
+   "files": [
+    "TarotBookCard11_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard11_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard11_Symbol_UnActive",
+   "files": [
+    "TarotBookCard11_Symbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_symbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_BackBg_Active",
+   "files": [
+    "TarotBookCard12_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_BackBg_UnActive",
+   "files": [
+    "TarotBookCard12_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard12_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard12_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_CenterCircle_Active",
+   "files": [
+    "TarotBookCard12_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard12_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_Character_Active",
+   "files": [
+    "TarotBookCard12_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_Character_UnActive",
+   "files": [
+    "TarotBookCard12_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_DecoItem_Active",
+   "files": [
+    "TarotBookCard12_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard12_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_SpSymbol_UnActive",
+   "files": [
+    "TarotBookCard12_SpSymbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_spsymbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_Symbol_Active",
+   "files": [
+    "TarotBookCard12_Symbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_symbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_Symbol_Active_02",
+   "files": [
+    "TarotBookCard12_Symbol_Active_02.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_symbol_active_02.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_Symbol_UnActive",
+   "files": [
+    "TarotBookCard12_Symbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_symbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard12_Symbol_UnActive_02",
+   "files": [
+    "TarotBookCard12_Symbol_UnActive_02.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_symbol_unactive_02.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_BackBg_Active",
+   "files": [
+    "TarotBookCard13_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_BackBg_UnActive",
+   "files": [
+    "TarotBookCard13_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_Banner_Active",
+   "files": [
+    "TarotBookCard13_Banner_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_banner_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_Banner_UnActive",
+   "files": [
+    "TarotBookCard13_Banner_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_banner_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard13_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_CenterBackCircle_UnActive",
+   "files": [
+    "TarotBookCard13_CenterBackCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_centerbackcircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_CenterCircle_Active",
+   "files": [
+    "TarotBookCard13_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_CenterCircle_UnActive",
+   "files": [
+    "TarotBookCard13_CenterCircle_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_centercircle_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_Character_Active",
+   "files": [
+    "TarotBookCard13_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_Character_UnActive",
+   "files": [
+    "TarotBookCard13_Character_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_character_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_DecoItem_Active",
+   "files": [
+    "TarotBookCard13_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_DecoItem_UnActive",
+   "files": [
+    "TarotBookCard13_DecoItem_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_decoitem_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_SpSymbol_Active",
+   "files": [
+    "TarotBookCard13_SpSymbol_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_spsymbol_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_SpSymbol_UnActive",
+   "files": [
+    "TarotBookCard13_SpSymbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_spsymbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard13_Symbol_UnActive",
+   "files": [
+    "TarotBookCard13_Symbol_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_symbol_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard14_ComBg",
+   "files": [
+    "TarotBookCard14_ComBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card14/tarotbookcard14_combg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard14_Famale",
+   "files": [
+    "TarotBookCard14_Famale.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card14/tarotbookcard14_famale.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard14_Male",
+   "files": [
+    "TarotBookCard14_Male.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card14/tarotbookcard14_male.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard1_BackBg_Active",
+   "files": [
+    "TarotBookCard1_BackBg_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_backbg_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard1_BackBg_UnActive",
+   "files": [
+    "TarotBookCard1_BackBg_UnActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_backbg_unactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard1_CenterBackCircle_Active",
+   "files": [
+    "TarotBookCard1_CenterBackCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_centerbackcircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard1_CenterCircle_Active",
+   "files": [
+    "TarotBookCard1_CenterCircle_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_centercircle_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard1_Character_Active",
+   "files": [
+    "TarotBookCard1_Character_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_character_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCard1_DecoItem_Active",
+   "files": [
+    "TarotBookCard1_DecoItem_Active.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_decoitem_active.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCardLevelUpDecoIcon",
+   "files": [
+    "TarotBookCardLevelUpDecoIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcardlevelupdecoicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCardTextureMask",
+   "files": [
+    "TarotBookCardTextureMask.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/tarotbookcardtexturemask.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartBookPaperBg",
+   "files": [
+    "TarotBookChartBookPaperBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartbookpaperbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartBookPaperBgLeft",
+   "files": [
+    "TarotBookChartBookPaperBgLeft.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartbookpaperbgleft.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartBookPaperBgShadow",
+   "files": [
+    "TarotBookChartBookPaperBgShadow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartbookpaperbgshadow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartBookPaperBgShadowR",
+   "files": [
+    "TarotBookChartBookPaperBgShadowR.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartbookpaperbgshadowr.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartBookPaperTopPatternLeft",
+   "files": [
+    "TarotBookChartBookPaperTopPatternLeft.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartbookpapertoppatternleft.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartBookPaperTopPatternRight",
+   "files": [
+    "TarotBookChartBookPaperTopPatternRight.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartbookpapertoppatternright.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartCataTabBg",
+   "files": [
+    "TarotBookChartCataTabBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartcatatabbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartCatalogBookPaperBgLeftDeco",
+   "files": [
+    "TarotBookChartCatalogBookPaperBgLeftDeco.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartcatalogbookpaperbgleftdeco.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartCatalogBookPaperBgRight",
+   "files": [
+    "TarotBookChartCatalogBookPaperBgRight.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartcatalogbookpaperbgright.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartCatalogCardTemp",
+   "files": [
+    "TarotBookChartCatalogCardTemp.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartcatalogcardtemp.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartTabBg",
+   "files": [
+    "TarotBookChartTabBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcharttabbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookChartTitleDeco",
+   "files": [
+    "TarotBookChartTitleDeco.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcharttitledeco.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCollectRewardDeco",
+   "files": [
+    "TarotBookCollectRewardDeco.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcollectrewarddeco.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCollectRewardDecoCenterCircle",
+   "files": [
+    "TarotBookCollectRewardDecoCenterCircle.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcollectrewarddecocentercircle.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCollectRewardMask",
+   "files": [
+    "TarotBookCollectRewardMask.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcollectrewardmask.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCollectRewardNumbg",
+   "files": [
+    "TarotBookCollectRewardNumbg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcollectrewardnumbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookComDotCircle",
+   "files": [
+    "TarotBookComDotCircle.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcomdotcircle.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookComHintPanelBg",
+   "files": [
+    "TarotBookComHintPanelBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcomhintpanelbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookComRoundBtn_BrownDecoR",
+   "files": [
+    "TarotBookComRoundBtn_BrownDecoR.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcomroundbtn_browndecor.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookComRoundBtn_BrownPattern",
+   "files": [
+    "TarotBookComRoundBtn_BrownPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcomroundbtn_brownpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookComRoundBtn_RedPattern",
+   "files": [
+    "TarotBookComRoundBtn_RedPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcomroundbtn_redpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookComToastStarDeco",
+   "files": [
+    "TarotBookComToastStarDeco.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcomtoaststardeco.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCornorBtnComOutlineLeft",
+   "files": [
+    "TarotBookCornorBtnComOutlineLeft.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcornorbtncomoutlineleft.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCrystalItemGlow",
+   "files": [
+    "TarotBookCrystalItemGlow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcrystalitemglow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookCrystalItemImg",
+   "files": [
+    "TarotBookCrystalItemImg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcrystalitemimg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookEnergyBg",
+   "files": [
+    "TarotBookEnergyBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookenergybg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideArrow",
+   "files": [
+    "TarotBookGuideArrow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguidearrow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideArrowTexture",
+   "files": [
+    "TarotBookGuideArrowTexture.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguidearrowtexture.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideClickFrame",
+   "files": [
+    "TarotBookGuideClickFrame.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguideclickframe.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideClickFrame_Glow",
+   "files": [
+    "TarotBookGuideClickFrame_Glow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguideclickframe_glow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideClickFrame_InnerGlow",
+   "files": [
+    "TarotBookGuideClickFrame_InnerGlow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguideclickframe_innerglow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideClickFrame_SolidBg",
+   "files": [
+    "TarotBookGuideClickFrame_SolidBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguideclickframe_solidbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideLight",
+   "files": [
+    "TarotBookGuideLight.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguidelight.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookGuideTalkFrame",
+   "files": [
+    "TarotBookGuideTalkFrame.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookguidetalkframe.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookIcon",
+   "files": [
+    "TarotBookIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tabicon/activity/tarotbookicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookIconFileClose",
+   "files": [
+    "TarotBookIconFileClose.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookiconfileclose.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookIconFileOpen",
+   "files": [
+    "TarotBookIconFileOpen.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookiconfileopen.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookIconWait",
+   "files": [
+    "TarotBookIconWait.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookiconwait.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookIconWaitLight",
+   "files": [
+    "TarotBookIconWaitLight.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookiconwaitlight.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMailStarIcon",
+   "files": [
+    "TarotBookMailStarIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmailstaricon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMainEntranceErrorDialogBg",
+   "files": [
+    "TarotBookMainEntranceErrorDialogBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainentranceerrordialogbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMainEntranceErrorDialogHintBg",
+   "files": [
+    "TarotBookMainEntranceErrorDialogHintBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainentranceerrordialoghintbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMainEntranceErrorDialogHintIcon",
+   "files": [
+    "TarotBookMainEntranceErrorDialogHintIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainentranceerrordialoghinticon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMainEntranceErrorIconEff",
+   "files": [
+    "TarotBookMainEntranceErrorIconEff.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainentranceerroriconeff.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMainEntranceSwitchIcon",
+   "files": [
+    "TarotBookMainEntranceSwitchIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainentranceswitchicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMainIconMail",
+   "files": [
+    "TarotBookMainIconMail.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainiconmail.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMainScreenFrame",
+   "files": [
+    "TarotBookMainScreenFrame.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainscreenframe.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMimiBookDecoItem2",
+   "files": [
+    "TarotBookMimiBookDecoItem2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmimibookdecoitem2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMimiBookDecoItem5",
+   "files": [
+    "TarotBookMimiBookDecoItem5.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmimibookdecoitem5.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookMimiTalkPanelBg",
+   "files": [
+    "TarotBookMimiTalkPanelBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmimitalkpanelbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookNextPageBtnBg",
+   "files": [
+    "TarotBookNextPageBtnBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooknextpagebtnbg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookOpenBookPatternL",
+   "files": [
+    "TarotBookOpenBookPatternL.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/tarotbookopenbookpatternl.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookOpenBookPatternL_Line",
+   "files": [
+    "TarotBookOpenBookPatternL_Line.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/tarotbookopenbookpatternl_line.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookOpenBookPatternL_Line2",
+   "files": [
+    "TarotBookOpenBookPatternL_Line2.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/tarotbookopenbookpatternl_line2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookOpenBookPatternR",
+   "files": [
+    "TarotBookOpenBookPatternR.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/tarotbookopenbookpatternr.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookOpenBookbg_Line",
+   "files": [
+    "TarotBookOpenBookbg_Line.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/tarotbookopenbookbg_line.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookOpenCrystalMainShadow",
+   "files": [
+    "TarotBookOpenCrystalMainShadow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookopencrystalmainshadow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp1LP1",
+   "files": [
+    "TarotBookPaperTemp1LP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp1lp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp1LP2",
+   "files": [
+    "TarotBookPaperTemp1LP2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp1lp2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp1RP1",
+   "files": [
+    "TarotBookPaperTemp1RP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp1rp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp1RP2",
+   "files": [
+    "TarotBookPaperTemp1RP2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp1rp2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp2RP1",
+   "files": [
+    "TarotBookPaperTemp2RP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp2rp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp2RP2",
+   "files": [
+    "TarotBookPaperTemp2RP2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp2rp2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp3LP1",
+   "files": [
+    "TarotBookPaperTemp3LP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp3lp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp3RP3",
+   "files": [
+    "TarotBookPaperTemp3RP3.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp3rp3.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp5LP1",
+   "files": [
+    "TarotBookPaperTemp5LP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp5lp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp5LRPattern",
+   "files": [
+    "TarotBookPaperTemp5LRPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp5lrpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp5RP1",
+   "files": [
+    "TarotBookPaperTemp5RP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp5rp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp6LP1",
+   "files": [
+    "TarotBookPaperTemp6LP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp6lp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp6LP1_1",
+   "files": [
+    "TarotBookPaperTemp6LP1_1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp6lp1_1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp6LP3",
+   "files": [
+    "TarotBookPaperTemp6LP3.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp6lp3.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp6RP1",
+   "files": [
+    "TarotBookPaperTemp6RP1.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp6rp1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookPaperTemp6RP2",
+   "files": [
+    "TarotBookPaperTemp6RP2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp6rp2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRealMainBg2",
+   "files": [
+    "TarotBookRealMainBg2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookrealmainbg2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRectCardIcon08",
+   "files": [
+    "TarotBookRectCardIcon08.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon08.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRectCardIcon12",
+   "files": [
+    "TarotBookRectCardIcon12.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon12.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRectCardIcon13",
+   "files": [
+    "TarotBookRectCardIcon13.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon13.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRewardAvatarMask",
+   "files": [
+    "TarotBookRewardAvatarMask.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookrewardavatarmask.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRewardDecoRect03",
+   "files": [
+    "TarotBookRewardDecoRect03.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookrewarddecorect03.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon01",
+   "files": [
+    "TarotBookRoundCardIcon01.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon01.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon04",
+   "files": [
+    "TarotBookRoundCardIcon04.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon04.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon05",
+   "files": [
+    "TarotBookRoundCardIcon05.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon05.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon06",
+   "files": [
+    "TarotBookRoundCardIcon06.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon06.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon07",
+   "files": [
+    "TarotBookRoundCardIcon07.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon07.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon08",
+   "files": [
+    "TarotBookRoundCardIcon08.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon08.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon09",
+   "files": [
+    "TarotBookRoundCardIcon09.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon09.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon10",
+   "files": [
+    "TarotBookRoundCardIcon10.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon10.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon11",
+   "files": [
+    "TarotBookRoundCardIcon11.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon11.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookRoundCardIcon12",
+   "files": [
+    "TarotBookRoundCardIcon12.png"
+   ],
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon12.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignBgLight",
+   "files": [
+    "TarotBookSignBgLight.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignbglight.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignBgPattern",
+   "files": [
+    "TarotBookSignBgPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignbgpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignDecoIcon",
+   "files": [
+    "TarotBookSignDecoIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksigndecoicon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignDecoLine",
+   "files": [
+    "TarotBookSignDecoLine.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksigndecoline.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignDotPattern",
+   "files": [
+    "TarotBookSignDotPattern.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksigndotpattern.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignLightLine",
+   "files": [
+    "TarotBookSignLightLine.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignlightline.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignLightStar",
+   "files": [
+    "TarotBookSignLightStar.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignlightstar.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignLineBg",
+   "files": [
+    "TarotBookSignLineBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignlinebg.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignLineEffect",
+   "files": [
+    "TarotBookSignLineEffect.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignlineeffect.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignLineOutlineGlow",
+   "files": [
+    "TarotBookSignLineOutlineGlow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignlineoutlineglow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignPageBg",
+   "files": [
+    "TarotBookSignPageBg.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignpagebg.jpg",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignPressCenterStar",
+   "files": [
+    "TarotBookSignPressCenterStar.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignpresscenterstar.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignPressCenterStarLight",
+   "files": [
+    "TarotBookSignPressCenterStarLight.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignpresscenterstarlight.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSignPressCircle2",
+   "files": [
+    "TarotBookSignPressCircle2.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignpresscircle2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookStarPanelBg3",
+   "files": [
+    "TarotBookStarPanelBg3.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/starpanel/tarotbookstarpanelbg3.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookStarPanelBgDeco2",
+   "files": [
+    "TarotBookStarPanelBgDeco2.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/starpanel/tarotbookstarpanelbgdeco2.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookStarPanelCircle1",
+   "files": [
+    "TarotBookStarPanelCircle1.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/starpanel/tarotbookstarpanelcircle1.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookStarPanelCircle4",
+   "files": [
+    "TarotBookStarPanelCircle4.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/starpanel/tarotbookstarpanelcircle4.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookStarPanelStar_Copy",
+   "files": [
+    "TarotBookStarPanelStar_Copy.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/starpanel/tarotbookstarpanelstar_copy.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookSubScreenFrame",
+   "files": [
+    "TarotBookSubScreenFrame.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksubscreenframe.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookToastIcon",
+   "files": [
+    "TarotBookToastIcon.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktoasticon.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookWikSelectRainbow",
+   "files": [
+    "TarotBookWikSelectRainbow.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookwikselectrainbow.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookWikiDataActive",
+   "files": [
+    "TarotBookWikiDataActive.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookwikidataactive.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "TarotBookWikiDataOutline",
+   "files": [
+    "TarotBookWikiDataOutline.png"
+   ],
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookwikidataoutline.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "UI3D_TarotBookBg10",
+   "files": [
+    "UI3D_TarotBookBg10.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg10.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "UI3D_TarotBookBg11",
+   "files": [
+    "UI3D_TarotBookBg11.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg11.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "UI3D_TarotBookBg15",
+   "files": [
+    "UI3D_TarotBookBg15.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg15.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "UI3D_TarotBookBg18",
+   "files": [
+    "UI3D_TarotBookBg18.png"
+   ],
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg18.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "UI_Special_1087_TarotBook",
+   "files": [
+    "UI_Special_1087_TarotBook.png"
+   ],
+   "container": "assets/asbres/ui/ui_texture/special/ui_special_1087_tarotbook.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "UI_TarotBookWiki_1001_Data",
+   "files": [
+    "UI_TarotBookWiki_1001_Data.png"
+   ],
+   "container": "assets/asbres/ui/ui_texture/special/ui_tarotbookwiki_1001_data.png",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "WEff_Noise_11_02",
+   "files": [
+    "WEff_Noise_11_02.png"
+   ],
+   "container": "assets/asbres/ui/materials/tarotbook/ui_tarotbook_1036_wenli.mat",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "sactx-1024x1024-BC7-TarotBookBookletPage-45eccf76",
+   "files": [
+    "sactx-1024x1024-BC7-TarotBookBookletPage-45eccf76.png"
+   ],
+   "container": "assets/asbres/ui/tarotbook/_autogen/tarotbookbookletpage.spriteatlas",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "sactx-2048x2048-BC7-TarotBookOpenMainPage-3863994d",
+   "files": [
+    "sactx-2048x2048-BC7-TarotBookOpenMainPage-3863994d.png"
+   ],
+   "container": "assets/asbres/ui/tarotbook/_autogen/tarotbookopenmainpage.spriteatlas",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "sactx-512x1024-BC7-TarotBookQuestRewardPage-aa3a1c07",
+   "files": [
+    "sactx-512x1024-BC7-TarotBookQuestRewardPage-aa3a1c07.png"
+   ],
+   "container": "assets/asbres/ui/tarotbook/_autogen/tarotbookquestrewardpage.spriteatlas",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "name": "sactx-512x512-BC7-TarotBookMainEntrancePage-fdf3ef07",
+   "files": [
+    "sactx-512x512-BC7-TarotBookMainEntrancePage-fdf3ef07.png"
+   ],
+   "container": "assets/asbres/ui/tarotbook/_autogen/tarotbookmainentrancepage.spriteatlas",
+   "sizes": [
+    [
+     null,
+     null
+    ]
+   ]
+  }
+ ],
+ "missingList": [
+  {
+   "name": "100101",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100101.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "100105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100105.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "100201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100201.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "100204",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100204.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "100205",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100205.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "100301",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100301.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "100305",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100305.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "100401",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100401.png",
+   "block": "d7764a2956685d29298950b6f2795d40.block"
+  },
+  {
+   "name": "100403",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100403.png",
+   "block": "d7764a2956685d29298950b6f2795d40.block"
+  },
+  {
+   "name": "100405",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100405.png",
+   "block": "d7764a2956685d29298950b6f2795d40.block"
+  },
+  {
+   "name": "100501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/100501.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "10101",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10101.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "10104",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10104.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "10201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10201.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "10204",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10204.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "10302",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10302.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "10305",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10305.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "10404",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10404.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "10502",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10502.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "10504",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10504.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "10505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/10505.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "10_Nikadory",
+   "container": "assets/asbres/spriteoutput/tarotbooktitanicon/10_nikadory.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "110103_2",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110103_2.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "110201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110201.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "110202",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110202.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "110203_2",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110203_2.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "110303",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110303.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "110305",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110305.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "110402",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110402.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "110404",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110404.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "110501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110501.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "110503",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110503.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "110505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/110505.png",
+   "block": "579a595cfdc8470d4a9932613da0113b.block"
+  },
+  {
+   "name": "120101",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120101.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "120104",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120104.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "120105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120105.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "120201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120201.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "120205",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120205.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "120301",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120301.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "120303",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120303.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "120403",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120403.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "120405",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120405.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "120503",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/120503.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "13101",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13101.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13102",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13102.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13104",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13104.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13201.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13202",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13202.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13203",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13203.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13301",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13301.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13302",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13302.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13303",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13303.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13304",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13304.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13401",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13401.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13403",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13403.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13501.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13502",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13502.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13503",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13503.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13504",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13504.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "13505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/13505.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "20103",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/20103.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "20105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/20105.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "20203",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/20203.png",
+   "block": "9be741b990fbb1ae487402ae0da4603d.block"
+  },
+  {
+   "name": "20502",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/20502.png",
+   "block": "4a21e3ec5741711cefb31da1390e4b19.block"
+  },
+  {
+   "name": "20503",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/20503.png",
+   "block": "4a21e3ec5741711cefb31da1390e4b19.block"
+  },
+  {
+   "name": "20505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/20505.png",
+   "block": "4a21e3ec5741711cefb31da1390e4b19.block"
+  },
+  {
+   "name": "30101",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30101.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "30301_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30301_1.png",
+   "block": "4a21e3ec5741711cefb31da1390e4b19.block"
+  },
+  {
+   "name": "30301_2",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30301_2.png",
+   "block": "4a21e3ec5741711cefb31da1390e4b19.block"
+  },
+  {
+   "name": "30305",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30305.png",
+   "block": "4a21e3ec5741711cefb31da1390e4b19.block"
+  },
+  {
+   "name": "30402",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30402.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30403_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30403_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30403_2",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30403_2.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30404_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30404_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30405",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30405.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30501.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30503_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30503_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30503_2",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30503_2.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "30505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/30505.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "40101",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40101.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "40302",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40302.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "40304",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40304.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "40304_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40304_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "40305",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40305.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "40401",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40401.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "40402",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40402.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "40403",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40403.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "40403_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40403_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "40404",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40404.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "40405",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40405.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "40405_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40405_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "40501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40501.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "40502",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40502.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "40505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/40505.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "50103",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50103.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "50105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50105.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "50202",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50202.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50204",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50204.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50205",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50205.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50301",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50301.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50304",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50304.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50401",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50401.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50403",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50403.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50405",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50405.png",
+   "block": "a3886639b9f09fe9468ff7bfc2b02266.block"
+  },
+  {
+   "name": "50501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50501.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "50503",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/50503.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "60102",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60102.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "60105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60105.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "60202",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60202.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "60204",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60204.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "60301",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60301.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "60303",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60303.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "60305",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60305.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "60402",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60402.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "60405",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/60405.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "70102",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70102.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "70105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70105.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "70201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70201.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "70205",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70205.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "70302",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70302.png",
+   "block": "94ba3429c11869a2c6cf246129aeca7c.block"
+  },
+  {
+   "name": "70304",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70304.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "70402",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70402.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "70404",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70404.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "70405",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70405.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "70501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70501.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "70502",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70502.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "70503",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/70503.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "80102",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80102.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "80105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80105.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "80201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80201.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "80204",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80204.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "80301",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80301.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "80305",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80305.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "80401",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80401.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "80404",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80404.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "80503",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80503.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "80505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/80505.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "90101",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90101.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "90103",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90103.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "90105",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90105.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "90201",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90201.png",
+   "block": "acf370cc8794bbb3e302b71ca5a5931c.block"
+  },
+  {
+   "name": "90204",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90204.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "90301",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90301.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "90302",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90302.png",
+   "block": "a61562a2966f3d619a27cb2942e0e72c.block"
+  },
+  {
+   "name": "90402",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90402.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "90403",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90403.png",
+   "block": "da92c02d389f5194dd9b0de345839580.block"
+  },
+  {
+   "name": "90501",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90501.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "90504",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90504.png",
+   "block": "eaaf099d956a576da7715151addfd674.block"
+  },
+  {
+   "name": "90505",
+   "container": "assets/asbres/spriteoutput/tarotbook/storypic/90505.png",
+   "block": "7b945720d7216ceb7e832bdc944199d3.block"
+  },
+  {
+   "name": "BtnTarotBookRewardBg",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/btntarotbookrewardbg.png",
+   "block": "7f70b3e82276393119aff7329dc8c523.block"
+  },
+  {
+   "name": "Eff_Noise_13_RGB",
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/materials/ui3d_tarotbook_1048_uvmove.mat",
+   "block": "b5983888cf01c04d983e6b476f50311d.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_300 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_300.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_310 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_310.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_320 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_320.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_330 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_330.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_340 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_340.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_350 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_350.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_360 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_360.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CHT_SDF_TarotBook_370 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cht_sdf_tarotbook_370.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook.asset",
+   "block": "d8065ead4e729268138c796409b12a7f.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_300 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_300.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_310 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_310.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_320 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_320.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_330 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_330.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_340 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_340.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_350 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_350.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_360 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_360.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_CN_SDF_TarotBook_370 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_cn_sdf_tarotbook_370.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_DE_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_de_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_EN_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_en_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_ES_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_es_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_FR_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_fr_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_ID_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_id_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_300 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_310 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook_310.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_320 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook_320.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_330 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook_330.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_340 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook_340.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_350 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook_350.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_360 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook_360.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_JP_SDF_TarotBook_370 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_jp_sdf_tarotbook_370.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_300 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_310 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook_310.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_320 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook_320.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_330 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook_330.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_340 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook_340.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_350 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook_350.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_360 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook_360.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_KR_SDF_TarotBook_370 Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_kr_sdf_tarotbook_370.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_PT_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_pt_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_RU_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_ru_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_TH_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_th_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "RPG_VI_SDF_TarotBook Atlas",
+   "container": "assets/asbres/spriteoutput/ui/fonts/sdffonts/text3d/tarotbook/rpg_vi_sdf_tarotbook.asset",
+   "block": "26c347d519581601daffbfd03c60be6a.block"
+  },
+  {
+   "name": "TBBookletEndPageDeco",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbbookletendpagedeco.png",
+   "block": "155723e1b94605486a3c3f599568447f.block"
+  },
+  {
+   "name": "TBMainCatalogNum4",
+   "container": "assets/asbres/spriteoutput/tarotbook/tbmaincatalognum4.png",
+   "block": "4e5c08e2fbdcd26fbdaf7db7571fe9f7.block"
+  },
+  {
+   "name": "TBStarPanelCenterCardSelectOutline",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcentercardselectoutline.png",
+   "block": "155723e1b94605486a3c3f599568447f.block"
+  },
+  {
+   "name": "TBStarPanelCenterCardShadow",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tbstarpanelcentercardshadow.png",
+   "block": "155723e1b94605486a3c3f599568447f.block"
+  },
+  {
+   "name": "TarotBookBookTabNum04",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotbookbooktabnum04.png",
+   "block": "fd9f2d6ec9f65583c84790084dc4880c.block"
+  },
+  {
+   "name": "TarotBookCard02_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_banner_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard02_CenterCircle_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_centercircle_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard02_SpSymbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_spsymbol_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard02_Symbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_symbol_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard02_Symbol_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card02/tarotbookcard02_symbol_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard03_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_banner_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard03_Banner_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_banner_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard03_SpSymbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_spsymbol_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard03_SpSymbol_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_spsymbol_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard03_Symbol_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card03/tarotbookcard03_symbol_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard04_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_banner_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard04_Banner_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_banner_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard04_SpSymbol_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_spsymbol_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard04_Symbol_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card04/tarotbookcard04_symbol_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard05_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_banner_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard05_Banner_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_banner_unactive.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard05_SpSymbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card05/tarotbookcard05_spsymbol_active.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookCard06_Banner_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_banner_unactive.png",
+   "block": "8ab34b3d4f8729dbc323709ba536e644.block"
+  },
+  {
+   "name": "TarotBookCard06_Symbol_Active_02",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_symbol_active_02.png",
+   "block": "8ab34b3d4f8729dbc323709ba536e644.block"
+  },
+  {
+   "name": "TarotBookCard06_Symbol_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card06/tarotbookcard06_symbol_unactive.png",
+   "block": "8ab34b3d4f8729dbc323709ba536e644.block"
+  },
+  {
+   "name": "TarotBookCard07_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card07/tarotbookcard07_banner_active.png",
+   "block": "11d0540db33be5765e17c9fb8968646c.block"
+  },
+  {
+   "name": "TarotBookCard07_Character_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card07/tarotbookcard07_character_active.png",
+   "block": "11d0540db33be5765e17c9fb8968646c.block"
+  },
+  {
+   "name": "TarotBookCard08_Banner_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_banner_unactive.png",
+   "block": "c59fd6f5cfb08dc3b717c37af37c5356.block"
+  },
+  {
+   "name": "TarotBookCard08_SpSymbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card08/tarotbookcard08_spsymbol_active.png",
+   "block": "7111d5fab2688f603d0a7f789c1534b2.block"
+  },
+  {
+   "name": "TarotBookCard09_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card09/tarotbookcard09_banner_active.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookCard10_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card10/tarotbookcard10_banner_active.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookCard10_Character_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card10/tarotbookcard10_character_active.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookCard11_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_banner_active.png",
+   "block": "abbbf4b5a8f7261cba281a8705a94d05.block"
+  },
+  {
+   "name": "TarotBookCard11_SpSymbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_spsymbol_active.png",
+   "block": "abbbf4b5a8f7261cba281a8705a94d05.block"
+  },
+  {
+   "name": "TarotBookCard11_SpSymbol_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_spsymbol_unactive.png",
+   "block": "abbbf4b5a8f7261cba281a8705a94d05.block"
+  },
+  {
+   "name": "TarotBookCard11_Symbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card11/tarotbookcard11_symbol_active.png",
+   "block": "abbbf4b5a8f7261cba281a8705a94d05.block"
+  },
+  {
+   "name": "TarotBookCard12_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_banner_active.png",
+   "block": "8ab34b3d4f8729dbc323709ba536e644.block"
+  },
+  {
+   "name": "TarotBookCard12_Banner_UnActive",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_banner_unactive.png",
+   "block": "8ab34b3d4f8729dbc323709ba536e644.block"
+  },
+  {
+   "name": "TarotBookCard12_SpSymbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card12/tarotbookcard12_spsymbol_active.png",
+   "block": "8ab34b3d4f8729dbc323709ba536e644.block"
+  },
+  {
+   "name": "TarotBookCard13_Symbol_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card13/tarotbookcard13_symbol_active.png",
+   "block": "155723e1b94605486a3c3f599568447f.block"
+  },
+  {
+   "name": "TarotBookCard1_Banner_Active",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_banner_active.png",
+   "block": "11d0540db33be5765e17c9fb8968646c.block"
+  },
+  {
+   "name": "TarotBookCard1_ComBg",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_combg.png",
+   "block": "11d0540db33be5765e17c9fb8968646c.block"
+  },
+  {
+   "name": "TarotBookCard1_ComDecoItem",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcard/card01/tarotbookcard1_comdecoitem.png",
+   "block": "11d0540db33be5765e17c9fb8968646c.block"
+  },
+  {
+   "name": "TarotBookCardLevelUpDecoPattern",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcardlevelupdecopattern.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookChartCatalogBookPaperBgLeft",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookchartcatalogbookpaperbgleft.png",
+   "block": "abbbf4b5a8f7261cba281a8705a94d05.block"
+  },
+  {
+   "name": "TarotBookCloseCrystalShadow",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookclosecrystalshadow.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookComRoundBtn_BrownDecoL",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcomroundbtn_browndecol.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookCrystalItemIcon",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcrystalitemicon.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookCrystalItemImgmask",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookcrystalitemimgmask.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookMainScreenFrame2",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmainscreenframe2.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "TarotBookMimiTalkDeco",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookmimitalkdeco.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookOpenBookCardBg",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookopenbookcardbg.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookPaperTemp3LEye",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp3leye.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookPaperTemp3LP2",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp3lp2.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookPaperTemp3REye",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp3reye.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookPaperTemp3RP1",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp3rp1.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookPaperTemp3RP2",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp3rp2.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookPaperTemp6LP2",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp6lp2.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookPaperTemp6RP3",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooktemplate/tarotbookpapertemp6rp3.png",
+   "block": "de5cfae28f48c9caec962b87af27acc0.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon01",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon01.png",
+   "block": "bd0a987a30324cc533f1f30050c8b4de.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon02",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon02.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon02_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon02_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon03",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon03.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon03_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon03_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon04",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon04.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon05",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon05.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon06",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon06.png",
+   "block": "fd9f2d6ec9f65583c84790084dc4880c.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon07",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon07.png",
+   "block": "4e5c08e2fbdcd26fbdaf7db7571fe9f7.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon09",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon09.png",
+   "block": "4e5c08e2fbdcd26fbdaf7db7571fe9f7.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon10",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon10.png",
+   "block": "4e5c08e2fbdcd26fbdaf7db7571fe9f7.block"
+  },
+  {
+   "name": "TarotBookRectCardIcon11",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/catalogueicon/tarotbookrectcardicon11.png",
+   "block": "4e5c08e2fbdcd26fbdaf7db7571fe9f7.block"
+  },
+  {
+   "name": "TarotBookRewardBg",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookrewardbg.png",
+   "block": "9699c58b0c523906c8f1763adace952b.block"
+  },
+  {
+   "name": "TarotBookRewardDecoRect",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookrewarddecorect.png",
+   "block": "7f70b3e82276393119aff7329dc8c523.block"
+  },
+  {
+   "name": "TarotBookRewardDecoRect02",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbookrewarddecorect02.png",
+   "block": "7f70b3e82276393119aff7329dc8c523.block"
+  },
+  {
+   "name": "TarotBookRoundCardIcon02",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon02.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "TarotBookRoundCardIcon02_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon02_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "TarotBookRoundCardIcon03",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon03.png",
+   "block": "16779d3492d72f6bb739bfbd95c437dd.block"
+  },
+  {
+   "name": "TarotBookRoundCardIcon03_1",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon03_1.png",
+   "block": "572fc8d1b19f32f953e9f2984a972dee.block"
+  },
+  {
+   "name": "TarotBookRoundCardIcon13",
+   "container": "assets/asbres/spriteoutput/tarotbook/tarotcard/roundicon/tarotbookroundcardicon13.png",
+   "block": "543065f5cf67482dfaa88006a37170f2.block"
+  },
+  {
+   "name": "TarotBookSignLineOutline",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignlineoutline.png",
+   "block": "20daebcf1ad3af52070ffbc267f9db66.block"
+  },
+  {
+   "name": "TarotBookSignPressCenterIcon",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksignpresscentericon.png",
+   "block": "20daebcf1ad3af52070ffbc267f9db66.block"
+  },
+  {
+   "name": "TarotBookStarPanelBg2",
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/starpanel/tarotbookstarpanelbg2.png",
+   "block": "b5983888cf01c04d983e6b476f50311d.block"
+  },
+  {
+   "name": "TarotBookStarPanelBgDeco3",
+   "container": "assets/asbres/ui/ui3d/tarotbook/_dependencies/texture/starpanel/tarotbookstarpanelbgdeco3.png",
+   "block": "9497e32c47e859c8911353a82d0eca3e.block"
+  },
+  {
+   "name": "TarotBookSubScreenFrame01",
+   "container": "assets/asbres/spriteoutput/ui/tarotbook/tarotbooksubscreenframe01.png",
+   "block": "2cabdd8d8b3e3dbfd368341818e9f273.block"
+  },
+  {
+   "name": "UI3D_TarotBookBg1",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg1.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookBg19",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg19.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookBg2",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg2.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookBg5",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg5.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookBg6",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg6.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookBg7",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg7.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookBg9",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookbg9.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookMimi1",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookmimi1.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI3D_TarotBookMimi2",
+   "container": "assets/asbres/ui/ui3d/tarotbook/textures/ui3d_tarotbookmimi2.png",
+   "block": "c7b2f65d4c4cf68f6019a10f5c535d2f.block"
+  },
+  {
+   "name": "UI_Special_1100_TarotBook",
+   "container": "assets/asbres/ui/ui_texture/special/ui_special_1100_tarotbook.png",
+   "block": "ca4e97e51feb4bbb4f42518dee595d93.block"
+  },
+  {
+   "name": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028",
+   "container": "assets/asbres/ui/tarotbook/_autogen/tarotbookmimitalkpage.spriteatlas",
+   "block": "4bd2321be0095e80f46314d582e6943d.block"
+  },
+  {
+   "name": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422",
+   "container": "assets/asbres/ui/tarotbook/_autogen/tarotbookrealmainpage.spriteatlas",
+   "block": "5aa0b77139b8d512deb7c77044e1cfdb.block"
+  }
+ ]
+}

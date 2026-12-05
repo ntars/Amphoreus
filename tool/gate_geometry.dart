@@ -14,9 +14,56 @@ library;
 import 'dart:io';
 import 'lib/gate_io.dart';
 
+/// 从生成器输出里挑出**能说明原因**的那一行。
+///
+/// 生成器先打 `WROTE <path>` 再打 `PASS/FAIL ...maxError=`，直接取第一条
+/// 非空行只会得到一串路径。优先级：含 `FAIL` > 含 `maxError` > 第一条非空。
+String _failReason(String out, String err) {
+  final List<String> lines = <String>[
+    ...out.split('\n'),
+    ...err.split('\n'),
+  ].map((String l) => l.trim()).where((String l) => l.isNotEmpty).toList();
+  for (final String l in lines) {
+    if (l.contains('FAIL')) return l;
+  }
+  for (final String l in lines) {
+    if (l.contains('maxError')) return l;
+  }
+  return lines.isEmpty ? '(无输出)' : lines.first;
+}
+
 void main(List<String> args) {
   final GateCli cli = GateCli.parse(args, name: 'gate_geometry');
   final Directory root = repoRoot();
+
+  // 现场重算，别读陈旧快照。
+  //
+  // 破坏测试：把 `app/data/states/entrance.json` 里根节点的 `abs.w` 从 1920
+  // 改成 1950，`gate_geometry` 仍然报 `maxError=0.0000` PASS——因为它比的是
+  // 两份**预生成的快照**（`geometry_abs.json` / `geometry_measured.json`），
+  // 源数据改了而快照没重跑，门禁看的是旧账。
+  //
+  // 这跟 R-AMP-18 是同一个病：产物与源脱钩，产物之间自洽有什么用。
+  //
+  // `gen_geometry_data.py` 是幂等的（重跑 md5 不变，已验证），所以每次比对前
+  // 现场重算一遍，代价几十毫秒，换来「改了源就一定被看见」。
+  final String python = Platform.environment['PYTHON'] ?? 'python3';
+  final ProcessResult regen = Process.runSync(
+    python,
+    <String>['${root.path}/tool/gen_geometry_data.py'],
+    workingDirectory: root.path,
+  );
+  if (regen.exitCode != 0) {
+    cli.report(
+      ok: false,
+      metrics: <String, Object?>{'states': 0, 'maxError': 'inf'},
+      // 生成器的断言信息打印在 **stdout**（`FAIL 节点数不一致: ...` /
+      // `PASS ... maxError=30.0000`），只取 stderr 会得到一句空原因。
+      detail: 'gen_geometry_data.py 退出 ${regen.exitCode}：'
+          '${_failReason(regen.stdout as String, regen.stderr as String)}',
+    );
+  }
+
   final List<dynamic>? expected = readJsonList(root, 'app/data/geometry_abs.json');
   final List<dynamic>? measured = readJsonList(root, 'app/data/geometry_measured.json');
 

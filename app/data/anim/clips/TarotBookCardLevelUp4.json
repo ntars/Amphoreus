@@ -12,7 +12,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -23,7 +25,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -34,7 +38,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -45,7 +51,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -56,7 +64,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -67,7 +77,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -78,7 +90,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -89,7 +103,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -100,7 +116,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -111,7 +129,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -122,7 +142,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -133,7 +155,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -144,7 +168,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -155,7 +181,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -166,7 +194,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -177,7 +207,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -188,7 +220,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -199,7 +233,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -210,7 +246,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -221,7 +259,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -232,7 +272,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -243,7 +285,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.65
+     "v": 0.65,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -254,7 +298,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -265,7 +311,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -276,7 +324,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -287,7 +337,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -298,7 +350,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -309,7 +363,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -320,7 +376,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -331,7 +389,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -342,7 +402,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -353,7 +415,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -364,7 +428,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -375,7 +441,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -386,7 +454,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -397,7 +467,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -408,7 +480,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -419,7 +493,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -430,7 +506,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -441,7 +519,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -452,7 +532,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -463,7 +545,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -474,7 +558,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -485,7 +571,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -496,7 +584,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -507,7 +597,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -518,7 +610,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -529,7 +623,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -540,7 +636,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -551,7 +649,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.65
+     "v": 0.65,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -562,7 +662,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -573,7 +675,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -584,7 +688,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -595,7 +701,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -606,7 +714,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -617,7 +727,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -628,7 +740,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -639,7 +753,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -650,7 +766,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -661,7 +779,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -672,7 +792,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -683,7 +805,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -694,7 +818,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -705,7 +831,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.65
+     "v": 0.65,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -716,7 +844,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -727,7 +857,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -738,7 +870,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -749,7 +883,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -760,7 +896,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -771,7 +909,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -782,7 +922,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -793,7 +935,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -804,7 +948,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.65
+     "v": 0.65,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -815,7 +961,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -826,7 +974,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -837,7 +987,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -848,7 +1000,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -859,7 +1013,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 1.0
+     "v": 1.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -870,7 +1026,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -881,7 +1039,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -892,7 +1052,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.65
+     "v": 0.65,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -903,7 +1065,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -914,7 +1078,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -925,7 +1091,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.012
+     "v": 0.012,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -936,7 +1104,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -947,7 +1117,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -958,7 +1130,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -969,7 +1143,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -980,7 +1156,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.65
+     "v": 0.65,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -991,7 +1169,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -1002,7 +1182,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -1013,7 +1195,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -1024,7 +1208,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   },
@@ -1035,7 +1221,9 @@
    "keyframes": [
     {
      "t": 0.0,
-     "v": 0.0
+     "v": 0.0,
+     "inSlope": 0.0,
+     "outSlope": 0.0
     }
    ]
   }

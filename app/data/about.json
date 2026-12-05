@@ -1,0 +1,37 @@
+{
+  "title": "Amphoreus · 翁法罗斯「如我所书」Web 复刻",
+  "subtitle": "非官方玩家二创 · 研究性复刻",
+  "facts": [
+    "本项目是非官方玩家二创作品。",
+    "本项目是研究性复刻，用于学习 Flutter Web 渲染与游戏 UI 结构分析。",
+    "本项目不用于任何商业用途。",
+    "本项目与米哈游（miHoYo / HoYoverse）无隶属、赞助或背书关系。",
+    "游戏素材版权归米哈游所有。",
+    "RPG_CN.ttf 不属于 MIT 许可。"
+  ],
+  "licenses": [
+    {
+      "layer": "代码（lib/ tool/ test/ web/）",
+      "license": "Apache-2.0",
+      "file": "LICENSE"
+    },
+    {
+      "layer": "原创文档（README.md docs/）",
+      "license": "MIT",
+      "file": "THIRD-PARTY.md"
+    },
+    {
+      "layer": "游戏素材（贴图/Spine/动画）",
+      "license": "不属于上述任何许可，版权归米哈游",
+      "file": "NOTICE"
+    },
+    {
+      "layer": "字体 RPG_CN.ttf",
+      "license": "不属于 MIT，版权归米哈游",
+      "file": "NOTICE"
+    }
+  ],
+  "noticeLink": "NOTICE",
+  "noAssetsInRepo": true,
+  "designNote": "世界模拟中的城邦起手数值（人口/秩序/信仰/潮汐）与地图配色方位为本作设计，不是官方数据。"
+}

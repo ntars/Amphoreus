@@ -1,2281 +1,2293 @@
 {
-"counts": {
-"identical": 146,
-"mismatch": 0,
-"project_missing": 0,
-"size_diff": 2,
-"unresolved": 53,
-"visual_identical": 34
-},
-"generatedFrom": "hsr_all_assets.sqlite3 + hsr-export-full (UnityPy)",
-"schema": "amphoreus/sprite-parity@1",
-"sprites": {
-"8007": {
-"detail": "official=64x64 project=2022x1972",
-"file": "8007-ef752554.png",
-"source": {
-"block": "9b813fbe2ee1954f5904f214b40f458f",
-"pathId": 6974577857447605281,
-"type": "Sprite"
-},
-"verdict": "size_diff"
-},
-"8008": {
-"detail": "official=160x186 project=2021x1972",
-"file": "8008-17856b7b.png",
-"source": {
-"block": "9b813fbe2ee1954f5904f214b40f458f",
-"pathId": 8681948699864736224,
-"type": "Sprite"
-},
-"verdict": "size_diff"
-},
-"AddIcon@3x": {
-"delta": 0.0,
-"detail": "14x14",
-"file": "addicon-3x-daf3d3ed.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 1910456222062203885,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"BtnTarotBookRewardBg": {
-"detail": "bundle unreadable (EOFError)",
-"file": "btntarotbookrewardbg-66a88063.png",
-"verdict": "unresolved"
-},
-"CardEventToast1CircleLight": {
-"delta": 0.0,
-"detail": "552x552",
-"file": "cardeventtoast1circlelight-4639fcc9.png",
-"source": {
-"block": "11d0540db33be5765e17c9fb8968646c",
-"pathId": 9014750660918465643,
-"type": "Texture2D"
-},
-"verdict": "identical"
-},
-"CircleGlow_01": {
-"delta": 0.0,
-"detail": "256x256",
-"file": "circleglow-01-49840129.png",
-"source": {
-"block": "77ee3f96b3abc2586c6ab39a8b937596",
-"pathId": 5945883022791541033,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"CircleGlow_06_Sliced": {
-"delta": 0.0,
-"detail": "256x256",
-"file": "circleglow-06-sliced-40744854.png",
-"source": {
-"block": "77ee3f96b3abc2586c6ab39a8b937596",
-"pathId": -3536194443012229204,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComBtnInnerOutline@3x": {
-"delta": 0.0,
-"detail": "50x50",
-"file": "combtninneroutline-3x-822aba2f.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 7189236855767480879,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircle22": {
-"delta": 0.0,
-"detail": "66x66",
-"file": "comcircle22-54c78f49.png",
-"source": {
-"block": "b77aa0d72ae7390a6130c25d95bc2ea1",
-"pathId": -241704216627220297,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircle36R": {
-"delta": 0.0,
-"detail": "78x78",
-"file": "comcircle36r-7d539562.png",
-"source": {
-"block": "b77aa0d72ae7390a6130c25d95bc2ea1",
-"pathId": -8105135775405020514,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame128R@3x": {
-"delta": 0.0,
-"detail": "258x258",
-"file": "comcircleframe128r-3x-2675f682.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -7875715903943734914,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame12R": {
-"delta": 0.0,
-"detail": "24x24",
-"file": "comcircleframe12r-fe31bc4e.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 4297185796901944398,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame15R@3x": {
-"delta": 0.0,
-"detail": "32x32",
-"file": "comcircleframe15r-3x-88a8f779.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -8881263986917046137,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame18RFHD": {
-"delta": 0.0,
-"detail": "42x42",
-"file": "comcircleframe18rfhd-aa988a47.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 8507958173286042183,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame20RHD": {
-"delta": 0.0,
-"detail": "40x40",
-"file": "comcircleframe20rhd-eab88408.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -4585623507978191880,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame25R": {
-"delta": 0.0,
-"detail": "50x50",
-"file": "comcircleframe25r-0e87ce86.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 2227717412609314438,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame30RFHD": {
-"delta": 0.0,
-"detail": "66x66",
-"file": "comcircleframe30rfhd-e315e076.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -3315501511195615350,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame32R@3x": {
-"delta": 0.0,
-"detail": "66x66",
-"file": "comcircleframe32r-3x-53b869bd.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -6596270530481383869,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame36RFHD": {
-"delta": 0.0,
-"detail": "78x78",
-"file": "comcircleframe36rfhd-a7dd3764.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 1166371691431802724,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame3R": {
-"delta": 0.0,
-"detail": "6x6",
-"file": "comcircleframe3r-644145bc.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -7213045568384353724,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame3R@3x": {
-"delta": 0.0,
-"detail": "8x8",
-"file": "comcircleframe3r-3x-360d8064.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -3910458275263250532,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComCircleFrame64R": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "comcircleframe64r-3a505048.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -8006747372133568584,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComRectShadow@3x": {
-"delta": 0.0,
-"detail": "48x48",
-"file": "comrectshadow-3x-d9ffb619.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -6863445171019691545,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComRoundCorner25R": {
-"delta": 0.0,
-"detail": "25x25",
-"file": "comroundcorner25r-57d47cac.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 3424127068635692204,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComRoundCorner26R": {
-"delta": 0.0,
-"detail": "66x62",
-"file": "comroundcorner26r-2e0bcb9d.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 2173620960015141789,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComTriangleArrow": {
-"delta": 0.0,
-"detail": "36x34",
-"file": "comtrianglearrow-1467ce83.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 4990999323986087555,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"CommonBgPatternCross": {
-"delta": 0.0,
-"detail": "11x11",
-"file": "commonbgpatterncross-ee8e59f0.png",
-"source": {
-"block": "edc8ca800a6805cb189b6f6cd9774552",
-"pathId": 4595069957897607664,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"CommonReward2": {
-"delta": 0.0,
-"detail": "107x112",
-"file": "commonreward2-e5fc683e.png",
-"source": {
-"block": "61ef03e68e2f8336615772fa8d3ee8b9",
-"pathId": -3843745655012747326,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"CommonTabIcon": {
-"delta": 0.498,
-"detail": "105x105",
-"file": "commontabicon-e8e86cfc.png",
-"source": {
-"block": "edc8ca800a6805cb189b6f6cd9774552",
-"pathId": 7056977432714702076,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"CommonTabUnderOutline4": {
-"delta": 0.0,
-"detail": "30x30",
-"file": "commontabunderoutline4-6837b0d9.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -8465509605931725017,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ComonBtnIconFrame": {
-"delta": 0.0,
-"detail": "42x42",
-"file": "comonbtniconframe-c1748d37.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -3931236740969565495,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"CurcorArrow": {
-"delta": 0.0,
-"detail": "100x100",
-"file": "curcorarrow-ef3e63f4.png",
-"source": {
-"block": "b77aa0d72ae7390a6130c25d95bc2ea1",
-"pathId": 2606277667799852020,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"CurcorChange": {
-"delta": 0.0,
-"detail": "40x40",
-"file": "curcorchange-d90cd3f3.png",
-"source": {
-"block": "b77aa0d72ae7390a6130c25d95bc2ea1",
-"pathId": -3890307730259104755,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"CurcorCircle": {
-"delta": 0.0,
-"detail": "78x78",
-"file": "curcorcircle-1d45c0ab.png",
-"source": {
-"block": "b77aa0d72ae7390a6130c25d95bc2ea1",
-"pathId": 5714268836073947307,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"CurcorDot": {
-"delta": 0.0,
-"detail": "20x20",
-"file": "curcordot-cb32bfe9.png",
-"source": {
-"block": "b77aa0d72ae7390a6130c25d95bc2ea1",
-"pathId": -8076109361227939817,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"DMCircleGlow": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "dmcircleglow-71a6f1b6.png",
-"source": {
-"block": "5e25f373b49b6d5dced118094f56352a",
-"pathId": -7626239079094874550,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"DMCircleOutGlow": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "dmcircleoutglow-2f936ace.png",
-"source": {
-"block": "5e25f373b49b6d5dced118094f56352a",
-"pathId": -1335598507592215246,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"DecoLine2px@3x": {
-"delta": 0.0,
-"detail": "6x6",
-"file": "decoline2px-3x-90d2ab42.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 60914436962167618,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"DecoLine2pxVertical@3x": {
-"delta": 0.0,
-"detail": "6x6",
-"file": "decoline2pxvertical-3x-337281c4.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 7933439895252664772,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"DotLineGridPattern": {
-"delta": 0.0,
-"detail": "96x96",
-"file": "dotlinegridpattern-1c9f1ad0.png",
-"source": {
-"block": "51ca1050b647abbcf63b004d6e882992",
-"pathId": -6758555675562810064,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"GradualLongLeft": {
-"delta": 0.0,
-"detail": "301x10",
-"file": "graduallongleft-a5f53f8a.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 1050239568172105610,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"GradualMini": {
-"delta": 0.0,
-"detail": "4x31",
-"file": "gradualmini-8bcf5e5e.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 1053523332224212574,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"GradualTalkBg": {
-"delta": 0.0,
-"detail": "111x34",
-"file": "gradualtalkbg-e7cc187d.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -7787317989812738173,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"HalfOutlineGlow2px28R@3x": {
-"delta": 0.0,
-"detail": "64x88",
-"file": "halfoutlineglow2px28r-3x-62c747b9.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 2103714591426430905,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"HollowGlowRect": {
-"delta": 0.0,
-"detail": "312x312",
-"file": "hollowglowrect-35be0176.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -4807413799336149366,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"HookIcon@3x": {
-"delta": 0.0,
-"detail": "63x50",
-"file": "hookicon-3x-28445b07.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -2778692130057771783,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconArrowTips": {
-"delta": 0.0,
-"detail": "16x14",
-"file": "iconarrowtips-b5af1384.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 2705546910939157380,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconAttributeIce": {
-"delta": 0.0,
-"detail": "95x112",
-"file": "iconattributeice-6792a020.png",
-"source": {
-"block": "cc90c97d6be1ec42f7f41f45be14f4cb",
-"pathId": -3126994952120344608,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"IconBtnBack": {
-"delta": 0.0,
-"detail": "48x46",
-"file": "iconbtnback-f02a55ce.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -960500690238199246,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconExclaimationMark": {
-"delta": 0.0,
-"detail": "21x48",
-"file": "iconexclaimationmark-0cc8f982.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 1278299545881082242,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconFind": {
-"delta": 0.0,
-"detail": "26x26",
-"file": "iconfind-7d2a05df.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -9031260514036614623,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconGetMarkInvert": {
-"delta": 0.0,
-"detail": "32x32",
-"file": "icongetmarkinvert-cdf87977.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 1213614171958573431,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconGlowStar@3x": {
-"delta": 0.0,
-"detail": "32x32",
-"file": "iconglowstar-3x-e6678930.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 4636502016911706416,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconInfo": {
-"delta": 0.0,
-"detail": "18x32",
-"file": "iconinfo-7cc2f543.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 6606260457596712259,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconLittleStar": {
-"delta": 0.0,
-"detail": "30x30",
-"file": "iconlittlestar-b36dc86e.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 1598804817351657582,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconProfessionMageMiddle": {
-"detail": "block not split",
-"file": "iconprofessionmagemiddle-d7a2a574.png",
-"verdict": "unresolved"
-},
-"IconSelectedArrow": {
-"delta": 0.0,
-"detail": "28x32",
-"file": "iconselectedarrow-bbac9039.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 2167712152543858745,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconSelectedArrowBg": {
-"delta": 0.0,
-"detail": "36x40",
-"file": "iconselectedarrowbg-331166fe.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -8697017151272347390,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconShadowStar@3x": {
-"delta": 0.0,
-"detail": "32x32",
-"file": "iconshadowstar-3x-0e6faed0.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -4022076417262989008,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"IconTimerOutline@3x": {
-"delta": 0.0,
-"detail": "36x36",
-"file": "icontimeroutline-3x-a3673c7f.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 7781992602880392319,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ImgShadow": {
-"delta": 0.0,
-"detail": "124x178",
-"file": "imgshadow-809b32e6.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 1975593411089740518,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"LightCom": {
-"delta": 0.0,
-"detail": "32x32",
-"file": "lightcom-ecedfac0.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -4558309732215814848,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"LightGlow": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "lightglow-98624ce1.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -1241766955835346145,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"LineDot5PxH": {
-"delta": 0.0,
-"detail": "39x2",
-"file": "linedot5pxh-30a118d1.png",
-"source": {
-"block": "e9ce257f31fc4a526e9f009b8e5fbec4",
-"pathId": 6336473726298691793,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"LineGlowSliced": {
-"delta": 0.0,
-"detail": "128x74",
-"file": "lineglowsliced-ff0d1c4a.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -2201143418897112138,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"LockIconFHD": {
-"delta": 0.0,
-"detail": "54x64",
-"file": "lockiconfhd-34a29ac8.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -6003516054714882760,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"MinusIcon": {
-"delta": 0.0,
-"detail": "15x3",
-"file": "minusicon-57a4d164.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 5861149606110613860,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline128R@3x": {
-"delta": 0.0,
-"detail": "258x258",
-"file": "outline128r-3x-7803e2b5.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 7378767899739284149,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline1px": {
-"delta": 0.0,
-"detail": "6x6",
-"file": "outline1px-ce3495c3.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 7709995126217807299,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline2px12R": {
-"delta": 0.0,
-"detail": "24x24",
-"file": "outline2px12r-e9fe5297.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 449041970048684695,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline2px18RFHD": {
-"delta": 0.0,
-"detail": "42x42",
-"file": "outline2px18rfhd-6ffbddba.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 9066669104672005562,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline2px24RHD": {
-"delta": 0.0,
-"detail": "52x52",
-"file": "outline2px24rhd-2fdf97ad.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -6988082756863367085,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline2px30RFHD": {
-"delta": 0.0,
-"detail": "66x66",
-"file": "outline2px30rfhd-fc6115ee.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -7051814684783089134,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline2px36RFHD": {
-"delta": 0.0,
-"detail": "78x78",
-"file": "outline2px36rfhd-dbbaeed7.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 4807284527900323543,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline2px@3x": {
-"delta": 0.0,
-"detail": "8x8",
-"file": "outline2px-3x-5d8d24d8.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -1092739062920193240,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline3px": {
-"delta": 0.0,
-"detail": "14x14",
-"file": "outline3px-b53b6e9d.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 6498167530547015325,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline4px101R@3x": {
-"delta": 0.0,
-"detail": "204x204",
-"file": "outline4px101r-3x-cef009b8.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -1045794745859705272,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline4px34RFHD": {
-"delta": 0.0,
-"detail": "72x72",
-"file": "outline4px34rfhd-22639111.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -3587176876837409041,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline4px36R@3x": {
-"delta": 0.0,
-"detail": "74x74",
-"file": "outline4px36r-3x-67f55481.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 3503348835897660545,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline4px40RFHD": {
-"delta": 0.0,
-"detail": "84x84",
-"file": "outline4px40rfhd-0107a5e9.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 3688407786565641705,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"Outline4pxCorner@3x": {
-"delta": 0.0,
-"detail": "12x12",
-"file": "outline4pxcorner-3x-03be8a51.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 5771279939474983505,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineComGlow": {
-"delta": 0.0,
-"detail": "78x78",
-"file": "outlinecomglow-53b04a2c.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -5082311072790104620,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineDot2px45R@3x": {
-"delta": 0.0,
-"detail": "90x90",
-"file": "outlinedot2px45r-3x-ea700a75.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 4266547771918518901,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineGlow7px39R@3x": {
-"delta": 0.0,
-"detail": "114x114",
-"file": "outlineglow7px39r-3x-356afae5.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -913778065764186853,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineGlow7px39RLeft@3x": {
-"delta": 0.0,
-"detail": "104x114",
-"file": "outlineglow7px39rleft-3x-2011d6c4.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -3004912932188444356,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineGlow7px@3x": {
-"delta": 0.0,
-"detail": "80x80",
-"file": "outlineglow7px-3x-32f8afb3.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 8324457836746158003,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineGlowCorner26R@3x": {
-"delta": 0.0,
-"detail": "82x82",
-"file": "outlineglowcorner26r-3x-193c1b48.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 966331461218868040,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineGlow_02": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "outlineglow-02-a150397d.png",
-"source": {
-"block": "77ee3f96b3abc2586c6ab39a8b937596",
-"pathId": 5638109116691921277,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineGlow_Gradient": {
-"delta": 0.0,
-"detail": "121x121",
-"file": "outlineglow-gradient-e58d864e.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 6738929585356637774,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"OutlineSquare": {
-"delta": 0.0,
-"detail": "30x30",
-"file": "outlinesquare-7c1603ba.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 8882428326570230714,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"PattenCharrot": {
-"delta": 0.0,
-"detail": "24x24",
-"file": "pattencharrot-908d3338.png",
-"source": {
-"block": "edc8ca800a6805cb189b6f6cd9774552",
-"pathId": 8835579158656267064,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"PattenComLine1px": {
-"delta": 0.0,
-"detail": "12x8",
-"file": "pattencomline1px-08f2977b.png",
-"source": {
-"block": "e9ce257f31fc4a526e9f009b8e5fbec4",
-"pathId": -4191143780393588603,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"PatternCrossLine2px84": {
-"delta": 0.0,
-"detail": "84x84",
-"file": "patterncrossline2px84-afc41f02.png",
-"source": {
-"block": "6aff47d29934563c1e796045341ccb20",
-"pathId": -580223636229857026,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"PatternDot2px48": {
-"delta": 0.0,
-"detail": "30x30",
-"file": "patterndot2px48-b72c3eff.png",
-"source": {
-"block": "6aff47d29934563c1e796045341ccb20",
-"pathId": 6111243998581243647,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"RogueMagicMainPageCustomEntrySelectOutline": {
-"delta": 0.0,
-"detail": "109x126",
-"file": "roguemagicmainpagecustomentryselectoutline-624964ea.png",
-"source": {
-"block": "2d207e0229f2e6a6a3d7dd7125c8b710",
-"pathId": 2416186836730340586,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"ShadowOutline2px30R@3x": {
-"delta": 0.0,
-"detail": "88x88",
-"file": "shadowoutline2px30r-3x-d6054f72.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 3762464700043186034,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TBBtnCloseIcon": {
-"delta": 0.0,
-"detail": "48x48",
-"file": "tbbtncloseicon-ac1eb2a1.png",
-"source": {
-"block": "20daebcf1ad3af52070ffbc267f9db66",
-"pathId": 9069971265516647073,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TBEnergyHintBgPattern": {
-"delta": 0.0,
-"detail": "23x26",
-"file": "tbenergyhintbgpattern-fa444283.png",
-"source": {
-"block": "20daebcf1ad3af52070ffbc267f9db66",
-"pathId": -2358583240417362563,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookBookDecoItem": {
-"delta": 0.49,
-"detail": "216x1055",
-"file": "tarotbookbookdecoitem-9dba9773.png",
-"source": {
-"block": "11d0540db33be5765e17c9fb8968646c",
-"pathId": -5926985301245990771,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookBtnAutoBg": {
-"delta": 0.0,
-"detail": "24x24",
-"file": "tarotbookbtnautobg-63607390.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -5486271799717032848,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnAutoIcon": {
-"delta": 0.0,
-"detail": "48x38",
-"file": "tarotbookbtnautoicon-35fe8dd7.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -7107789375315807703,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnAutoIconGlow": {
-"delta": 0.0,
-"detail": "69x55",
-"file": "tarotbookbtnautoiconglow-80e57c6a.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -7844669193195977834,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnAutoIconOutline": {
-"delta": 0.0,
-"detail": "56x44",
-"file": "tarotbookbtnautoiconoutline-d6fb0175.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 504456711524516213,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnAutoShadow": {
-"delta": 0.0,
-"detail": "96x67",
-"file": "tarotbookbtnautoshadow-a550d6a5.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 9009598439130977957,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnComDecoIcon1": {
-"delta": 0.0,
-"detail": "42x42",
-"file": "tarotbookbtncomdecoicon1-998204a6.png",
-"source": {
-"block": "11d0540db33be5765e17c9fb8968646c",
-"pathId": -7206287489777140902,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookBtnComDecoIcon2": {
-"delta": 0.0,
-"detail": "168x60",
-"file": "tarotbookbtncomdecoicon2-1be82156.png",
-"source": {
-"block": "11d0540db33be5765e17c9fb8968646c",
-"pathId": -1602109448546427222,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookBtnDecoIcon": {
-"delta": 0.0,
-"detail": "48x48",
-"file": "tarotbookbtndecoicon-a26f4df9.png",
-"source": {
-"block": "11d0540db33be5765e17c9fb8968646c",
-"pathId": 1710581289405337081,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnDecoPattern": {
-"delta": 0.0,
-"detail": "234x60",
-"file": "tarotbookbtndecopattern-122275c6.png",
-"source": {
-"block": "11d0540db33be5765e17c9fb8968646c",
-"pathId": -6887096191060964806,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceBg": {
-"delta": 0.0,
-"detail": "108x108",
-"file": "tarotbookbtnentrancebg-57bc8e76.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 6033388295876808310,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceBgGlow": {
-"delta": 0.0,
-"detail": "245x245",
-"file": "tarotbookbtnentrancebgglow-f2b8c26e.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 2817540383229657710,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceBgT2": {
-"delta": 0.0,
-"detail": "66x67",
-"file": "tarotbookbtnentrancebgt2-bc63bfb1.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 6676413621253423025,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceDecoBot": {
-"delta": 0.0,
-"detail": "96x36",
-"file": "tarotbookbtnentrancedecobot-70b276e6.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 7629499629271414502,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceDecoBotT2": {
-"delta": 0.0,
-"detail": "60x30",
-"file": "tarotbookbtnentrancedecobott2-03f50461.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -4037071616796329057,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceDecoCircle": {
-"delta": 0.0,
-"detail": "12x12",
-"file": "tarotbookbtnentrancedecocircle-381ad8b5.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 8091268974112331957,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceDecoCircleT2": {
-"delta": 0.0,
-"detail": "12x12",
-"file": "tarotbookbtnentrancedecocirclet2-f798f080.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -8744411349881778304,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceDecoTop": {
-"delta": 0.0,
-"detail": "84x29",
-"file": "tarotbookbtnentrancedecotop-819c4256.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -6947330983248806486,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceDecoTopT2": {
-"delta": 0.0,
-"detail": "60x24",
-"file": "tarotbookbtnentrancedecotopt2-9977e7bc.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 2433448848089671612,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnEntranceIcon": {
-"delta": 0.0,
-"detail": "108x108",
-"file": "tarotbookbtnentranceicon-b981c279.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -8444865370245939833,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnPattern": {
-"delta": 0.0,
-"detail": "444x444",
-"file": "tarotbookbtnpattern-14f6d5dd.png",
-"source": {
-"block": "11d0540db33be5765e17c9fb8968646c",
-"pathId": 6455240433541240285,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnReplayIcon": {
-"delta": 0.0,
-"detail": "46x46",
-"file": "tarotbookbtnreplayicon-47bdf230.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -2125917003502711344,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnReplayIconOutline": {
-"delta": 0.0,
-"detail": "52x52",
-"file": "tarotbookbtnreplayiconoutline-bc321132.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 4722707271169216818,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookBtnSwitchMailIcon": {
-"delta": 0.0,
-"detail": "115x107",
-"file": "tarotbookbtnswitchmailicon-febdb282.png",
-"source": {
-"block": "c50232a1ab1de307b96172719c905cab",
-"pathId": 5883281167368434306,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookBtnSwitchMailOutline2px": {
-"delta": 0.0,
-"detail": "96x96",
-"file": "tarotbookbtnswitchmailoutline2px-27dbfe2a.png",
-"source": {
-"block": "c50232a1ab1de307b96172719c905cab",
-"pathId": 6365281375240388600,
-"type": "Texture2D"
-},
-"verdict": "identical"
-},
-"TarotBookBtnSwitchMailOutline3px": {
-"delta": 0.0,
-"detail": "84x84",
-"file": "tarotbookbtnswitchmailoutline3px-6bfd0c70.png",
-"source": {
-"block": "c50232a1ab1de307b96172719c905cab",
-"pathId": -2303174452812795189,
-"type": "Texture2D"
-},
-"verdict": "identical"
-},
-"TarotBookChartBookPaperBg": {
-"delta": 0.0,
-"detail": "840x1096",
-"file": "tarotbookchartbookpaperbg-0195139b.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": -5731305657618343308,
-"type": "Texture2D"
-},
-"verdict": "identical"
-},
-"TarotBookChartBookPaperBgLeft": {
-"delta": 0.0,
-"detail": "836x1096",
-"file": "tarotbookchartbookpaperbgleft-752028d2.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": -7174613630072137938,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookChartBookPaperBgShadow": {
-"delta": 0.0,
-"detail": "200x765",
-"file": "tarotbookchartbookpaperbgshadow-4cafeaea.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 4776251600080464618,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookChartBookPaperBgShadowR": {
-"delta": 0.0,
-"detail": "131x958",
-"file": "tarotbookchartbookpaperbgshadowr-de5d5c1d.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 1525315956247452701,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookChartBookPaperTopPatternLeft": {
-"delta": 0.0,
-"detail": "840x52",
-"file": "tarotbookchartbookpapertoppatternleft-440caa3a.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 3677459486555810362,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookChartBookPaperTopPatternRight": {
-"delta": 0.0,
-"detail": "840x52",
-"file": "tarotbookchartbookpapertoppatternright-bcaa49dc.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 4347461781026392540,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookChartCataTabDeco": {
-"delta": 0.0,
-"detail": "132x72",
-"file": "tarotbookchartcatatabdeco-5eb74572.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -6200417379407054194,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookChartCataTabOutline": {
-"delta": 0.0,
-"detail": "300x106",
-"file": "tarotbookchartcatataboutline-02b5c401.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -8642255067601552385,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookChartTabBgShadow": {
-"delta": 0.0,
-"detail": "144x144",
-"file": "tarotbookcharttabbgshadow-29e941f4.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -7004156585969271284,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookCollectRewardDeco": {
-"delta": 0.675,
-"detail": "273x652",
-"file": "tarotbookcollectrewarddeco-96bf63d6.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": -5280308958886585302,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookCollectRewardDecoCenter": {
-"delta": 0.0,
-"detail": "238x239",
-"file": "tarotbookcollectrewarddecocenter-24ddb6a7.png",
-"source": {
-"block": "3d818c1209139a67ee004d96498bfeda",
-"pathId": 5682739141978994343,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookCollectRewardDecoCenterBg": {
-"delta": 0.0,
-"detail": "252x252",
-"file": "tarotbookcollectrewarddecocenterbg-82a0faae.png",
-"source": {
-"block": "3d818c1209139a67ee004d96498bfeda",
-"pathId": 1825166132951186094,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookCollectRewardDecoCenterBgCircle": {
-"delta": 0.0,
-"detail": "240x240",
-"file": "tarotbookcollectrewarddecocenterbgcircle-c048a6cc.png",
-"source": {
-"block": "3d818c1209139a67ee004d96498bfeda",
-"pathId": 5623699656552261324,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookCollectRewardDecoCenterCircle": {
-"delta": 0.412,
-"detail": "636x498",
-"file": "tarotbookcollectrewarddecocentercircle-1b2d43ba.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 4152721020449276858,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookCollectRewardNumbg": {
-"delta": 0.0,
-"detail": "192x151",
-"file": "tarotbookcollectrewardnumbg-a89845b2.png",
-"source": {
-"block": "c50232a1ab1de307b96172719c905cab",
-"pathId": 6158977019323893170,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookComHintPanelBg": {
-"delta": 0.0,
-"detail": "779x178",
-"file": "tarotbookcomhintpanelbg-5bf9118f.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 4676567131678642575,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookComRoundBtn_BrownDecoL": {
-"detail": "bundle unreadable (EOFError)",
-"file": "tarotbookcomroundbtn-browndecol-ad930dab.png",
-"verdict": "unresolved"
-},
-"TarotBookComRoundBtn_BrownDecoR": {
-"delta": 0.0,
-"detail": "45x47",
-"file": "tarotbookcomroundbtn-browndecor-c42bdef9.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 1166495923835756281,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookComRoundBtn_BrownPattern": {
-"delta": 0.0,
-"detail": "358x140",
-"file": "tarotbookcomroundbtn-brownpattern-37e8ae97.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": -1625984141422538391,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookComRoundBtn_RedPattern": {
-"delta": 0.0,
-"detail": "358x140",
-"file": "tarotbookcomroundbtn-redpattern-911e3f53.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 3964280436122599251,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookComToastStarDeco": {
-"delta": 0.0,
-"detail": "43x36",
-"file": "tarotbookcomtoaststardeco-ba2b9fce.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": 4082964663966080974,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookCornorBtnComOutlineLeft": {
-"delta": 0.0,
-"detail": "84x72",
-"file": "tarotbookcornorbtncomoutlineleft-9bf2b313.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": -2801351224106070803,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookCornorBtnComOutlineRight": {
-"delta": 0.0,
-"detail": "44x72",
-"file": "tarotbookcornorbtncomoutlineright-1b17df19.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -3878495570575744793,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookEndEntranceFinishBg": {
-"delta": 0.0,
-"detail": "91x92",
-"file": "tarotbookendentrancefinishbg-4d87a1a0.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 5540461354479493536,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookEndEntranceFinishIcon": {
-"delta": 0.0,
-"detail": "46x41",
-"file": "tarotbookendentrancefinishicon-cd87afa9.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -5177197863159443369,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookEntraBtnWaterShadow": {
-"delta": 0.0,
-"detail": "384x156",
-"file": "tarotbookentrabtnwatershadow-1454a488.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -9178120575297823880,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookEntraIcon1": {
-"delta": 0.0,
-"detail": "33x41",
-"file": "tarotbookentraicon1-b96ed335.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -8531579024784151349,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookEntraIcon2": {
-"delta": 0.0,
-"detail": "42x40",
-"file": "tarotbookentraicon2-0401b8c5.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -2310807531913590981,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookIcon": {
-"delta": 0.498,
-"detail": "85x101",
-"file": "tarotbookicon-8af7a8d8.png",
-"source": {
-"block": "bd0a987a30324cc533f1f30050c8b4de",
-"pathId": 8569275797342759128,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookIconCrystalMini": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookiconcrystalmini-f6045570.png",
-"verdict": "unresolved"
-},
-"TarotBookIconWaitProgress": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookiconwaitprogress-7d06c045.png",
-"verdict": "unresolved"
-},
-"TarotBookMailHint": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmailhint-54b4b71f.png",
-"verdict": "unresolved"
-},
-"TarotBookMailStarIcon": {
-"delta": 0.0,
-"detail": "36x36",
-"file": "tarotbookmailstaricon-02cdedfa.png",
-"source": {
-"block": "155723e1b94605486a3c3f599568447f",
-"pathId": -4366791497267146234,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookMainDecoRect": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmaindecorect-01f59c8d.png",
-"verdict": "unresolved"
-},
-"TarotBookMainDecoRing": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmaindecoring-7c1eff72.png",
-"verdict": "unresolved"
-},
-"TarotBookMainDownloadArrow": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmaindownloadarrow-da5a2d9a.png",
-"verdict": "unresolved"
-},
-"TarotBookMainDownloadBase": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmaindownloadbase-7c1dc38c.png",
-"verdict": "unresolved"
-},
-"TarotBookMainEntranceBtnLine": {
-"delta": 0.0,
-"detail": "264x12",
-"file": "tarotbookmainentrancebtnline-d4181f73.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": -8927932896662527859,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookMainEntranceSwitchIcon": {
-"delta": 0.0,
-"detail": "42x35",
-"file": "tarotbookmainentranceswitchicon-c2906502.png",
-"source": {
-"block": "c50232a1ab1de307b96172719c905cab",
-"pathId": -8254499998793753858,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookMainIconBook1": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconbook1-410e0e63.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconBook2": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconbook2-83359dbe.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconBook3": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconbook3-cca59233.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconBook4": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconbook4-a0c81945.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconBook5": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconbook5-ebe92709.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconBook6": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconbook6-763a9bf9.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMail": {
-"delta": 0.0,
-"detail": "88x89",
-"file": "tarotbookmainiconmail-7a844a17.png",
-"source": {
-"block": "2cabdd8d8b3e3dbfd368341818e9f273",
-"pathId": -8203990112737184279,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookMainIconMail1": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmail1-30af557f.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMail2": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmail2-23533d02.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMail3": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmail3-5b1d00a1.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMail4": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmail4-d1ecb409.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMem2": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmem2-66b2ce27.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMem3": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmem3-0d5d7f2b.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMem4": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmem4-a89c11e5.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMem5": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmem5-9068c1df.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMem6": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmem6-31a24d05.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconMem7": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconmem7-d6e97211.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconPaper1": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconpaper1-02208b98.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconPaper2": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconpaper2-8f168267.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconPaper3": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconpaper3-3b30001f.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconPaper4": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconpaper4-9c78e50f.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconStar1": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconstar1-8e58b03a.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconStar2": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconstar2-2b9f94b3.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconStar3": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconstar3-d21e9350.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconWiki1": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconwiki1-5899af3a.png",
-"verdict": "unresolved"
-},
-"TarotBookMainIconWiki2": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainiconwiki2-9f220ab7.png",
-"verdict": "unresolved"
-},
-"TarotBookMainScreenFrame": {
-"delta": 0.0,
-"detail": "192x108",
-"file": "tarotbookmainscreenframe-adc10bc3.png",
-"source": {
-"block": "7f70b3e82276393119aff7329dc8c523",
-"pathId": 5026626712790718110,
-"type": "Texture2D"
-},
-"verdict": "identical"
-},
-"TarotBookMainSelectFrame": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmainselectframe-5a347c3e.png",
-"verdict": "unresolved"
-},
-"TarotBookMenuIconBGradient": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmenuiconbgradient-0048a0a3.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiBookDecoItem1": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimibookdecoitem1-94f25dd0.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiBookDecoItem2": {
-"delta": 0.0,
-"detail": "696x132",
-"file": "tarotbookmimibookdecoitem2-7517046b.png",
-"source": {
-"block": "de5cfae28f48c9caec962b87af27acc0",
-"pathId": 4260832082842241152,
-"type": "Texture2D"
-},
-"verdict": "identical"
-},
-"TarotBookMimiBookDecoItem3": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimibookdecoitem3-94419a33.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiBookDecoItem4-1": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimibookdecoitem4-1-edc76edc.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiBookDecoItem4-2": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimibookdecoitem4-2-424bc04a.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiBookDecoItem4-3": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimibookdecoitem4-3-64a1b924.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiBookDecoItem5": {
-"delta": 1.867,
-"detail": "1255x297",
-"file": "tarotbookmimibookdecoitem5-31bf2718.png",
-"source": {
-"block": "de5cfae28f48c9caec962b87af27acc0",
-"pathId": -4327807282499757848,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookMimiTalkDeco": {
-"detail": "bundle unreadable (EOFError)",
-"file": "tarotbookmimitalkdeco-cbfc7c1c.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiTalkPanelArrow": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimitalkpanelarrow-7eaf7ac4.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiTalkPanelBg": {
-"delta": 0.0,
-"detail": "60x60",
-"file": "tarotbookmimitalkpanelbg-eeddaa74.png",
-"source": {
-"block": "de5cfae28f48c9caec962b87af27acc0",
-"pathId": -3024940346684320372,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookMimiTalkPanelBgDeco": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimitalkpanelbgdeco-5afd40b5.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiTalkPanelHintArrow": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimitalkpanelhintarrow-7c9ab1b5.png",
-"verdict": "unresolved"
-},
-"TarotBookMimiTalkPanelOutline": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookmimitalkpaneloutline-e72ce225.png",
-"verdict": "unresolved"
-},
-"TarotBookNextPageBtnBg": {
-"delta": 0.0,
-"detail": "60x77",
-"file": "tarotbooknextpagebtnbg-75a48563.png",
-"source": {
-"block": "9699c58b0c523906c8f1763adace952b",
-"pathId": -4454169138497357155,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"TarotBookQuestRewardTabLine": {
-"delta": 0.0,
-"detail": "36x16",
-"file": "tarotbookquestrewardtabline-582b1f39.png",
-"source": {
-"block": "3d818c1209139a67ee004d96498bfeda",
-"pathId": 6299064153791995705,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookQuestRewardTabLineCopy": {
-"delta": 0.0,
-"detail": "8x16",
-"file": "tarotbookquestrewardtablinecopy-ec842d96.png",
-"source": {
-"block": "4bd2321be0095e80f46314d582e6943d",
-"pathId": 7703411135135100310,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookQuestRewardTabOutline": {
-"delta": 0.0,
-"detail": "60x72",
-"file": "tarotbookquestrewardtaboutline-1a6bd65f.png",
-"source": {
-"block": "3d818c1209139a67ee004d96498bfeda",
-"pathId": 6541493852361709151,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookRealMainBg2": {
-"delta": 0.0,
-"detail": "1920x1080",
-"file": "tarotbookrealmainbg2-2aa56ec1.png",
-"source": {
-"block": "7f70b3e82276393119aff7329dc8c523",
-"pathId": 4047358851903169,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookReviewBtnBg": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookreviewbtnbg-21ba46cd.png",
-"verdict": "unresolved"
-},
-"TarotBookReviewBtnIcon": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbookreviewbtnicon-83328cd4.png",
-"verdict": "unresolved"
-},
-"TarotBookRewardBg": {
-"detail": "bundle unreadable (EOFError)",
-"file": "tarotbookrewardbg-c694afdc.png",
-"verdict": "unresolved"
-},
-"TarotBookSubScreenFrame": {
-"delta": 0.0,
-"detail": "98x128",
-"file": "tarotbooksubscreenframe-3f1a6065.png",
-"source": {
-"block": "2cabdd8d8b3e3dbfd368341818e9f273",
-"pathId": 2952214525800767589,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"TarotBookSubScreenFrame01": {
-"detail": "bundle unreadable (EOFError)",
-"file": "tarotbooksubscreenframe01-ffc78746.png",
-"verdict": "unresolved"
-},
-"TarotBookTalkTabFrame": {
-"detail": "bundle unreadable (error)",
-"file": "tarotbooktalktabframe-1916513c.png",
-"verdict": "unresolved"
-},
-"TarotBookToastIcon": {
-"delta": 0.0,
-"detail": "96x47",
-"file": "tarotbooktoasticon-b1b95744.png",
-"source": {
-"block": "20daebcf1ad3af52070ffbc267f9db66",
-"pathId": -6403584005508781892,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"UI_DecoArrow_05": {
-"delta": 1.992,
-"detail": "511x512",
-"file": "ui-decoarrow-05-d76c32f9.png",
-"source": {
-"block": "1bfedad375bc80397becdb804409dd1b",
-"pathId": -8042510360557400825,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"UI_FrameGlow_03": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "ui-frameglow-03-7108fe00.png",
-"source": {
-"block": "1bfedad375bc80397becdb804409dd1b",
-"pathId": 890259749269470720,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"UI_Glow_05": {
-"detail": "bundle unreadable (EOFError)",
-"file": "ui-glow-05-8a751671.png",
-"verdict": "unresolved"
-},
-"UI_Glow_06": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "ui-glow-06-8358a6eb.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -3595798007403554539,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"UI_Glow_81": {
-"delta": 0.0,
-"detail": "248x248",
-"file": "ui-glow-81-a7846da1.png",
-"source": {
-"block": "1bfedad375bc80397becdb804409dd1b",
-"pathId": 4163160756860513697,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"UI_HintLightLine_01": {
-"delta": 0.0,
-"detail": "123x22",
-"file": "ui-hintlightline-01-d10977cf.png",
-"source": {
-"block": "77ee3f96b3abc2586c6ab39a8b937596",
-"pathId": 2831657265856608207,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"UI_Noise_10_Withmask.TGA": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "ui-noise-10-withmask-tga-f861f995.png",
-"source": {
-"block": "77ee3f96b3abc2586c6ab39a8b937596",
-"pathId": -4944947954023790997,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"UI_Noise_57": {
-"delta": 0.0,
-"detail": "256x256",
-"file": "ui-noise-57-c935ae93.png",
-"source": {
-"block": "77ee3f96b3abc2586c6ab39a8b937596",
-"pathId": -7289299196840357523,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"UI_Noise_70_Lines": {
-"delta": 0.0,
-"detail": "128x128",
-"file": "ui-noise-70-lines-e8a60ffe.png",
-"source": {
-"block": "a70f268126513a242ba88114eb240110",
-"pathId": -20283571074109438,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"UI_ScanLine": {
-"delta": 0.0,
-"detail": "128x127",
-"file": "ui-scanline-40edf0cb.png",
-"source": {
-"block": "2dd09d56ada743baacf93dda2a7afcbe",
-"pathId": 3730475201300656331,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"UI_Special_1087_TarotBook": {
-"delta": 0.498,
-"detail": "883x875",
-"file": "ui-special-1087-tarotbook-5f746e01.png",
-"source": {
-"block": "1bfedad375bc80397becdb804409dd1b",
-"pathId": -1371109564286791169,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"UI_Star_05": {
-"delta": 0.0,
-"detail": "256x256",
-"file": "ui-star-05-66c05e9c.png",
-"source": {
-"block": "a70f268126513a242ba88114eb240110",
-"pathId": -6487557117468237468,
-"type": "Sprite"
-},
-"verdict": "visual_identical"
-},
-"UI_WhiteBG": {
-"delta": 0.0,
-"detail": "4x4",
-"file": "ui-whitebg-8299e898.png",
-"source": {
-"block": "77ee3f96b3abc2586c6ab39a8b937596",
-"pathId": 3985686557177276568,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"WarningPattern26H": {
-"delta": 0.0,
-"detail": "48x36",
-"file": "warningpattern26h-0ddcb282.png",
-"source": {
-"block": "c465c1bf4f37c1d2dbdbc2de9216509d",
-"pathId": -2318800977317900930,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"WarningProgressHint": {
-"delta": 0.0,
-"detail": "30x30",
-"file": "warningprogresshint-9fbd0bee.png",
-"source": {
-"block": "edc8ca800a6805cb189b6f6cd9774552",
-"pathId": -1433144896167676910,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"WhiteBG": {
-"delta": 0.0,
-"detail": "4x4",
-"file": "whitebg-f87ef5fb.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -3261805671506441723,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"WhiteBgSpacing": {
-"delta": 0.0,
-"detail": "12x12",
-"file": "whitebgspacing-103a6108.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": 5452652035574489352,
-"type": "Sprite"
-},
-"verdict": "identical"
-},
-"WhiteBgV2": {
-"delta": 0.0,
-"detail": "6x6",
-"file": "whitebgv2-674b16df.png",
-"source": {
-"block": "6c59002a23493310dec33e10c5181ee6",
-"pathId": -6766045872146552543,
-"type": "Sprite"
-},
-"verdict": "identical"
-}
-},
-"tolerance": 2.0,
-"total": 235
+  "counts": {
+    "identical": 147,
+    "mismatch": 0,
+    "project_missing": 0,
+    "size_diff": 0,
+    "unresolved": 54,
+    "visual_identical": 34
+  },
+  "generatedFrom": "hsr_all_assets.sqlite3 + hsr-export-full (UnityPy)",
+  "schema": "amphoreus/sprite-parity@1",
+  "sprites": {
+    "8007": {
+      "detail": "rect [26, 66, 2022, 1972] 越出纹理 64x64",
+      "file": "8007-ef752554.png",
+      "source": {
+        "block": "9b813fbe2ee1954f5904f214b40f458f",
+        "pathId": 6974577857447605281,
+        "type": "Sprite"
+      },
+      "verdict": "unresolved",
+      "texture": "8007"
+    },
+    "8008": {
+      "detail": "rect [27, 66, 2021, 1972] 越出纹理 160x188",
+      "file": "8008-17856b7b.png",
+      "source": {
+        "block": "9b813fbe2ee1954f5904f214b40f458f",
+        "pathId": 8681948699864736224,
+        "type": "Sprite"
+      },
+      "verdict": "unresolved",
+      "texture": "8008"
+    },
+    "AddIcon@3x": {
+      "delta": 0.0,
+      "detail": "14x14",
+      "file": "addicon-3x-daf3d3ed.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 1910456222062203885,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "BtnTarotBookRewardBg": {
+      "file": "btntarotbookrewardbg-66a88063.png",
+      "verdict": "unresolved",
+      "texture": "BtnTarotBookRewardBg"
+    },
+    "CardEventToast1CircleLight": {
+      "delta": 0.0,
+      "detail": "552x552",
+      "file": "cardeventtoast1circlelight-4639fcc9.png",
+      "source": {
+        "block": "11d0540db33be5765e17c9fb8968646c",
+        "pathId": 9014750660918465643,
+        "type": "Texture2D"
+      },
+      "verdict": "identical"
+    },
+    "CircleGlow_01": {
+      "delta": 0.0,
+      "detail": "256x256",
+      "file": "circleglow-01-49840129.png",
+      "source": {
+        "block": "77ee3f96b3abc2586c6ab39a8b937596",
+        "pathId": 5945883022791541033,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "CircleGlow_06_Sliced": {
+      "delta": 0.0,
+      "detail": "256x256",
+      "file": "circleglow-06-sliced-40744854.png",
+      "source": {
+        "block": "77ee3f96b3abc2586c6ab39a8b937596",
+        "pathId": -3536194443012229204,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComBtnInnerOutline@3x": {
+      "delta": 0.0,
+      "detail": "50x50",
+      "file": "combtninneroutline-3x-822aba2f.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 7189236855767480879,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircle22": {
+      "delta": 0.0,
+      "detail": "66x66",
+      "file": "comcircle22-54c78f49.png",
+      "source": {
+        "block": "b77aa0d72ae7390a6130c25d95bc2ea1",
+        "pathId": -241704216627220297,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircle36R": {
+      "delta": 0.0,
+      "detail": "78x78",
+      "file": "comcircle36r-7d539562.png",
+      "source": {
+        "block": "b77aa0d72ae7390a6130c25d95bc2ea1",
+        "pathId": -8105135775405020514,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame128R@3x": {
+      "delta": 0.0,
+      "detail": "258x258",
+      "file": "comcircleframe128r-3x-2675f682.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -7875715903943734914,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame12R": {
+      "delta": 0.0,
+      "detail": "24x24",
+      "file": "comcircleframe12r-fe31bc4e.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 4297185796901944398,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame15R@3x": {
+      "delta": 0.0,
+      "detail": "32x32",
+      "file": "comcircleframe15r-3x-88a8f779.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -8881263986917046137,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame18RFHD": {
+      "delta": 0.0,
+      "detail": "42x42",
+      "file": "comcircleframe18rfhd-aa988a47.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 8507958173286042183,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame20RHD": {
+      "delta": 0.0,
+      "detail": "40x40",
+      "file": "comcircleframe20rhd-eab88408.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -4585623507978191880,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame25R": {
+      "delta": 0.0,
+      "detail": "50x50",
+      "file": "comcircleframe25r-0e87ce86.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 2227717412609314438,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame30RFHD": {
+      "delta": 0.0,
+      "detail": "66x66",
+      "file": "comcircleframe30rfhd-e315e076.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -3315501511195615350,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame32R@3x": {
+      "delta": 0.0,
+      "detail": "66x66",
+      "file": "comcircleframe32r-3x-53b869bd.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -6596270530481383869,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame36RFHD": {
+      "delta": 0.0,
+      "detail": "78x78",
+      "file": "comcircleframe36rfhd-a7dd3764.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 1166371691431802724,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame3R": {
+      "delta": 0.0,
+      "detail": "6x6",
+      "file": "comcircleframe3r-644145bc.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -7213045568384353724,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame3R@3x": {
+      "delta": 0.0,
+      "detail": "8x8",
+      "file": "comcircleframe3r-3x-360d8064.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -3910458275263250532,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComCircleFrame64R": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "comcircleframe64r-3a505048.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -8006747372133568584,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComRectShadow@3x": {
+      "delta": 0.0,
+      "detail": "48x48",
+      "file": "comrectshadow-3x-d9ffb619.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -6863445171019691545,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComRoundCorner25R": {
+      "delta": 0.0,
+      "detail": "25x25",
+      "file": "comroundcorner25r-57d47cac.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 3424127068635692204,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComRoundCorner26R": {
+      "delta": 0.0,
+      "detail": "66x62",
+      "file": "comroundcorner26r-2e0bcb9d.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 2173620960015141789,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComTriangleArrow": {
+      "delta": 0.0,
+      "detail": "36x34",
+      "file": "comtrianglearrow-1467ce83.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 4990999323986087555,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "CommonBgPatternCross": {
+      "delta": 0.0,
+      "detail": "11x11",
+      "file": "commonbgpatterncross-ee8e59f0.png",
+      "source": {
+        "block": "edc8ca800a6805cb189b6f6cd9774552",
+        "pathId": 4595069957897607664,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "CommonReward2": {
+      "delta": 0.0,
+      "detail": "107x112",
+      "file": "commonreward2-e5fc683e.png",
+      "source": {
+        "block": "61ef03e68e2f8336615772fa8d3ee8b9",
+        "pathId": -3843745655012747326,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "CommonTabIcon": {
+      "delta": 0.498,
+      "detail": "105x105",
+      "file": "commontabicon-e8e86cfc.png",
+      "source": {
+        "block": "edc8ca800a6805cb189b6f6cd9774552",
+        "pathId": 7056977432714702076,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "CommonTabUnderOutline4": {
+      "delta": 0.0,
+      "detail": "30x30",
+      "file": "commontabunderoutline4-6837b0d9.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -8465509605931725017,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ComonBtnIconFrame": {
+      "delta": 0.0,
+      "detail": "42x42",
+      "file": "comonbtniconframe-c1748d37.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -3931236740969565495,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "CurcorArrow": {
+      "delta": 0.0,
+      "detail": "100x100",
+      "file": "curcorarrow-ef3e63f4.png",
+      "source": {
+        "block": "b77aa0d72ae7390a6130c25d95bc2ea1",
+        "pathId": 2606277667799852020,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "CurcorChange": {
+      "delta": 0.0,
+      "detail": "40x40",
+      "file": "curcorchange-d90cd3f3.png",
+      "source": {
+        "block": "b77aa0d72ae7390a6130c25d95bc2ea1",
+        "pathId": -3890307730259104755,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "CurcorCircle": {
+      "delta": 0.0,
+      "detail": "78x78",
+      "file": "curcorcircle-1d45c0ab.png",
+      "source": {
+        "block": "b77aa0d72ae7390a6130c25d95bc2ea1",
+        "pathId": 5714268836073947307,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "CurcorDot": {
+      "delta": 0.0,
+      "detail": "20x20",
+      "file": "curcordot-cb32bfe9.png",
+      "source": {
+        "block": "b77aa0d72ae7390a6130c25d95bc2ea1",
+        "pathId": -8076109361227939817,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "DMCircleGlow": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "dmcircleglow-71a6f1b6.png",
+      "source": {
+        "block": "5e25f373b49b6d5dced118094f56352a",
+        "pathId": -7626239079094874550,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "DMCircleOutGlow": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "dmcircleoutglow-2f936ace.png",
+      "source": {
+        "block": "5e25f373b49b6d5dced118094f56352a",
+        "pathId": -1335598507592215246,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "DecoLine2px@3x": {
+      "delta": 0.0,
+      "detail": "6x6",
+      "file": "decoline2px-3x-90d2ab42.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 60914436962167618,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "DecoLine2pxVertical@3x": {
+      "delta": 0.0,
+      "detail": "6x6",
+      "file": "decoline2pxvertical-3x-337281c4.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 7933439895252664772,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "DotLineGridPattern": {
+      "delta": 0.0,
+      "detail": "96x96",
+      "file": "dotlinegridpattern-1c9f1ad0.png",
+      "source": {
+        "block": "51ca1050b647abbcf63b004d6e882992",
+        "pathId": -6758555675562810064,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "GradualLongLeft": {
+      "delta": 0.0,
+      "detail": "301x10",
+      "file": "graduallongleft-a5f53f8a.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 1050239568172105610,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "GradualMini": {
+      "delta": 0.0,
+      "detail": "4x31",
+      "file": "gradualmini-8bcf5e5e.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 1053523332224212574,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "GradualTalkBg": {
+      "delta": 0.0,
+      "detail": "111x34",
+      "file": "gradualtalkbg-e7cc187d.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -7787317989812738173,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "HalfOutlineGlow2px28R@3x": {
+      "delta": 0.0,
+      "detail": "64x88",
+      "file": "halfoutlineglow2px28r-3x-62c747b9.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 2103714591426430905,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "HollowGlowRect": {
+      "delta": 0.0,
+      "detail": "312x312",
+      "file": "hollowglowrect-35be0176.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -4807413799336149366,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "HookIcon@3x": {
+      "delta": 0.0,
+      "detail": "63x50",
+      "file": "hookicon-3x-28445b07.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -2778692130057771783,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconArrowTips": {
+      "delta": 0.0,
+      "detail": "16x14",
+      "file": "iconarrowtips-b5af1384.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 2705546910939157380,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconAttributeIce": {
+      "delta": 0.0,
+      "detail": "95x112",
+      "file": "iconattributeice-6792a020.png",
+      "source": {
+        "block": "cc90c97d6be1ec42f7f41f45be14f4cb",
+        "pathId": -3126994952120344608,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "IconBtnBack": {
+      "delta": 0.0,
+      "detail": "48x46",
+      "file": "iconbtnback-f02a55ce.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -960500690238199246,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconExclaimationMark": {
+      "delta": 0.0,
+      "detail": "21x48",
+      "file": "iconexclaimationmark-0cc8f982.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 1278299545881082242,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconFind": {
+      "delta": 0.0,
+      "detail": "26x26",
+      "file": "iconfind-7d2a05df.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -9031260514036614623,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconGetMarkInvert": {
+      "delta": 0.0,
+      "detail": "32x32",
+      "file": "icongetmarkinvert-cdf87977.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 1213614171958573431,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconGlowStar@3x": {
+      "delta": 0.0,
+      "detail": "32x32",
+      "file": "iconglowstar-3x-e6678930.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 4636502016911706416,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconInfo": {
+      "delta": 0.0,
+      "detail": "18x32",
+      "file": "iconinfo-7cc2f543.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 6606260457596712259,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconLittleStar": {
+      "delta": 0.0,
+      "detail": "30x30",
+      "file": "iconlittlestar-b36dc86e.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 1598804817351657582,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconProfessionMageMiddle": {
+      "detail": "block not split",
+      "file": "iconprofessionmagemiddle-d7a2a574.png",
+      "verdict": "identical",
+      "texture": "IconProfessionMageMiddle",
+      "maxChannelDiff": 0,
+      "region": [
+        104,
+        118
+      ],
+      "project": [
+        104,
+        118
+      ]
+    },
+    "IconSelectedArrow": {
+      "delta": 0.0,
+      "detail": "28x32",
+      "file": "iconselectedarrow-bbac9039.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 2167712152543858745,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconSelectedArrowBg": {
+      "delta": 0.0,
+      "detail": "36x40",
+      "file": "iconselectedarrowbg-331166fe.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -8697017151272347390,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconShadowStar@3x": {
+      "delta": 0.0,
+      "detail": "32x32",
+      "file": "iconshadowstar-3x-0e6faed0.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -4022076417262989008,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "IconTimerOutline@3x": {
+      "delta": 0.0,
+      "detail": "36x36",
+      "file": "icontimeroutline-3x-a3673c7f.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 7781992602880392319,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ImgShadow": {
+      "delta": 0.0,
+      "detail": "124x178",
+      "file": "imgshadow-809b32e6.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 1975593411089740518,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "LightCom": {
+      "delta": 0.0,
+      "detail": "32x32",
+      "file": "lightcom-ecedfac0.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -4558309732215814848,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "LightGlow": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "lightglow-98624ce1.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -1241766955835346145,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "LineDot5PxH": {
+      "delta": 0.0,
+      "detail": "39x2",
+      "file": "linedot5pxh-30a118d1.png",
+      "source": {
+        "block": "e9ce257f31fc4a526e9f009b8e5fbec4",
+        "pathId": 6336473726298691793,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "LineGlowSliced": {
+      "delta": 0.0,
+      "detail": "128x74",
+      "file": "lineglowsliced-ff0d1c4a.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -2201143418897112138,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "LockIconFHD": {
+      "delta": 0.0,
+      "detail": "54x64",
+      "file": "lockiconfhd-34a29ac8.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -6003516054714882760,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "MinusIcon": {
+      "delta": 0.0,
+      "detail": "15x3",
+      "file": "minusicon-57a4d164.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 5861149606110613860,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline128R@3x": {
+      "delta": 0.0,
+      "detail": "258x258",
+      "file": "outline128r-3x-7803e2b5.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 7378767899739284149,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline1px": {
+      "delta": 0.0,
+      "detail": "6x6",
+      "file": "outline1px-ce3495c3.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 7709995126217807299,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline2px12R": {
+      "delta": 0.0,
+      "detail": "24x24",
+      "file": "outline2px12r-e9fe5297.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 449041970048684695,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline2px18RFHD": {
+      "delta": 0.0,
+      "detail": "42x42",
+      "file": "outline2px18rfhd-6ffbddba.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 9066669104672005562,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline2px24RHD": {
+      "delta": 0.0,
+      "detail": "52x52",
+      "file": "outline2px24rhd-2fdf97ad.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -6988082756863367085,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline2px30RFHD": {
+      "delta": 0.0,
+      "detail": "66x66",
+      "file": "outline2px30rfhd-fc6115ee.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -7051814684783089134,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline2px36RFHD": {
+      "delta": 0.0,
+      "detail": "78x78",
+      "file": "outline2px36rfhd-dbbaeed7.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 4807284527900323543,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline2px@3x": {
+      "delta": 0.0,
+      "detail": "8x8",
+      "file": "outline2px-3x-5d8d24d8.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -1092739062920193240,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline3px": {
+      "delta": 0.0,
+      "detail": "14x14",
+      "file": "outline3px-b53b6e9d.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 6498167530547015325,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline4px101R@3x": {
+      "delta": 0.0,
+      "detail": "204x204",
+      "file": "outline4px101r-3x-cef009b8.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -1045794745859705272,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline4px34RFHD": {
+      "delta": 0.0,
+      "detail": "72x72",
+      "file": "outline4px34rfhd-22639111.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -3587176876837409041,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline4px36R@3x": {
+      "delta": 0.0,
+      "detail": "74x74",
+      "file": "outline4px36r-3x-67f55481.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 3503348835897660545,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline4px40RFHD": {
+      "delta": 0.0,
+      "detail": "84x84",
+      "file": "outline4px40rfhd-0107a5e9.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 3688407786565641705,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "Outline4pxCorner@3x": {
+      "delta": 0.0,
+      "detail": "12x12",
+      "file": "outline4pxcorner-3x-03be8a51.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 5771279939474983505,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineComGlow": {
+      "delta": 0.0,
+      "detail": "78x78",
+      "file": "outlinecomglow-53b04a2c.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -5082311072790104620,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineDot2px45R@3x": {
+      "delta": 0.0,
+      "detail": "90x90",
+      "file": "outlinedot2px45r-3x-ea700a75.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 4266547771918518901,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineGlow7px39R@3x": {
+      "delta": 0.0,
+      "detail": "114x114",
+      "file": "outlineglow7px39r-3x-356afae5.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -913778065764186853,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineGlow7px39RLeft@3x": {
+      "delta": 0.0,
+      "detail": "104x114",
+      "file": "outlineglow7px39rleft-3x-2011d6c4.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -3004912932188444356,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineGlow7px@3x": {
+      "delta": 0.0,
+      "detail": "80x80",
+      "file": "outlineglow7px-3x-32f8afb3.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 8324457836746158003,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineGlowCorner26R@3x": {
+      "delta": 0.0,
+      "detail": "82x82",
+      "file": "outlineglowcorner26r-3x-193c1b48.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 966331461218868040,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineGlow_02": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "outlineglow-02-a150397d.png",
+      "source": {
+        "block": "77ee3f96b3abc2586c6ab39a8b937596",
+        "pathId": 5638109116691921277,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineGlow_Gradient": {
+      "delta": 0.0,
+      "detail": "121x121",
+      "file": "outlineglow-gradient-e58d864e.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 6738929585356637774,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "OutlineSquare": {
+      "delta": 0.0,
+      "detail": "30x30",
+      "file": "outlinesquare-7c1603ba.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 8882428326570230714,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "PattenCharrot": {
+      "delta": 0.0,
+      "detail": "24x24",
+      "file": "pattencharrot-908d3338.png",
+      "source": {
+        "block": "edc8ca800a6805cb189b6f6cd9774552",
+        "pathId": 8835579158656267064,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "PattenComLine1px": {
+      "delta": 0.0,
+      "detail": "12x8",
+      "file": "pattencomline1px-08f2977b.png",
+      "source": {
+        "block": "e9ce257f31fc4a526e9f009b8e5fbec4",
+        "pathId": -4191143780393588603,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "PatternCrossLine2px84": {
+      "delta": 0.0,
+      "detail": "84x84",
+      "file": "patterncrossline2px84-afc41f02.png",
+      "source": {
+        "block": "6aff47d29934563c1e796045341ccb20",
+        "pathId": -580223636229857026,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "PatternDot2px48": {
+      "delta": 0.0,
+      "detail": "30x30",
+      "file": "patterndot2px48-b72c3eff.png",
+      "source": {
+        "block": "6aff47d29934563c1e796045341ccb20",
+        "pathId": 6111243998581243647,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "RogueMagicMainPageCustomEntrySelectOutline": {
+      "delta": 0.0,
+      "detail": "109x126",
+      "file": "roguemagicmainpagecustomentryselectoutline-624964ea.png",
+      "source": {
+        "block": "2d207e0229f2e6a6a3d7dd7125c8b710",
+        "pathId": 2416186836730340586,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "ShadowOutline2px30R@3x": {
+      "delta": 0.0,
+      "detail": "88x88",
+      "file": "shadowoutline2px30r-3x-d6054f72.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 3762464700043186034,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TBBtnCloseIcon": {
+      "delta": 0.0,
+      "detail": "48x48",
+      "file": "tbbtncloseicon-ac1eb2a1.png",
+      "source": {
+        "block": "20daebcf1ad3af52070ffbc267f9db66",
+        "pathId": 9069971265516647073,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TBEnergyHintBgPattern": {
+      "delta": 0.0,
+      "detail": "23x26",
+      "file": "tbenergyhintbgpattern-fa444283.png",
+      "source": {
+        "block": "20daebcf1ad3af52070ffbc267f9db66",
+        "pathId": -2358583240417362563,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookBookDecoItem": {
+      "delta": 0.49,
+      "detail": "216x1055",
+      "file": "tarotbookbookdecoitem-9dba9773.png",
+      "source": {
+        "block": "11d0540db33be5765e17c9fb8968646c",
+        "pathId": -5926985301245990771,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookBtnAutoBg": {
+      "delta": 0.0,
+      "detail": "24x24",
+      "file": "tarotbookbtnautobg-63607390.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -5486271799717032848,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnAutoIcon": {
+      "delta": 0.0,
+      "detail": "48x38",
+      "file": "tarotbookbtnautoicon-35fe8dd7.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -7107789375315807703,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnAutoIconGlow": {
+      "delta": 0.0,
+      "detail": "69x55",
+      "file": "tarotbookbtnautoiconglow-80e57c6a.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -7844669193195977834,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnAutoIconOutline": {
+      "delta": 0.0,
+      "detail": "56x44",
+      "file": "tarotbookbtnautoiconoutline-d6fb0175.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 504456711524516213,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnAutoShadow": {
+      "delta": 0.0,
+      "detail": "96x67",
+      "file": "tarotbookbtnautoshadow-a550d6a5.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 9009598439130977957,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnComDecoIcon1": {
+      "delta": 0.0,
+      "detail": "42x42",
+      "file": "tarotbookbtncomdecoicon1-998204a6.png",
+      "source": {
+        "block": "11d0540db33be5765e17c9fb8968646c",
+        "pathId": -7206287489777140902,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookBtnComDecoIcon2": {
+      "delta": 0.0,
+      "detail": "168x60",
+      "file": "tarotbookbtncomdecoicon2-1be82156.png",
+      "source": {
+        "block": "11d0540db33be5765e17c9fb8968646c",
+        "pathId": -1602109448546427222,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookBtnDecoIcon": {
+      "delta": 0.0,
+      "detail": "48x48",
+      "file": "tarotbookbtndecoicon-a26f4df9.png",
+      "source": {
+        "block": "11d0540db33be5765e17c9fb8968646c",
+        "pathId": 1710581289405337081,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnDecoPattern": {
+      "delta": 0.0,
+      "detail": "234x60",
+      "file": "tarotbookbtndecopattern-122275c6.png",
+      "source": {
+        "block": "11d0540db33be5765e17c9fb8968646c",
+        "pathId": -6887096191060964806,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceBg": {
+      "delta": 0.0,
+      "detail": "108x108",
+      "file": "tarotbookbtnentrancebg-57bc8e76.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 6033388295876808310,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceBgGlow": {
+      "delta": 0.0,
+      "detail": "245x245",
+      "file": "tarotbookbtnentrancebgglow-f2b8c26e.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 2817540383229657710,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceBgT2": {
+      "delta": 0.0,
+      "detail": "66x67",
+      "file": "tarotbookbtnentrancebgt2-bc63bfb1.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 6676413621253423025,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceDecoBot": {
+      "delta": 0.0,
+      "detail": "96x36",
+      "file": "tarotbookbtnentrancedecobot-70b276e6.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 7629499629271414502,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceDecoBotT2": {
+      "delta": 0.0,
+      "detail": "60x30",
+      "file": "tarotbookbtnentrancedecobott2-03f50461.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -4037071616796329057,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceDecoCircle": {
+      "delta": 0.0,
+      "detail": "12x12",
+      "file": "tarotbookbtnentrancedecocircle-381ad8b5.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 8091268974112331957,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceDecoCircleT2": {
+      "delta": 0.0,
+      "detail": "12x12",
+      "file": "tarotbookbtnentrancedecocirclet2-f798f080.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -8744411349881778304,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceDecoTop": {
+      "delta": 0.0,
+      "detail": "84x29",
+      "file": "tarotbookbtnentrancedecotop-819c4256.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -6947330983248806486,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceDecoTopT2": {
+      "delta": 0.0,
+      "detail": "60x24",
+      "file": "tarotbookbtnentrancedecotopt2-9977e7bc.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 2433448848089671612,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnEntranceIcon": {
+      "delta": 0.0,
+      "detail": "108x108",
+      "file": "tarotbookbtnentranceicon-b981c279.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -8444865370245939833,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnPattern": {
+      "delta": 0.0,
+      "detail": "444x444",
+      "file": "tarotbookbtnpattern-14f6d5dd.png",
+      "source": {
+        "block": "11d0540db33be5765e17c9fb8968646c",
+        "pathId": 6455240433541240285,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnReplayIcon": {
+      "delta": 0.0,
+      "detail": "46x46",
+      "file": "tarotbookbtnreplayicon-47bdf230.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -2125917003502711344,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnReplayIconOutline": {
+      "delta": 0.0,
+      "detail": "52x52",
+      "file": "tarotbookbtnreplayiconoutline-bc321132.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 4722707271169216818,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnSwitchMailIcon": {
+      "delta": 0.0,
+      "detail": "115x107",
+      "file": "tarotbookbtnswitchmailicon-febdb282.png",
+      "source": {
+        "block": "c50232a1ab1de307b96172719c905cab",
+        "pathId": 5883281167368434306,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookBtnSwitchMailOutline2px": {
+      "delta": 0.0,
+      "detail": "96x96",
+      "file": "tarotbookbtnswitchmailoutline2px-27dbfe2a.png",
+      "source": {
+        "block": "c50232a1ab1de307b96172719c905cab",
+        "pathId": 6365281375240388600,
+        "type": "Texture2D"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookBtnSwitchMailOutline3px": {
+      "delta": 0.0,
+      "detail": "84x84",
+      "file": "tarotbookbtnswitchmailoutline3px-6bfd0c70.png",
+      "source": {
+        "block": "c50232a1ab1de307b96172719c905cab",
+        "pathId": -2303174452812795189,
+        "type": "Texture2D"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookChartBookPaperBg": {
+      "delta": 0.0,
+      "detail": "840x1096",
+      "file": "tarotbookchartbookpaperbg-0195139b.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": -5731305657618343308,
+        "type": "Texture2D"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookChartBookPaperBgLeft": {
+      "delta": 0.0,
+      "detail": "836x1096",
+      "file": "tarotbookchartbookpaperbgleft-752028d2.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": -7174613630072137938,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookChartBookPaperBgShadow": {
+      "delta": 0.0,
+      "detail": "200x765",
+      "file": "tarotbookchartbookpaperbgshadow-4cafeaea.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 4776251600080464618,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookChartBookPaperBgShadowR": {
+      "delta": 0.0,
+      "detail": "131x958",
+      "file": "tarotbookchartbookpaperbgshadowr-de5d5c1d.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 1525315956247452701,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookChartBookPaperTopPatternLeft": {
+      "delta": 0.0,
+      "detail": "840x52",
+      "file": "tarotbookchartbookpapertoppatternleft-440caa3a.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 3677459486555810362,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookChartBookPaperTopPatternRight": {
+      "delta": 0.0,
+      "detail": "840x52",
+      "file": "tarotbookchartbookpapertoppatternright-bcaa49dc.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 4347461781026392540,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookChartCataTabDeco": {
+      "delta": 0.0,
+      "detail": "132x72",
+      "file": "tarotbookchartcatatabdeco-5eb74572.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -6200417379407054194,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookChartCataTabOutline": {
+      "delta": 0.0,
+      "detail": "300x106",
+      "file": "tarotbookchartcatataboutline-02b5c401.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -8642255067601552385,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookChartTabBgShadow": {
+      "delta": 0.0,
+      "detail": "144x144",
+      "file": "tarotbookcharttabbgshadow-29e941f4.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -7004156585969271284,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookCollectRewardDeco": {
+      "delta": 0.675,
+      "detail": "273x652",
+      "file": "tarotbookcollectrewarddeco-96bf63d6.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": -5280308958886585302,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookCollectRewardDecoCenter": {
+      "delta": 0.0,
+      "detail": "238x239",
+      "file": "tarotbookcollectrewarddecocenter-24ddb6a7.png",
+      "source": {
+        "block": "3d818c1209139a67ee004d96498bfeda",
+        "pathId": 5682739141978994343,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookCollectRewardDecoCenterBg": {
+      "delta": 0.0,
+      "detail": "252x252",
+      "file": "tarotbookcollectrewarddecocenterbg-82a0faae.png",
+      "source": {
+        "block": "3d818c1209139a67ee004d96498bfeda",
+        "pathId": 1825166132951186094,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookCollectRewardDecoCenterBgCircle": {
+      "delta": 0.0,
+      "detail": "240x240",
+      "file": "tarotbookcollectrewarddecocenterbgcircle-c048a6cc.png",
+      "source": {
+        "block": "3d818c1209139a67ee004d96498bfeda",
+        "pathId": 5623699656552261324,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookCollectRewardDecoCenterCircle": {
+      "delta": 0.412,
+      "detail": "636x498",
+      "file": "tarotbookcollectrewarddecocentercircle-1b2d43ba.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 4152721020449276858,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookCollectRewardNumbg": {
+      "delta": 0.0,
+      "detail": "192x151",
+      "file": "tarotbookcollectrewardnumbg-a89845b2.png",
+      "source": {
+        "block": "c50232a1ab1de307b96172719c905cab",
+        "pathId": 6158977019323893170,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookComHintPanelBg": {
+      "delta": 0.0,
+      "detail": "779x178",
+      "file": "tarotbookcomhintpanelbg-5bf9118f.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 4676567131678642575,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookComRoundBtn_BrownDecoL": {
+      "file": "tarotbookcomroundbtn-browndecol-ad930dab.png",
+      "verdict": "unresolved",
+      "texture": "TarotBookComRoundBtn_BrownDecoL"
+    },
+    "TarotBookComRoundBtn_BrownDecoR": {
+      "delta": 0.0,
+      "detail": "45x47",
+      "file": "tarotbookcomroundbtn-browndecor-c42bdef9.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 1166495923835756281,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookComRoundBtn_BrownPattern": {
+      "delta": 0.0,
+      "detail": "358x140",
+      "file": "tarotbookcomroundbtn-brownpattern-37e8ae97.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": -1625984141422538391,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookComRoundBtn_RedPattern": {
+      "delta": 0.0,
+      "detail": "358x140",
+      "file": "tarotbookcomroundbtn-redpattern-911e3f53.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 3964280436122599251,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookComToastStarDeco": {
+      "delta": 0.0,
+      "detail": "43x36",
+      "file": "tarotbookcomtoaststardeco-ba2b9fce.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": 4082964663966080974,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookCornorBtnComOutlineLeft": {
+      "delta": 0.0,
+      "detail": "84x72",
+      "file": "tarotbookcornorbtncomoutlineleft-9bf2b313.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": -2801351224106070803,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookCornorBtnComOutlineRight": {
+      "delta": 0.0,
+      "detail": "44x72",
+      "file": "tarotbookcornorbtncomoutlineright-1b17df19.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -3878495570575744793,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookEndEntranceFinishBg": {
+      "delta": 0.0,
+      "detail": "91x92",
+      "file": "tarotbookendentrancefinishbg-4d87a1a0.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 5540461354479493536,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookEndEntranceFinishIcon": {
+      "delta": 0.0,
+      "detail": "46x41",
+      "file": "tarotbookendentrancefinishicon-cd87afa9.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -5177197863159443369,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookEntraBtnWaterShadow": {
+      "delta": 0.0,
+      "detail": "384x156",
+      "file": "tarotbookentrabtnwatershadow-1454a488.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -9178120575297823880,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookEntraIcon1": {
+      "delta": 0.0,
+      "detail": "33x41",
+      "file": "tarotbookentraicon1-b96ed335.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -8531579024784151349,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookEntraIcon2": {
+      "delta": 0.0,
+      "detail": "42x40",
+      "file": "tarotbookentraicon2-0401b8c5.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -2310807531913590981,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookIcon": {
+      "delta": 0.498,
+      "detail": "85x101",
+      "file": "tarotbookicon-8af7a8d8.png",
+      "source": {
+        "block": "bd0a987a30324cc533f1f30050c8b4de",
+        "pathId": 8569275797342759128,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookIconCrystalMini": {
+      "file": "tarotbookiconcrystalmini-f6045570.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookIconWaitProgress": {
+      "file": "tarotbookiconwaitprogress-7d06c045.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMailHint": {
+      "file": "tarotbookmailhint-54b4b71f.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMailStarIcon": {
+      "delta": 0.0,
+      "detail": "36x36",
+      "file": "tarotbookmailstaricon-02cdedfa.png",
+      "source": {
+        "block": "155723e1b94605486a3c3f599568447f",
+        "pathId": -4366791497267146234,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookMainDecoRect": {
+      "file": "tarotbookmaindecorect-01f59c8d.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainDecoRing": {
+      "file": "tarotbookmaindecoring-7c1eff72.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainDownloadArrow": {
+      "file": "tarotbookmaindownloadarrow-da5a2d9a.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainDownloadBase": {
+      "file": "tarotbookmaindownloadbase-7c1dc38c.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainEntranceBtnLine": {
+      "delta": 0.0,
+      "detail": "264x12",
+      "file": "tarotbookmainentrancebtnline-d4181f73.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": -8927932896662527859,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookMainEntranceSwitchIcon": {
+      "delta": 0.0,
+      "detail": "42x35",
+      "file": "tarotbookmainentranceswitchicon-c2906502.png",
+      "source": {
+        "block": "c50232a1ab1de307b96172719c905cab",
+        "pathId": -8254499998793753858,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookMainIconBook1": {
+      "file": "tarotbookmainiconbook1-410e0e63.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconBook2": {
+      "file": "tarotbookmainiconbook2-83359dbe.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconBook3": {
+      "file": "tarotbookmainiconbook3-cca59233.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconBook4": {
+      "file": "tarotbookmainiconbook4-a0c81945.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconBook5": {
+      "file": "tarotbookmainiconbook5-ebe92709.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconBook6": {
+      "file": "tarotbookmainiconbook6-763a9bf9.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMail": {
+      "delta": 0.0,
+      "detail": "88x89",
+      "file": "tarotbookmainiconmail-7a844a17.png",
+      "source": {
+        "block": "2cabdd8d8b3e3dbfd368341818e9f273",
+        "pathId": -8203990112737184279,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookMainIconMail1": {
+      "file": "tarotbookmainiconmail1-30af557f.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMail2": {
+      "file": "tarotbookmainiconmail2-23533d02.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMail3": {
+      "file": "tarotbookmainiconmail3-5b1d00a1.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMail4": {
+      "file": "tarotbookmainiconmail4-d1ecb409.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMem2": {
+      "file": "tarotbookmainiconmem2-66b2ce27.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMem3": {
+      "file": "tarotbookmainiconmem3-0d5d7f2b.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMem4": {
+      "file": "tarotbookmainiconmem4-a89c11e5.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMem5": {
+      "file": "tarotbookmainiconmem5-9068c1df.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMem6": {
+      "file": "tarotbookmainiconmem6-31a24d05.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconMem7": {
+      "file": "tarotbookmainiconmem7-d6e97211.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconPaper1": {
+      "file": "tarotbookmainiconpaper1-02208b98.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconPaper2": {
+      "file": "tarotbookmainiconpaper2-8f168267.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconPaper3": {
+      "file": "tarotbookmainiconpaper3-3b30001f.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconPaper4": {
+      "file": "tarotbookmainiconpaper4-9c78e50f.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconStar1": {
+      "file": "tarotbookmainiconstar1-8e58b03a.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconStar2": {
+      "file": "tarotbookmainiconstar2-2b9f94b3.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconStar3": {
+      "file": "tarotbookmainiconstar3-d21e9350.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconWiki1": {
+      "file": "tarotbookmainiconwiki1-5899af3a.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainIconWiki2": {
+      "file": "tarotbookmainiconwiki2-9f220ab7.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMainScreenFrame": {
+      "delta": 0.0,
+      "detail": "192x108",
+      "file": "tarotbookmainscreenframe-adc10bc3.png",
+      "source": {
+        "block": "7f70b3e82276393119aff7329dc8c523",
+        "pathId": 5026626712790718110,
+        "type": "Texture2D"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookMainSelectFrame": {
+      "file": "tarotbookmainselectframe-5a347c3e.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMenuIconBGradient": {
+      "file": "tarotbookmenuiconbgradient-0048a0a3.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x512-BC7-TarotBookRealMainPage-4ea96422"
+    },
+    "TarotBookMimiBookDecoItem1": {
+      "file": "tarotbookmimibookdecoitem1-94f25dd0.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiBookDecoItem2": {
+      "delta": 0.0,
+      "detail": "696x132",
+      "file": "tarotbookmimibookdecoitem2-7517046b.png",
+      "source": {
+        "block": "de5cfae28f48c9caec962b87af27acc0",
+        "pathId": 4260832082842241152,
+        "type": "Texture2D"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookMimiBookDecoItem3": {
+      "file": "tarotbookmimibookdecoitem3-94419a33.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiBookDecoItem4-1": {
+      "file": "tarotbookmimibookdecoitem4-1-edc76edc.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiBookDecoItem4-2": {
+      "file": "tarotbookmimibookdecoitem4-2-424bc04a.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiBookDecoItem4-3": {
+      "file": "tarotbookmimibookdecoitem4-3-64a1b924.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiBookDecoItem5": {
+      "delta": 1.867,
+      "detail": "1255x297",
+      "file": "tarotbookmimibookdecoitem5-31bf2718.png",
+      "source": {
+        "block": "de5cfae28f48c9caec962b87af27acc0",
+        "pathId": -4327807282499757848,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookMimiTalkDeco": {
+      "file": "tarotbookmimitalkdeco-cbfc7c1c.png",
+      "verdict": "unresolved",
+      "texture": "TarotBookMimiTalkDeco"
+    },
+    "TarotBookMimiTalkPanelArrow": {
+      "file": "tarotbookmimitalkpanelarrow-7eaf7ac4.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiTalkPanelBg": {
+      "delta": 0.0,
+      "detail": "60x60",
+      "file": "tarotbookmimitalkpanelbg-eeddaa74.png",
+      "source": {
+        "block": "de5cfae28f48c9caec962b87af27acc0",
+        "pathId": -3024940346684320372,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookMimiTalkPanelBgDeco": {
+      "file": "tarotbookmimitalkpanelbgdeco-5afd40b5.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiTalkPanelHintArrow": {
+      "file": "tarotbookmimitalkpanelhintarrow-7c9ab1b5.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookMimiTalkPanelOutline": {
+      "file": "tarotbookmimitalkpaneloutline-e72ce225.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookNextPageBtnBg": {
+      "delta": 0.0,
+      "detail": "60x77",
+      "file": "tarotbooknextpagebtnbg-75a48563.png",
+      "source": {
+        "block": "9699c58b0c523906c8f1763adace952b",
+        "pathId": -4454169138497357155,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "TarotBookQuestRewardTabLine": {
+      "delta": 0.0,
+      "detail": "36x16",
+      "file": "tarotbookquestrewardtabline-582b1f39.png",
+      "source": {
+        "block": "3d818c1209139a67ee004d96498bfeda",
+        "pathId": 6299064153791995705,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookQuestRewardTabLineCopy": {
+      "delta": 0.0,
+      "detail": "8x16",
+      "file": "tarotbookquestrewardtablinecopy-ec842d96.png",
+      "source": {
+        "block": "4bd2321be0095e80f46314d582e6943d",
+        "pathId": 7703411135135100310,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookQuestRewardTabOutline": {
+      "delta": 0.0,
+      "detail": "60x72",
+      "file": "tarotbookquestrewardtaboutline-1a6bd65f.png",
+      "source": {
+        "block": "3d818c1209139a67ee004d96498bfeda",
+        "pathId": 6541493852361709151,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookRealMainBg2": {
+      "delta": 0.0,
+      "detail": "1920x1080",
+      "file": "tarotbookrealmainbg2-2aa56ec1.png",
+      "source": {
+        "block": "7f70b3e82276393119aff7329dc8c523",
+        "pathId": 4047358851903169,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookReviewBtnBg": {
+      "file": "tarotbookreviewbtnbg-21ba46cd.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookReviewBtnIcon": {
+      "file": "tarotbookreviewbtnicon-83328cd4.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookRewardBg": {
+      "file": "tarotbookrewardbg-c694afdc.png",
+      "verdict": "unresolved",
+      "texture": "TarotBookRewardBg"
+    },
+    "TarotBookSubScreenFrame": {
+      "delta": 0.0,
+      "detail": "98x128",
+      "file": "tarotbooksubscreenframe-3f1a6065.png",
+      "source": {
+        "block": "2cabdd8d8b3e3dbfd368341818e9f273",
+        "pathId": 2952214525800767589,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "TarotBookSubScreenFrame01": {
+      "file": "tarotbooksubscreenframe01-ffc78746.png",
+      "verdict": "unresolved",
+      "texture": "TarotBookSubScreenFrame01"
+    },
+    "TarotBookTalkTabFrame": {
+      "file": "tarotbooktalktabframe-1916513c.png",
+      "verdict": "unresolved",
+      "texture": "sactx-1024x1024-BC7-TarotBookMimiTalkPage-abf05028"
+    },
+    "TarotBookToastIcon": {
+      "delta": 0.0,
+      "detail": "96x47",
+      "file": "tarotbooktoasticon-b1b95744.png",
+      "source": {
+        "block": "20daebcf1ad3af52070ffbc267f9db66",
+        "pathId": -6403584005508781892,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "UI_DecoArrow_05": {
+      "delta": 1.992,
+      "detail": "511x512",
+      "file": "ui-decoarrow-05-d76c32f9.png",
+      "source": {
+        "block": "1bfedad375bc80397becdb804409dd1b",
+        "pathId": -8042510360557400825,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "UI_FrameGlow_03": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "ui-frameglow-03-7108fe00.png",
+      "source": {
+        "block": "1bfedad375bc80397becdb804409dd1b",
+        "pathId": 890259749269470720,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "UI_Glow_05": {
+      "file": "ui-glow-05-8a751671.png",
+      "verdict": "unresolved",
+      "texture": "UI_Glow_05"
+    },
+    "UI_Glow_06": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "ui-glow-06-8358a6eb.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -3595798007403554539,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "UI_Glow_81": {
+      "delta": 0.0,
+      "detail": "248x248",
+      "file": "ui-glow-81-a7846da1.png",
+      "source": {
+        "block": "1bfedad375bc80397becdb804409dd1b",
+        "pathId": 4163160756860513697,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "UI_HintLightLine_01": {
+      "delta": 0.0,
+      "detail": "123x22",
+      "file": "ui-hintlightline-01-d10977cf.png",
+      "source": {
+        "block": "77ee3f96b3abc2586c6ab39a8b937596",
+        "pathId": 2831657265856608207,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "UI_Noise_10_Withmask.TGA": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "ui-noise-10-withmask-tga-f861f995.png",
+      "source": {
+        "block": "77ee3f96b3abc2586c6ab39a8b937596",
+        "pathId": -4944947954023790997,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "UI_Noise_57": {
+      "delta": 0.0,
+      "detail": "256x256",
+      "file": "ui-noise-57-c935ae93.png",
+      "source": {
+        "block": "77ee3f96b3abc2586c6ab39a8b937596",
+        "pathId": -7289299196840357523,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "UI_Noise_70_Lines": {
+      "delta": 0.0,
+      "detail": "128x128",
+      "file": "ui-noise-70-lines-e8a60ffe.png",
+      "source": {
+        "block": "a70f268126513a242ba88114eb240110",
+        "pathId": -20283571074109438,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "UI_ScanLine": {
+      "delta": 0.0,
+      "detail": "128x127",
+      "file": "ui-scanline-40edf0cb.png",
+      "source": {
+        "block": "2dd09d56ada743baacf93dda2a7afcbe",
+        "pathId": 3730475201300656331,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "UI_Special_1087_TarotBook": {
+      "delta": 0.498,
+      "detail": "883x875",
+      "file": "ui-special-1087-tarotbook-5f746e01.png",
+      "source": {
+        "block": "1bfedad375bc80397becdb804409dd1b",
+        "pathId": -1371109564286791169,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "UI_Star_05": {
+      "delta": 0.0,
+      "detail": "256x256",
+      "file": "ui-star-05-66c05e9c.png",
+      "source": {
+        "block": "a70f268126513a242ba88114eb240110",
+        "pathId": -6487557117468237468,
+        "type": "Sprite"
+      },
+      "verdict": "visual_identical"
+    },
+    "UI_WhiteBG": {
+      "delta": 0.0,
+      "detail": "4x4",
+      "file": "ui-whitebg-8299e898.png",
+      "source": {
+        "block": "77ee3f96b3abc2586c6ab39a8b937596",
+        "pathId": 3985686557177276568,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "WarningPattern26H": {
+      "delta": 0.0,
+      "detail": "48x36",
+      "file": "warningpattern26h-0ddcb282.png",
+      "source": {
+        "block": "c465c1bf4f37c1d2dbdbc2de9216509d",
+        "pathId": -2318800977317900930,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "WarningProgressHint": {
+      "delta": 0.0,
+      "detail": "30x30",
+      "file": "warningprogresshint-9fbd0bee.png",
+      "source": {
+        "block": "edc8ca800a6805cb189b6f6cd9774552",
+        "pathId": -1433144896167676910,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "WhiteBG": {
+      "delta": 0.0,
+      "detail": "4x4",
+      "file": "whitebg-f87ef5fb.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -3261805671506441723,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "WhiteBgSpacing": {
+      "delta": 0.0,
+      "detail": "12x12",
+      "file": "whitebgspacing-103a6108.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": 5452652035574489352,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    },
+    "WhiteBgV2": {
+      "delta": 0.0,
+      "detail": "6x6",
+      "file": "whitebgv2-674b16df.png",
+      "source": {
+        "block": "6c59002a23493310dec33e10c5181ee6",
+        "pathId": -6766045872146552543,
+        "type": "Sprite"
+      },
+      "verdict": "identical"
+    }
+  },
+  "tolerance": 2.0,
+  "total": 235
 }

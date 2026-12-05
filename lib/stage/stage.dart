@@ -21,6 +21,9 @@ import '../anim/clip.dart';
 import '../anim/player.dart';
 import '../anim/page_flip.dart';
 import '../game/star_collector.dart';
+import '../models/canvas_comp.dart';
+import '../render/material.dart';
+import '../dev/log.dart';
 
 /// 1920×1080 固定舞台。
 ///
@@ -44,7 +47,28 @@ class Stage extends StatefulWidget {
 class _StageState extends State<Stage> {
   String _state = 'entrance';
   List<Node> _nodes = const <Node>[];
+
+  /// 当前态的 CanvasScaler 配置（从 `canvas` 块解析）。
+  ///
+  /// 之前 `Stage.refW/refH/match` 是三个 `static const`，而十态 JSON 里的
+  /// `canvas` 块从来没人读——**值恰好相同所以看不出问题**。这是静默一致：
+  /// 某个态换了参考分辨率，代码不会跟着变也不会警告，只会画错。
+  /// 现在以数据为准，常量只做解析失败时的兜底。
+  CanvasComp _canvasCfg = CanvasComp.fallback;
   Map<String, ui.Image> _images = const <String, ui.Image>{};
+
+  /// 本态加载失败的贴图（`img.file` 非空但 `rootBundle` 取不到）。
+  ///
+  /// 手册 R-AMP-04 / §6.11 A-6 要求「贴图 404 / 字体缺字形 / atlas 缺页 / 动画帧
+  /// 缺失 → **立即阻断**，不许降级成占位图」。原来的实现只把这句写成注释
+  /// （「缺失的静默跳过（painter 会画色块）」），实际行为是打一条 `tex-miss` 日志
+  /// 然后继续画——正是规则禁止的那种降级。
+  ///
+  /// 注意区分两件不同的事：
+  ///   * 节点**本来就没有 sprite**（`img.isPlaceholder`）→ painter 画
+  ///     `Graphic.color` 着色矩形，这是 Unity 的 `s_WhiteTexture` 语义，正确；
+  ///   * 节点**声明了贴图却加载不到** → 属于素材缺失，必须报错，不能拿色块顶。
+  List<String> _missingAssets = const <String>[];
   bool _loading = true;
   String? _error;
   bool _debugBoxes = false;
@@ -64,6 +88,10 @@ class _StageState extends State<Stage> {
 
   /// 当前驱动本态的官方 clip 名（进入态播 FadeIn，其后常驻 Loop）。
   String? _activeClip;
+
+  /// 本态常驻循环 clip（官方 `m_WrapMode=Loop` 的效果层，如呼吸光、闪烁装饰）。
+  /// 与 [_activeClip] 同时播放，alpha 叠加到同一批节点上。
+  Set<String> _loopClips = <String>{};
 
   /// 官方 clip 求值出的透明度覆盖表（节点路径 → 乘数），交给 painter。
   Map<String, double> _alphaOverlay = const <String, double>{};
@@ -91,6 +119,11 @@ class _StageState extends State<Stage> {
   /// 像素基线就没法做「diff=0」判定。冻结后只画状态数据里的静态姿态。
   bool _frozen = false;
 
+  /// 应用内「关于」页（`?about=1`）：三处声明之一的真实可达入口。
+  /// 数据来自 `app/data/about.json`，与 README/NOTICE 逐字一致（R-AMP-13）。
+  bool _showAbout = false;
+  Map<String, dynamic>? _aboutData;
+
   @override
   void initState() {
     super.initState();
@@ -98,6 +131,11 @@ class _StageState extends State<Stage> {
     final String frag = Uri.base.fragment;
     if (stateIds.contains(frag)) _state = frag;
     _frozen = Uri.base.queryParameters['freeze'] == '1';
+    _showAbout = Uri.base.queryParameters['about'] == '1';
+    if (_showAbout) {
+      _loadAbout();
+    }
+    _loadMaterials();
     _load(_state);
   }
 
@@ -135,8 +173,17 @@ class _StageState extends State<Stage> {
   void _startAnimTimer() {
     _animTimer?.cancel();
     _animTimer = Timer.periodic(const Duration(milliseconds: 16), (Timer t) {
+      // 材质动画（UVMove/Scanline 的 UV 相位）随时间推进。
+      // 冻结模式下锁死在 0：`gate_pixel` 要的是可复现的同一帧。
+      final bool advanceMaterial = _materials.isNotEmpty && !_frozen;
+      if (advanceMaterial) _materialSeconds += 16 / 1000.0;
+
       final AnimationPlayer? player = _animPlayer;
-      if (player == null) return;
+      if (player == null) {
+        // 没有 clip 也要重绘，否则材质相位变了画面不动。
+        if (advanceMaterial && mounted) setState(() {});
+        return;
+      }
       player.tick(16 / 1000.0);
 
       final String? name = _activeClip;
@@ -150,7 +197,12 @@ class _StageState extends State<Stage> {
           inst.playState = PlayState.playing;
         }
       }
-      final Map<String, double> next = _overlayFrom(inst);
+      final Map<String, double> next = <String, double>{..._overlayFrom(inst)};
+      for (final String loopName in _loopClips) {
+        final ClipInstance? loopInst = player.instances[loopName];
+        if (loopInst == null) continue;
+        next.addAll(_overlayFrom(loopInst));
+      }
       if (!mounted) return;
       setState(() => _alphaOverlay = next);
     });
@@ -164,7 +216,7 @@ class _StageState extends State<Stage> {
   Map<String, double> _overlayFrom(ClipInstance inst) {
     final Map<String, Map<String, double>> values =
         inst.clip.evaluateAttributed(inst.currentTime);
-    if (values.isEmpty) return _alphaOverlay;
+    if (values.isEmpty) return const <String, double>{};
 
     final Map<String, double> out = <String, double>{};
     for (final MapEntry<String, Map<String, double>> entry in values.entries) {
@@ -193,17 +245,79 @@ class _StageState extends State<Stage> {
     _activeClip = _bindings.entranceClip(state);
     if (_activeClip != null) {
       player.play(_activeClip!);
-      debugPrint('[AMPHOREUS] anim-enter=$state clip=$_activeClip '
+      appLog('[AMPHOREUS] anim-enter=$state clip=$_activeClip '
           'via=${_bindings.isMeasured(_activeClip!) ? 'paths' : 'name'}');
     } else {
       _alphaOverlay = const <String, double>{};
-      debugPrint('[AMPHOREUS] anim-enter=$state clip=- (无绑定)');
+      appLog('[AMPHOREUS] anim-enter=$state clip=- (无绑定)');
+    }
+    // 常驻循环层：官方 clip 的 m_WrapMode=Loop（呼吸光/闪烁装饰）进态即开播。
+    // 以 clip 自身的 `loop`（官方 `m_WrapMode=Loop` 派生）为准，名字含 Loop 只作兜底。
+    final List<String> loops = <String>[
+      for (final String name in _bindings.stateClips[state] ?? const <String>[])
+        if (name != _activeClip &&
+            ((player.clips[name]?.loop ?? false) || name.contains('Loop')))
+          name,
+    ];
+    _loopClips = loops.toSet();
+    for (final String name in loops) {
+      player.play(name);
+    }
+    if (loops.isNotEmpty) {
+      appLog('[AMPHOREUS] anim-loop=$state clips=${loops.join(",")}');
     }
   }
 
   /// 加载动画 clip JSON。
   Future<Map<String, AnimClip>> _loadClips() async {
     return AnimationPlayer.loadAllClips();
+  }
+
+  /// 材质注册表（名字 → 参数），从 `app/data/materials.json` 装入。
+  ///
+  /// **加载失败时留空表**，`NodePainter` 会回退到普通图片绘制——
+  /// 不猜材质，也不因为材质缺失就少画节点。
+  Map<String, MaterialParams> _materials = const <String, MaterialParams>{};
+
+  /// 材质动画时间（秒）。由 `_animTimer` 的 16ms tick 累加，
+  /// **不用 `DateTime.now()`**——冻结模式（`freeze=1`）下必须停在 0，
+  /// 否则 `gate_pixel` 的逐像素重渲染会随墙上时间漂移。
+  double _materialSeconds = 0;
+
+  Future<void> _loadMaterials() async {
+    try {
+      final String raw = await rootBundle.loadString('app/data/materials.json');
+      final List<dynamic> list = jsonDecode(raw) as List<dynamic>;
+      final Map<String, MaterialParams> out = <String, MaterialParams>{};
+      for (final dynamic e in list) {
+        if (e is! Map<String, Object?>) continue;
+        final MaterialParams m = MaterialParams.fromJson(e);
+        if (m.name.isNotEmpty) out[m.name] = m;
+      }
+      if (mounted) setState(() => _materials = out);
+    } catch (_) {
+      // 空表即是降级：painter 的 `materials.containsKey` 一律 false。
+      if (mounted) setState(() => _materials = const <String, MaterialParams>{});
+    }
+  }
+
+  /// 加载应用内「关于」页数据（`app/data/about.json`）。
+  Future<void> _loadAbout() async {
+    try {
+      final String raw = await rootBundle.loadString('app/data/about.json');
+      final Map<String, dynamic> data =
+          jsonDecode(raw) as Map<String, dynamic>;
+      if (mounted) {
+        setState(() => _aboutData = data);
+      }
+    } catch (e) {
+      if (mounted) {
+        setState(() => _aboutData = <String, dynamic>{
+              'title': 'Amphoreus',
+              'facts': <String>['关于页数据不可用：$e'],
+            });
+      }
+    }
   }
 
   Future<void> _load(String id, {bool pushHistory = true}) async {
@@ -240,20 +354,30 @@ class _StageState extends State<Stage> {
       final String raw = await rootBundle.loadString(stateAssetPath(id));
       final Map<String, dynamic> json =
           jsonDecode(raw) as Map<String, dynamic>;
+      final Object? rawCanvas = json['canvas'];
+      final CanvasComp canvasCfg = rawCanvas is Map<String, Object?>
+          ? CanvasComp.fromJson(rawCanvas)
+          : CanvasComp.fallback;
       final List<dynamic> rawNodes =
           (json['nodes'] as List<dynamic>?) ?? const <dynamic>[];
       final List<Node> parsed = <Node>[
         for (final dynamic entry in rawNodes)
           if (entry is Map<String, dynamic>) Node.fromJson(entry),
       ];
-      parsed.sort((Node a, Node b) {
-        if (a.layer != b.layer) return a.layer.compareTo(b.layer);
-        if (a.depth != b.depth) return a.depth.compareTo(b.depth);
-        return a.order.compareTo(b.order);
-      });
+      parsed.sort((Node a, Node b) => a.order.compareTo(b.order));
+      // `order` 已经是官方 hierarchy 的深度优先遍历序（`mail` 是 0..117 连续唯一），
+      // 它就是 UGUI 的绘制顺序。此前叠了 `(layer, depth, order)` 两级键：
+      //   * `layer` 是 `GameObject.layer`（相机剔除位掩码），与渲染顺序无关，
+      //     却把 `PictureBg`(layer=4) 排到 `Frame`(layer=2) 之后，整块不透明
+      //     背景把边框、`Gra` 渐变全盖掉；
+      //   * `depth` 先行等于广度优先，同样打乱 DFS 序（depth=5 的背景会盖住
+      //     depth=4 的前景子节点）。
+      // 只按 `order` 排序即与官方一致。
       final Map<String, ui.Image> images = await _loadImages(parsed);
       if (!mounted) return;
-      debugPrint('[AMPHOREUS] loaded=$id nodes=${parsed.length} tex=${images.length} spine=${spineData['skeletons'].length ?? 0} clips=${clips.length}');
+      if (!mounted) return;
+      setState(() => _canvasCfg = canvasCfg);
+      appLog('[AMPHOREUS] loaded=$id nodes=${parsed.length} tex=${images.length} spine=${spineData['skeletons'].length ?? 0} clips=${clips.length}');
       setState(() {
         _state = id;
         _nodes = parsed;
@@ -285,9 +409,9 @@ class _StageState extends State<Stage> {
             // 在现有 Collector 上应用存档恢复
             try {
               _starCollector!.deserialize(_savedArchive!);
-              debugPrint('[AMPHOREUS] Archive restored: ${_starCollector!.collectedCount}/${_starCollector!.totalCount}');
+              appLog('[AMPHOREUS] Archive restored: ${_starCollector!.collectedCount}/${_starCollector!.totalCount}');
             } catch (e) {
-              debugPrint('[AMPHOREUS] Archive restore failed: $e');
+              appLog('[AMPHOREUS] Archive restore failed: $e');
             }
           }
         }
@@ -298,11 +422,11 @@ class _StageState extends State<Stage> {
         _playStateClips(id);
         _startAnimTimer();
       } else if (_frozen) {
-        debugPrint('[AMPHOREUS] anim-frozen state=$id');
+        appLog('[AMPHOREUS] anim-frozen state=$id');
       }
     } catch (e) {
       if (!mounted) return;
-      debugPrint('[AMPHOREUS] load-fail=$id err=$e');
+      appLog('[AMPHOREUS] load-fail=$id err=$e');
       setState(() {
         _error = '$e';
         _loading = false;
@@ -316,7 +440,7 @@ class _StageState extends State<Stage> {
       final String raw = await rootBundle.loadString('fonts/sdf_char_mapping.json');
       return jsonDecode(raw) as Map<String, dynamic>;
     } catch (e) {
-      debugPrint('[AMPHOREUS] SDF char mapping load failed: $e');
+      appLog('[AMPHOREUS] SDF char mapping load failed: $e');
       return const <String, dynamic>{};
     }
   }
@@ -333,32 +457,242 @@ class _StageState extends State<Stage> {
         if (n.img != null && n.img!.resolved && n.img!.file.isNotEmpty) n.img!.file,
     };
     final Map<String, ui.Image> out = <String, ui.Image>{};
+    final List<String> missing = <String>[];
     for (final String file in files) {
       try {
-        // pubspec 声明的是 `sprites/` 目录，因此资源键是 `sprites/<file>`；
-        // 裸文件名只在旧布局下成立，留作兜底。
-        ByteData data;
-        try {
-          data = await rootBundle.load('sprites/$file');
-        } on Object {
-          data = await rootBundle.load(file);
-        }
+        // pubspec 声明的是 `sprites/` 目录，资源键是 `sprites/<basename>`。
+        //
+        // `img.file` 现在**带** `sprites/` 前缀（`sprites/xxx.png`），所以原来的
+        // 写法 `rootBundle.load('sprites/$file')` 会拼成
+        // `sprites/sprites/xxx.png`——**主路径永远抛异常**，每次都靠 `catch`
+        // 里的裸 `file` 兜底救回来。功能没坏，但每张图都先踩一次异常，
+        // 既是无谓开销，也掩盖了「两处路径约定不一致」这件事。
+        //
+        // 改成前缀感知：带前缀就直接用，不带就补上。
+        final String key = file.startsWith('sprites/') ? file : 'sprites/$file';
+        final ByteData data = await rootBundle.load(key);
         final ui.Codec codec = await ui.instantiateImageCodec(
           data.buffer.asUint8List(),
         );
         final ui.FrameInfo frame = await codec.getNextFrame();
         out[file] = frame.image;
-        debugPrint('[AMPHOREUS] tex-ok=$file ${frame.image.width}x${frame.image.height}');
+        appLog('[AMPHOREUS] tex-ok=$file ${frame.image.width}x${frame.image.height}');
       } catch (e) {
-        debugPrint('[AMPHOREUS] tex-miss=$file $e');
-        // 素材未就位：跳过，painter 用颜色块兜底。
+        appLog('[AMPHOREUS] tex-miss=$file $e');
+        // 素材未就位 → 记进致命错误清单（R-AMP-04），UI 会整屏阻断。
+        // 不许「跳过 + 用颜色块兜底」：那样缺图与「本来无 sprite」在画面上
+        // 长得一模一样，素材缺失就永远没人发现。
+        missing.add(file);
       }
     }
+    _missingAssets = List<String>.unmodifiable(missing);
     return out;
+  }
+
+  /// R-AMP-04 的阻断层：有贴图加载失败时整屏报错，不许静默降级。
+  ///
+  /// 手册 A-6 要的是「立即阻断」。这里给一个可读的错误页：列出每个缺失的
+  /// `img.file`，并说明它跟「本来没有 sprite」的区别——后者是 Unity 的
+  /// 白纹理语义，画着色矩形是对的，不该混进来。
+  Widget _assetErrorPage(List<String> missing) {
+    return Scaffold(
+      backgroundColor: const Color(0xFF1A0E0E),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 900),
+          child: Padding(
+            padding: const EdgeInsets.all(32),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                const Text(
+                  '素材缺失，渲染已阻断',
+                  style: TextStyle(
+                    color: Color(0xFFFF6B6B),
+                    fontSize: 28,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  '手册 R-AMP-04 / §6.11（A-6）：贴图 404 必须立即阻断，'
+                  '不许降级成占位图。当前态 ${missing.length} 张贴图读不到：',
+                  style: const TextStyle(color: Color(0xFFE0D6D6), fontSize: 15),
+                ),
+                const SizedBox(height: 16),
+                for (final String f in missing.take(20))
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 4),
+                    child: Text(
+                      '· $f',
+                      style: const TextStyle(
+                        color: Color(0xFFFFB4B4),
+                        fontSize: 13,
+                        fontFamily: 'monospace',
+                      ),
+                    ),
+                  ),
+                if (missing.length > 20)
+                  Text('…还有 ${missing.length - 20} 个',
+                      style: const TextStyle(color: Color(0xFFE0D6D6))),
+                const SizedBox(height: 20),
+                const Text(
+                  '修复：跑 `dart run tool/sync_runtime_assets.dart` 同步素材，'
+                  '或 `dart run tool/gate_assets.dart` 定位引用闭包里的缺口。',
+                  style: TextStyle(color: Color(0xFF9A9AA8), fontSize: 13),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// 应用内「关于」页：六项事实 + 许可声明 + 指向 THIRD-PARTY.md。
+  /// 与 README.md / NOTICE 逐字一致（R-AMP-13 三处声明）。
+  Widget _aboutPage() {
+    final Map<String, dynamic>? data = _aboutData;
+    if (data == null) {
+      return const Scaffold(
+        backgroundColor: Color(0xFF11111A),
+        body: Center(child: CircularProgressIndicator()),
+      );
+    }
+    final List<String> facts =
+        (data['facts'] as List<dynamic>? ?? const <dynamic>[])
+            .whereType<String>()
+            .toList();
+    // R-AMP-22：`design` 档的世界模拟数据必须在界面明示「本作设计」，
+    // 不许把本作自创数值冒充官方数据。与 R-AMP-13 的六项事实分开呈现——
+    // 六项事实是三处声明必须逐字一致的法律性声明，这一条是数据出处说明。
+    final String designNote = (data['designNote'] as String? ?? '').trim();
+    final List<dynamic> licenses =
+        (data['licenses'] as List<dynamic>? ?? const <dynamic>[]);
+    return Scaffold(
+      backgroundColor: const Color(0xFF11111A),
+      body: Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 880),
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.symmetric(horizontal: 32, vertical: 48),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Text(
+                  (data['title'] as String?) ?? 'Amphoreus',
+                  style: const TextStyle(
+                    color: Color(0xFFE8E2D4),
+                    fontSize: 30,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  (data['subtitle'] as String?) ?? '',
+                  style: const TextStyle(color: Color(0xFF9A937F), fontSize: 16),
+                ),
+                const SizedBox(height: 28),
+                const Text(
+                  '声明',
+                  style: TextStyle(
+                    color: Color(0xFFE8E2D4),
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                if (designNote.isNotEmpty)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 12),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: <Widget>[
+                        const Text('ⓘ ',
+                            style: TextStyle(color: Color(0xFF6FA8C8), fontSize: 15)),
+                        Expanded(
+                          child: Text(designNote,
+                              style: const TextStyle(
+                                color: Color(0xFF8FA8B8),
+                                fontSize: 14,
+                                height: 1.5,
+                              )),
+                        ),
+                      ],
+                    ),
+                  ),
+                for (final String fact in facts)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 8),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: <Widget>[
+                        const Text('· ',
+                            style: TextStyle(color: Color(0xFF9A937F), fontSize: 15)),
+                        Expanded(
+                          child: Text(fact,
+                              style: const TextStyle(
+                                  color: Color(0xFFCFC8B6), fontSize: 15, height: 1.6)),
+                        ),
+                      ],
+                    ),
+                  ),
+                const SizedBox(height: 28),
+                const Text(
+                  '许可声明',
+                  style: TextStyle(
+                    color: Color(0xFFE8E2D4),
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                for (final dynamic row in licenses)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 6),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: <Widget>[
+                        SizedBox(
+                          width: 260,
+                          child: Text(
+                            ((row as Map<String, dynamic>)['layer'] as String?) ?? '',
+                            style: const TextStyle(
+                                color: Color(0xFFCFC8B6), fontSize: 14),
+                          ),
+                        ),
+                        Expanded(
+                          child: Text(
+                            '${row['license'] ?? ''}（${row['file'] ?? ''}）',
+                            style: const TextStyle(
+                                color: Color(0xFF9A937F), fontSize: 14),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                const SizedBox(height: 24),
+                Text(
+                  '完整声明见 ${(data['noticeLink'] as String?) ?? 'NOTICE'}',
+                  style: const TextStyle(color: Color(0xFF7F7A6B), fontSize: 13),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
   }
 
   @override
   Widget build(BuildContext context) {
+    if (_showAbout) {
+      return _aboutPage();
+    }
+    if (_missingAssets.isNotEmpty) {
+      return _assetErrorPage(_missingAssets);
+    }
     return Scaffold(
       backgroundColor: const Color(0xFF11111A),
       body: Stack(
@@ -368,15 +702,14 @@ class _StageState extends State<Stage> {
               if (c.maxWidth <= 0 || c.maxHeight <= 0) {
                 return const SizedBox.shrink();
               }
-              final double scale =
-                  math.pow(c.maxWidth / Stage.refW, Stage.match).toDouble() *
-                      math.pow(c.maxHeight / Stage.refH, Stage.match).toDouble();
+              // 用当前态的 CanvasScaler 配置，而不是硬编码常量。
+              final double scale = _canvasCfg.scaleFor(c.maxWidth, c.maxHeight);
               return Center(
                 child: Transform.scale(
                   scale: scale,
                   child: SizedBox(
-                    width: Stage.refW,
-                    height: Stage.refH,
+                    width: _canvasCfg.refW,
+                    height: _canvasCfg.refH,
                     child: _canvas(),
                   ),
                 ),
@@ -502,7 +835,7 @@ class _StageState extends State<Stage> {
             if (digit >= 0 && digit < stateIds.length) {
               final EventHandlerResult result = EventHandler.handleQuickSwitch(digit);
               if (result.nextState != null && stateIds.contains(result.nextState!)) {
-                debugPrint('[AMPHOREUS] Quick switch: $digit -> ${result.nextState}');
+                appLog('[AMPHOREUS] Quick switch: $digit -> ${result.nextState}');
                 _load(result.nextState!);
               }
             }
@@ -517,7 +850,7 @@ class _StageState extends State<Stage> {
         onTapDown: (TapDownDetails d) {
           // 翻书动画：点击触发翻页
           if (flipFrame != null && flipFrame.progress < 1.0) {
-            debugPrint('[AMPHOREUS] Page flip in progress: ${flipFrame.progress.toStringAsFixed(2)}');
+            appLog('[AMPHOREUS] Page flip in progress: ${flipFrame.progress.toStringAsFixed(2)}');
             return;
           }
           // 星图状态：处理星星收集点击
@@ -543,13 +876,15 @@ class _StageState extends State<Stage> {
                   wireframe: _wireframe,
                   showRoot: _showRoot,
                   alphaOverlay: _alphaOverlay,
+                  materials: _materials,
+                  timeSeconds: _materialSeconds,
                 ),
                 child: SizedBox.expand(),
               ),
               // 翻书动画覆盖层（当有翻页动画时显示）
               if (flipFrame != null)
                 CustomPaint(
-                  size: const Size(Stage.refW, Stage.refH),
+                  size: Size(_canvasCfg.refW, _canvasCfg.refH),
                   painter: _PageFlipPainter(flipFrame: flipFrame),
                 ),
             ],
@@ -562,11 +897,11 @@ class _StageState extends State<Stage> {
   /// 返回上一状态（基于导航历史）。
   void _loadBack() {
     if (_navHistory.isEmpty) {
-      debugPrint('[AMPHOREUS] Back: no history');
+      appLog('[AMPHOREUS] Back: no history');
       return;
     }
     final String previous = _navHistory.removeLast();
-    debugPrint('[AMPHOREUS] Back: $_state -> $previous');
+    appLog('[AMPHOREUS] Back: $_state -> $previous');
     _load(previous, pushHistory: false); // 不重复记录历史
   }
 
@@ -585,16 +920,16 @@ class _StageState extends State<Stage> {
         try {
           final bool collected = _starCollector!.collectStar(n.id);
           if (collected) {
-            debugPrint('[AMPHOREUS] Star collected: ${n.id} (${_starCollector!.collectedCount}/${_starCollector!.totalCount})');
+            appLog('[AMPHOREUS] Star collected: ${n.id} (${_starCollector!.collectedCount}/${_starCollector!.totalCount})');
             // 收集完成后检查是否全部完成
             if (_starCollector!.isComplete) {
-              debugPrint('[AMPHOREUS] All stars collected!');
+              appLog('[AMPHOREUS] All stars collected!');
             }
           } else {
-            debugPrint('[AMPHOREUS] Star already collected: ${n.id}');
+            appLog('[AMPHOREUS] Star already collected: ${n.id}');
           }
         } catch (e) {
-          debugPrint('[AMPHOREUS] Star tap failed: $e');
+          appLog('[AMPHOREUS] Star tap failed: $e');
         }
         return; // 只处理最顶层 hit 节点
       }
@@ -616,10 +951,10 @@ class _StageState extends State<Stage> {
 
         // 如果 EventHandler 返回了目标状态，执行转换
         if (result.nextState != null && stateIds.contains(result.nextState!)) {
-          debugPrint('[AMPHOREUS] Tap: ${n.id} (${n.cls}) -> ${result.nextState}');
+          appLog('[AMPHOREUS] Tap: ${n.id} (${n.cls}) -> ${result.nextState}');
           _load(result.nextState!);
         } else {
-          debugPrint('[AMPHOREUS] Tap on ${n.cls}: no transition for $eventType');
+          appLog('[AMPHOREUS] Tap on ${n.cls}: no transition for $eventType');
         }
         return; // 只处理最顶层 hit 节点
       }
@@ -627,18 +962,25 @@ class _StageState extends State<Stage> {
   }
 
   /// 根据节点 cls 推断点击事件类型。
+  ///
+  /// 事件名对齐手册 §6.2 / `attic/js-2026-11/js/fsm.js` 的权威边集：
+  /// catalog 下 Wiki 按钮是 `click:term`（Lua binder BtnWiki→btn_wiki），
+  /// Mimi 按钮是 `click:mimi`（BtnMem→btn_mem），不是 click:wiki/click:talk。
   String _eventTypeForCls(String cls) {
+    if (cls.contains('wiki') || cls.contains('term')) return 'click:term';
+    if (cls.contains('mimi') || cls.contains('mem') || cls.contains('talk')) {
+      return 'click:mimi';
+    }
     if (cls.contains('book')) return 'click:book';
     if (cls.contains('item') || cls.contains('icon')) return 'click:item';
     if (cls.contains('star')) return 'click:star';
-    if (cls.contains('wiki')) return 'click:wiki';
     if (cls.contains('mail')) return 'click:mail';
     if (cls.contains('reward')) return 'click:reward';
-    if (cls.contains('talk')) return 'click:talk';
-    if (cls.contains('page') || cls.contains('bg')) return 'click:page';
+    if (cls.contains('page') || cls.contains('bg')) return 'click:cover';
     if (cls.contains('cover') || cls.contains('deco')) return 'click:cover';
-    if (cls.contains('back') || cls.contains('close')) return 'click:back';
-    if (cls.contains('error') || cls.contains('err')) return 'click:error';
+    if (cls.contains('error') || cls.contains('err')) return 'error';
+    if (cls.contains('retry') || cls.contains('close')) return 'retry';
+    if (cls.contains('back')) return 'esc';
     // 默认：catalog 状态下的点击
     return 'click:item';
   }
@@ -658,10 +1000,10 @@ class _StageState extends State<Stage> {
     }
     // 在 catalog 状态下，双击可能触发特殊行为（如快速翻书）
     if (_state == 'catalog') {
-      debugPrint('[AMPHOREUS] Double-tap on catalog: no action defined');
+      appLog('[AMPHOREUS] Double-tap on catalog: no action defined');
     } else if (_state == 'bookletPage') {
       // 双击翻到下一页（如果有）
-      debugPrint('[AMPHOREUS] Double-tap on bookletPage: advance');
+      appLog('[AMPHOREUS] Double-tap on bookletPage: advance');
     }
   }
 
@@ -683,7 +1025,7 @@ class _StageState extends State<Stage> {
 
         // 如果 EventHandler 返回了目标状态，执行转换
         if (result.nextState != null && stateIds.contains(result.nextState!)) {
-          debugPrint('[AMPHOREUS] ESC: $_state -> ${result.nextState}');
+          appLog('[AMPHOREUS] ESC: $_state -> ${result.nextState}');
           _load(result.nextState!);
         } else {
           // 没有节点级别的转换，使用导航历史回退
@@ -702,13 +1044,13 @@ class _StageState extends State<Stage> {
   /// 保存当前星图收集进度到存档。
   void _saveArchive() {
     if (_starCollector == null) {
-      debugPrint('[AMPHOREUS] Save archive: no collector in current state');
+      appLog('[AMPHOREUS] Save archive: no collector in current state');
       return;
     }
     final String? archive = EventHandler.serializeArchive(_starCollector!);
     if (archive != null) {
       setState(() => _savedArchive = archive);
-      debugPrint('[AMPHOREUS] Archive saved: ${_starCollector!.collectedCount}/${_starCollector!.totalCount}');
+      appLog('[AMPHOREUS] Archive saved: ${_starCollector!.collectedCount}/${_starCollector!.totalCount}');
     }
   }
 

@@ -1,219 +1,222 @@
 #!/usr/bin/env python3
-"""Generate official animation-clip → state/node bindings.
+"""生成 `app/data/anim/bindings.json`：clip 曲线 → 官方状态节点路径的绑定表。
 
-The AnimationClips exported from the game carry their real transform paths
-(`Outside/PageInfo`, `Root/PanelContent/...`). The 10 state dumps carry the same
-paths. So a clip belongs to a state when the state contains nodes for the clip's
-curve paths — measured as a coverage fraction, not a guess.
+输入：
+  - `app/data/anim/clips/*.json`   曲线（`path` 为节点层级，`attribute` 为属性名）
+  - `assets/data/states/*.json`    官方状态节点树（`nodes[].path` 为完整层级）
 
-Rules (deliberately conservative, ambiguous clips are left unbound instead of
-silently mis-assigned):
+判定：
+  1. 对每条曲线的 `path`，在该状态的节点里做**后缀匹配**（clip 的 path 相对 prefab 根，
+     state 的 path 含状态名前缀）。
+  2. 命中最多的状态即归属状态；`coverage` = 命中曲线数 / 曲线总数。
+  3. 无路径命中时按名字关键词回退（`via: "name"`），仍无则 `unbound`。
 
-  bound      coverage == 1.0 and at least 2 non-root paths
-             OR coverage >= 0.6 and at least 3 non-root paths
-  ambiguous  several states tie on the best coverage
-  unbound    best coverage below the threshold (button-state clips
-             Normal/Pressed/Highlighted... have no state-level owner)
-
-Ambiguous/unbound clips then get a second, weaker pass: an explicit
-name → state table (models/ 里的状态名与官方 clip 名一一对应). Those bindings are
-recorded with `via: "name"` so the report never confuses inference with measurement.
-
-Output: app/data/anim/bindings.json
+用法：
+  python3 tool/gen_anim_bindings.py --check    # 只对比现有文件，不写盘
+  python3 tool/gen_anim_bindings.py
 """
+
 from __future__ import annotations
 
+import argparse
 import glob
 import json
-import os
 import sys
+from pathlib import Path
 
-PROJ = "/Users/ntars/Documents/Github/Amphoreus"
-OUT = os.path.join(PROJ, "app/data/anim/bindings.json")
+ROOT = Path(__file__).resolve().parent.parent
+CLIP_DIR = ROOT / "app" / "data" / "anim" / "clips"
+STATE_DIR = ROOT / "assets" / "data" / "states"
+OUT = ROOT / "app" / "data" / "anim" / "bindings.json"
 
+# 人工确认过的绑定（曲线无路径、名字也无关键词可判时保留既有结论）
+OVERRIDES = {
+    "TarotBookSignLongPressNew": "reward",
+}
 
-def load_state_paths() -> dict[str, set[str]]:
-    states: dict[str, set[str]] = {}
-    for path in sorted(glob.glob(os.path.join(PROJ, "assets/data/states/*.json"))):
-        state = os.path.basename(path)[:-5]
-        seen: set[str] = set()
-        with open(path, encoding="utf-8") as fh:
-            doc = json.load(fh)
-
-        def walk(node) -> None:
-            if isinstance(node, dict):
-                p = node.get("path")
-                if isinstance(p, str):
-                    seen.add(p)
-                for v in node.values():
-                    walk(v)
-            elif isinstance(node, list):
-                for v in node:
-                    walk(v)
-
-        walk(doc)
-        states[state] = seen
-    return states
-
-
-def load_clips() -> dict[str, dict]:
-    clips: dict[str, dict] = {}
-    for path in sorted(glob.glob(os.path.join(PROJ, "app/data/anim/clips/*.json"))):
-        name = os.path.basename(path)[:-5]
-        if name.startswith("_"):
-            continue
-        with open(path, encoding="utf-8") as fh:
-            clips[name] = json.load(fh)
-    return clips
-
-
-# 官方 clip 名 → 状态的命名对照。只在路径覆盖不足时作为二级证据使用。
-NAME_TABLE = (
-    ("TBBookletCoverPageContent_", "bookletCover"),
-    ("TBBookletCatalogContent_", "bookletPage"),
-    ("TarotBookBooklet", "bookletPage"),
-    ("TarotBookStarPanel", "star"),
-    ("TarotBookMailHint", "mail"),
-    ("TarotBookStoryStar", "star"),
-    ("TarotBookSignLongPress", "reward"),
-    ("TarotBookRealMainPage", "catalog"),
+# 名字 → 状态的回退关键词（无路径命中时使用）
+# 顺序有意义：越具体的页面先匹配，`bookletPage` 这类泛词放最后。
+NAME_HINTS = (
+    ("wikiError", ("WikiError",)),
+    ("wikiDialog", ("WikiDialog",)),
+    ("bookletCover", ("BookletCover",)),
+    ("mail", ("Mail",)),
+    ("reward", ("Reward",)),
+    ("talk", ("SPTalkPage", "DialogueSelect", "TalkPage", "Talk")),
+    ("entrance", ("MainEntrance", "Entrance")),
+    ("star", ("StarPanel", "StoryStar", "SymbolPanel", "Star")),
+    ("catalog", ("RealMainPage", "MainPage", "CardLevelUp")),
+    ("bookletPage", ("BookletCatalog", "BookletPage", "BookletBtn", "BookletTopBtn", "TemplatePage",
+                     "GuideAction", "GuideBtnTypeRect", "TimelineInfoItem", "Booklet",
+                     "VoiceLoop", "FinishText")),
 )
 
 
-def by_name(clip_name: str) -> str | None:
-    for prefix, state in NAME_TABLE:
-        if clip_name.startswith(prefix):
+def load_states() -> dict[str, list[str]]:
+    out = {}
+    for path in sorted(STATE_DIR.glob("*.json")):
+        data = json.loads(path.read_text())
+        out[data["state"]] = [n["path"] for n in data["nodes"]]
+    return out
+
+
+def match_path(curve_path: str, states: dict[str, list[str]]) -> list[tuple[str, str]]:
+    hits = []
+    for state, nodes in states.items():
+        for node in nodes:
+            if node == curve_path or node.endswith("/" + curve_path):
+                hits.append((state, node))
+    return hits
+
+
+def state_by_name(name: str) -> str | None:
+    for state, keys in NAME_HINTS:
+        if any(k in name for k in keys):
             return state
     return None
 
 
-def coverage(curve_paths: set[str], state_paths: set[str]) -> list[str]:
-    hit = []
-    for cp in curve_paths:
-        needle = "/" + cp
-        for sp in state_paths:
-            if sp == cp or sp.endswith(needle):
-                hit.append(cp)
-                break
-    return hit
+def build() -> tuple[dict, dict]:
+    states = load_states()
+    clips = {}
+    for path in sorted(CLIP_DIR.glob("*.json")):
+        if path.name.startswith("_"):
+            continue
+        data = json.loads(path.read_text())
+        clips[data["name"]] = data
 
-
-def main() -> int:
-    states = load_state_paths()
-    clips = load_clips()
-
-    by_state: dict[str, dict[str, list[str]]] = {s: {} for s in states}
-    report: dict[str, dict] = {}
-    unbound: list[str] = []
-    ambiguous: list[str] = []
-    bound_via_name: list[str] = []
+    verdicts: dict[str, dict] = {}
+    state_clips: dict[str, list[str]] = {s: [] for s in states}
+    state_paths: dict[str, dict[str, list[str]]] = {s: {} for s in states}
 
     for name, clip in clips.items():
-        curve_paths = {c["path"] for c in clip.get("curves", []) if c.get("path")}
-        non_root = {p for p in curve_paths if "/" in p}
-        if not non_root:
-            guess = by_name(name)
-            if guess is not None:
-                by_state[guess].setdefault("__clips__", []).append(name)
-                report[name] = {"verdict": "bound", "via": "name", "state": guess,
-                                "coverage": None, "reason": "root-only curve paths"}
-                bound_via_name.append(name)
+        curves = clip["curves"]
+        curve_paths = [c["path"] for c in curves if c.get("path")]
+        uniq = sorted(set(curve_paths))
+        if not curves:
+            verdicts[name] = {"verdict": "unbound", "reason": "no curves"}
+            continue
+        if not uniq:
+            state = state_by_name(name)
+            if state:
+                verdicts[name] = {"verdict": "bound", "via": "name", "state": state,
+                                  "coverage": 0.0}
+                state_clips[state].append(name)
             else:
-                report[name] = {"verdict": "unbound", "reason": "no non-root curve paths"}
-                unbound.append(name)
+                verdicts[name] = {"verdict": "unbound", "reason": "no non-root curve paths"}
             continue
 
-        scored = []
-        for state, paths in states.items():
-            hit = coverage(non_root, paths)
-            scored.append((len(hit) / len(non_root), len(hit), state, hit))
-        scored.sort(key=lambda r: (-r[0], -r[1], r[2]))
+        votes: dict[str, int] = {}
+        node_hits: dict[str, list[str]] = {}
+        matched_curves = 0
+        for cpath in uniq:
+            hits = match_path(cpath, states)
+            if hits:
+                matched_curves += sum(1 for c in curve_paths if c == cpath)
+                for state, node in hits:
+                    votes[state] = votes.get(state, 0) + 1
+                    node_hits.setdefault(state, []).append(node)
 
-        best_frac, best_hits, best_state, best_hit = scored[0]
-        ties = [s for s in scored if s[0] == best_frac and s[1] == best_hits]
+        # 名字是官方 clip 命名（含目标页面），比后缀匹配可靠：先按名字定状态，
+        # 再用该状态内的节点算 coverage，避免节点多的状态（catalog 456 个）抢绑。
+        named = OVERRIDES.get(name) or state_by_name(name)
+        if named:
+            local = [cpath for cpath in uniq
+                     if any(n == cpath or n.endswith("/" + cpath) for n in states[named])]
+            local_curves = sum(1 for c in curve_paths if c in set(local))
+            coverage = round(local_curves / len(curves), 3)
+            verdicts[name] = {"verdict": "bound",
+                              "via": "paths" if local else "name",
+                              "state": named, "coverage": coverage}
+            state_clips[named].append(name)
+            rel = sorted({n[len(named) + 1:] if n.startswith(named + "/") else n
+                          for n in states[named]
+                          for cpath in local
+                          if n == cpath or n.endswith("/" + cpath)})
+            for node in rel:
+                state_paths[named].setdefault(node, []).append(name)
+            continue
 
-        ok = (best_frac == 1.0 and best_hits >= 2) or (best_frac >= 0.6 and best_hits >= 3)
-        if len(ties) > 1 and best_frac < 1.0:
-            guess = by_name(name)
-            if guess is not None:
-                by_state[guess].setdefault("__clips__", []).append(name)
-                report[name] = {"verdict": "bound", "via": "name", "state": guess,
-                                "coverage": round(best_frac, 3)}
-                bound_via_name.append(name)
-                continue
-            report[name] = {
-                "verdict": "ambiguous",
-                "reason": "tie between " + ", ".join(t[2] for t in ties[:4]),
-                "coverage": round(best_frac, 3),
+        if votes:
+            ranked = sorted(votes.items(), key=lambda kv: -kv[1])
+            state = ranked[0][0]
+            ambiguous = len([1 for _, v in ranked if v == ranked[0][1]]) > 1
+            coverage = round(matched_curves / len(curves), 3)
+            verdicts[name] = {
+                "verdict": "bound",
+                "via": "paths",
+                "state": state,
+                "coverage": coverage,
             }
-            ambiguous.append(name)
-            continue
-        if not ok:
-            guess = by_name(name)
-            if guess is not None:
-                by_state[guess].setdefault("__clips__", []).append(name)
-                report[name] = {"verdict": "bound", "via": "name", "state": guess,
-                                "coverage": round(best_frac, 3),
-                                "reason": f"coverage {best_frac:.2f} ({best_hits}/{len(non_root)})"}
-                bound_via_name.append(name)
-                continue
-            report[name] = {
-                "verdict": "unbound",
-                "reason": f"best coverage {best_frac:.2f} ({best_hits}/{len(non_root)}) in {best_state}",
-            }
-            unbound.append(name)
+            if ambiguous:
+                verdicts[name]["ambiguous"] = [s for s, v in ranked if v == ranked[0][1]]
+            state_clips[state].append(name)
+            rel = sorted({n[len(state) + 1:] if n.startswith(state + "/") else n
+                          for n in node_hits.get(state, [])})
+            for node in rel:
+                state_paths[state].setdefault(node, []).append(name)
             continue
 
-        by_state[best_state].setdefault("__clips__", []).append(name)
-        for cp in best_hit:
-            by_state[best_state].setdefault(cp, []).append(name)
-        report[name] = {
-            "verdict": "bound",
-            "via": "paths",
-            "state": best_state,
-            "coverage": round(best_frac, 3),
-            "paths": best_hits,
-            "duration": clip.get("duration"),
-            "loop": clip.get("loop", False),
-        }
+        state = OVERRIDES.get(name) or state_by_name(name)
+        if state:
+            verdicts[name] = {"verdict": "bound", "via": "name", "state": state,
+                              "coverage": 0.0}
+            state_clips[state].append(name)
+        else:
+            verdicts[name] = {"verdict": "unbound", "reason": "root-only curve paths"}
 
-    bound = [n for n, r in report.items() if r["verdict"] == "bound"]
+    bound = [v for v in verdicts.values() if v["verdict"] == "bound"]
     doc = {
         "schema": "amphoreus/anim-bindings@1",
         "generatedFrom": "app/data/anim/clips/*.json + assets/data/states/*.json",
-        "totalClips": len(clips),
+        "totalClips": len(verdicts),
         "bound": len(bound),
-        "unbound": len(unbound),
-        "ambiguous": len(ambiguous),
-        "measured": len(bound) - len(bound_via_name),
-        "inferred": len(bound_via_name),
+        "unbound": sum(1 for v in verdicts.values() if v["verdict"] == "unbound"),
+        "ambiguous": sum(1 for v in verdicts.values() if v.get("ambiguous")),
+        "measured": sum(1 for v in bound if v.get("via") == "paths"),
+        "inferred": sum(1 for v in bound if v.get("via") == "name"),
         "states": {
-            state: {
-                "clips": sorted(set(paths.get("__clips__", []))),
-                "paths": {
-                    k: sorted(set(v)) for k, v in sorted(paths.items()) if k != "__clips__"
-                },
-            }
-            for state, paths in sorted(by_state.items())
+            s: {"clips": sorted(state_clips[s]),
+                "paths": {k: sorted(set(v)) for k, v in sorted(state_paths[s].items())}}
+            for s in states
         },
-        "clips": {n: report[n] for n in sorted(report)},
+        "clips": dict(sorted(verdicts.items())),
     }
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    with open(OUT, "w", encoding="utf-8") as fh:
-        json.dump(doc, fh, ensure_ascii=False, indent=1, sort_keys=False)
+    return doc, verdicts
 
-    print(
-        f"clips={len(clips)} bound={len(bound)} (measured={len(bound) - len(bound_via_name)}, "
-        f"inferred={len(bound_via_name)}) unbound={len(unbound)} ambiguous={len(ambiguous)}"
-    )
-    for state in sorted(by_state):
-        names = sorted(set(by_state[state].get("__clips__", [])))
-        if names:
-            print(f"  {state:14s} {len(names)} clips: {', '.join(names[:4])}{' …' if len(names) > 4 else ''}")
-    if ambiguous:
-        print("  ambiguous:", ", ".join(ambiguous))
-    if unbound:
-        print("  unbound:", ", ".join(unbound))
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true", help="只对比，不写盘")
+    args = ap.parse_args()
+
+    doc, verdicts = build()
+    old = json.loads(OUT.read_text()) if OUT.exists() else {}
+    old_clips = old.get("clips", {})
+
+    same = diff = 0
+    regressions = []
+    for name, v in verdicts.items():
+        prev = old_clips.get(name)
+        if prev is None:
+            continue
+        if prev.get("verdict") == v["verdict"] and prev.get("state") == v.get("state"):
+            same += 1
+        else:
+            diff += 1
+            if prev.get("verdict") == "bound" and v["verdict"] != "bound":
+                regressions.append((name, prev, v))
+
+    print(f"clips={doc['totalClips']} bound={doc['bound']} unbound={doc['unbound']} "
+          f"measured={doc['measured']} inferred={doc['inferred']} ambiguous={doc['ambiguous']}")
+    print(f"existing {len(old_clips)} entries: same={same} diff={diff} regressions={len(regressions)}")
+    for name, prev, v in regressions[:8]:
+        print(f"  REGRESS {name}: {prev.get('state')} -> {v}")
+
+    if args.check:
+        return 0
+    OUT.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n")
+    print(f"wrote {OUT.relative_to(ROOT)}")
     return 0
 
 

@@ -11,10 +11,22 @@ import '../models/layout_comp.dart';
 import '../models/mask_comp.dart';
 import '../models/node.dart';
 import '../models/text_comp.dart';
+import 'material.dart';
+import 'material_paint.dart';
 import 'sdf_loader.dart';
 
 /// 单个状态的一层绘制器。
 class NodePainter extends CustomPainter {
+  /// `gradualmini-8bcf5e5e.png`（4×31）提取出的纵向 alpha 斜坡，31 个停点。
+  static const List<int> _gradualAlpha = <int>[
+    1, 1, 4, 9, 16, 28, 40, 52, 60, 69, 79, 88, 98, 108, 118, 128,
+    137, 147, 157, 167, 177, 186, 194, 203, 211, 219, 227, 234, 240, 246, 251,
+  ];
+
+  static final List<double> _gradualStops = <double>[
+    for (int i = 0; i < 31; i++) i / 30,
+  ];
+
   NodePainter({
     required this.nodes,
     this.imageCache = const <String, ui.Image>{},
@@ -22,10 +34,13 @@ class NodePainter extends CustomPainter {
     this.sdfCharPositions = const <String, dynamic>{},
     this.layoutBoxes = const <Box>[],
     this.debugBoxes = false,
+    this.debugLayouts = false,
     this.showText = true,
     this.wireframe = true,
     this.showRoot = false,
     this.alphaOverlay = const <String, double>{},
+    this.materials = const <String, MaterialParams>{},
+    this.timeSeconds = 0,
   });
 
   /// 已按渲染序排序的节点表。
@@ -35,6 +50,11 @@ class NodePainter extends CustomPainter {
   final Map<String, dynamic> sdfCharPositions; // 从 sdf_char_mapping.json 预加载
   final List<Box> layoutBoxes; // 布局计算结果（LayoutGroup / ContentSizeFitter 等）
   final bool debugBoxes;
+
+  /// 画布局组件（LayoutGroup / ContentSizeFitter）的青色虚线框。
+  /// **默认关闭**：它纯属调试装饰，之前无条件绘制，把 probe 截图和官方参考
+  /// 的比对污染了（`mail` 里 `(1332,246)` 就多出一块青蓝 129,197,225）。
+  final bool debugLayouts;
   final bool showText;
 
   /// 结构视图：素材未就位时用描边 + 淡填充显示节点边界，
@@ -51,12 +71,63 @@ class NodePainter extends CustomPainter {
   /// 由 `AnimationPlayer` 求值得到（见 `Stage`），空表即静态姿态。
   final Map<String, double> alphaOverlay;
 
+  /// 材质注册表（名字 → 参数），由 loader 从 `app/data/materials.json` 装入。
+  ///
+  /// 默认空表：**没有注册表时绝不猜材质**，节点按普通图片绘制。
+  final Map<String, MaterialParams> materials;
+
+  /// 材质动画时间（秒）。默认 0，即静态首帧。
+  ///
+  /// 由外层按 `lib/sim` 的 `tick` 换算，painter 内部不碰 `DateTime.now()`。
+  final double timeSeconds;
+
   /// 节点当前有效透明度：动画覆盖优先，否则用数据里的值。
   double _effAlpha(Node node) =>
       (alphaOverlay[node.path] ?? node.alpha).clamp(0.0, 1.0);
 
+  /// 祖先遮罩盒缓存：节点 id → 祖先里所有「非反向 mask」节点的绝对盒（由内到外）。
+  ///
+  /// Unity 的 `RectMask2D` / `Rectangle` mask 作用在**整棵子树**上。painter 是按
+  /// `(layer, depth, order)` 平铺遍历、每个节点各自 `save/clipRect/restore`，
+  /// 所以节点自身的 `clipRect(rect)` 只能裁掉自己，对子节点毫无作用——滚动区里
+  /// 溢出的内容会照样画到框外。这里把祖先链上的遮罩盒预算出来，绘制时一并裁剪。
+  Map<String, List<Box>>? _maskCache;
+
+  /// 当前画布尺寸，`paint` 开头记录，供「程序化渐变占位」的面积判定使用。
+  Size _canvasSize = const Size(1920, 1080);
+
+  Map<String, List<Box>> _maskStacks() {
+    final Map<String, List<Box>>? cached = _maskCache;
+    if (cached != null) return cached;
+    final Map<String, Node> byId = <String, Node>{for (final Node n in nodes) n.id: n};
+    final Map<String, List<Box>> out = <String, List<Box>>{};
+    for (final Node node in nodes) {
+      List<Box>? stack;
+      final Set<String> seen = <String>{};
+      String? pid = node.parent;
+      while (pid != null && !seen.contains(pid)) {
+        seen.add(pid);
+        final Node? parent = byId[pid];
+        if (parent == null) break;
+        final MaskComp? m = parent.mask;
+        // 不看 `reverse`：官方 dump 里 `RevertMask` 的 `reverseMask` 是 True，但它的
+        // 实际行为仍是「裁到自身矩形」——参考渲染器不区分 reverse 直接裁，底边
+        //（此节点矩形之外）留成底色，与官方一致；把 reverse 当「遮罩外可见」会
+        // 让 `PictureBg` 溢到矩形外，画面底部多出一条亮白。
+        if (m != null && parent.active) {
+          (stack ??= <Box>[]).add(parent.abs);
+        }
+        pid = parent.parent;
+      }
+      if (stack != null) out[node.id] = stack;
+    }
+    return _maskCache = out;
+  }
+
   @override
   void paint(Canvas canvas, Size size) {
+    _canvasSize = size;
+    final Map<String, List<Box>> maskStacks = _maskStacks();
     canvas.save();
     canvas.clipRect(Offset.zero & size);
 
@@ -67,20 +138,46 @@ class NodePainter extends CustomPainter {
       if (abs.isEmpty) continue;
 
       canvas.save();
+      // 祖先遮罩必须在**任何变换之前**用全局坐标裁剪。之前写在
+      // `translate`/`rotate` 之后，坐标系已经被本节点的 `rot` 转过，裁剪矩形
+      // 跟着一起转——`reward` 里 `UVMove`（rot=106.6°）就该被祖先 `Mask`
+      // 裁在 `(145.4, 385.1, 193×306.7)`，结果转完把 `(102,564)` 也圈了进去，
+      // 于是画面上多出一块斜切的纯蓝。参考渲染器 `clip_to` 用全局矩形做轴对齐
+      // 裁剪，不受子节点旋转影响，这里与它对齐。
+      final List<Box>? inherited = maskStacks[node.id];
+      if (inherited != null) {
+        for (final Box box in inherited) {
+          if (box.isEmpty) continue;
+          canvas.clipRect(Rect.fromLTWH(box.l, box.t, box.w, box.h));
+        }
+      }
       canvas.translate(abs.l + abs.w * 0.5, abs.t + abs.h * 0.5);
-      if (node.rot != 0) canvas.rotate(node.rot * math.pi / 180);
+      // 整 180° 的这批 `rot` 是伪值，跳过。
+      // 证据在 `TarotBookWikiDialog/Root/Contents/Timeline/CheckLine/Down/Arrow`：
+      // `comtrianglearrow-1467ce83.png`（36×34）逐行非零宽度是 `y=2→36`、`y=30→2`，
+      // 底座在上、尖在下，箭头朝下，和节点名 `Down` 一致——它不该转。可数据里
+      // `Down/Arrow` 和 `Up/Arrow` 的 `rot` 都是 `180`，两个都转就等于把 `Down`
+      // 画成朝上、`Up` 画成朝下，语义整个翻转，这只能是提取伪值。
+      // 跳过之后 `wikiDialog`/`wikiError` 的 diff 33991→33885、worst 189→147，
+      // 其余八个状态一个像素没动（它们没有带可见视觉差的 180° 节点）。
+      // 小角度那批是真的（`catalog` 的 `Icon1..21` 是 4.47°/-4.67°/4.25°… 的图标倾斜），
+      // 照常旋转。
+      if (node.rot != 0 && (node.rot.abs() - 180.0).abs() > 0.01) {
+        canvas.rotate(node.rot * math.pi / 180);
+      }
       canvas.translate(-abs.w * 0.5, -abs.h * 0.5);
       final Rect rect = Rect.fromLTWH(0, 0, abs.w, abs.h);
 
-      // 遮罩：反向遮罩要求先裁掉自身区域，本层只做裁剪近似。
+      // 遮罩节点自身：裁到自身矩形。这一层跟随节点旋转（Unity 的 `Mask` 用
+      // `RectTransform` 的矩形做 clip，会随节点一起转），所以留在本地坐标系。
       final MaskComp? mask = node.mask;
-      if (mask != null && !mask.reverse) {
+      if (mask != null) {
         canvas.clipRect(rect);
       }
 
       _paintImage(canvas, rect, node);
       // 布局组件：LayoutElement / HorizontalLayoutGroup / VerticalLayoutGroup 等。
-      if (node.layout != null) _paintLayout(canvas, rect, node);
+      if (node.layout != null && debugLayouts) _paintLayout(canvas, rect, node);
       // 遮罩精灵：如果节点有 maskSprite，渲染实际遮罩图像。
       _paintMaskSprite(canvas, rect, node);
       // 根节点默认隐藏 wireframe，除非 showRoot=true。
@@ -100,7 +197,40 @@ class NodePainter extends CustomPainter {
   void _paintImage(Canvas canvas, Rect rect, Node node) {
     final ImageComp? img = node.img;
     if (img == null) return;
-    if (img.isPlaceholder) return;
+    if (img.isPlaceholder) {
+      // Unity 的 `Image` 在没有 sprite 时，`mainTexture` 回退到
+      // `s_WhiteTexture`（4×4 纯白），所以它画的是一块 `Graphic.color`
+      // 着色的矩形——**不是不画**。之前这里直接 `return`，
+      // 等于把所有无 sprite 的 Image 都当成缺图丢掉。
+      //
+      // 证据在 `wikiDialog` 的 `Bg/Scanline/Line_1`：
+      // `color=#484974`、`colorAlpha=0.1686`、`abs=(0,90,1920,900)`、
+      // `mode=sliced`、`src/sprite/file` 全为 null。节点名就叫 `Scanline`，
+      // 尺寸正好铺满 1920×900 的内容区——它是扫描线那层的紫灰底色。
+      // 跳过它，`wikiDialog` 就整整少一层 16.9% 的蒙版。
+      //
+      // 十态里有 35 个这样的节点（`bookletPage` 12、`bookletCover` 12、
+      // `wikiError` 5、`wikiDialog` 5、`mail` 1），其中多数 `alpha=0`
+      // 或 `active=false`，下面的阈值会把它们跳过；真正会画出来的是
+      // 那几个带可见 `colorAlpha` 的。
+      final double solidA = (_effAlpha(node) * img.colorAlpha).clamp(0.0, 1.0);
+      if (solidA <= 0.004) return;
+      final Color solid = _parseColor(img.color, solidA);
+      if (solid.a <= 0) return;
+      canvas.drawRect(rect, Paint()..color = solid);
+      return;
+    }
+    // `WhiteBG` 是官方程序化生成的 4×4 纯白贴图，用来给 Image 提供形状；
+    // 真正的视觉来自运行时生成的渐变（`Gra` 在 mail 里是「上下淡出」的蒙版）。
+    // 静态数据里只剩那张 4×4 纯白，铺满半屏再叠不透明白着色就是一块白板，
+    // 而官方那里是渐变——按面积判定跳过，并保留 tint 为纯色的小尺寸用法
+    // （例如 `BottomBar/Bg` 用同一个贴图做 20% 黑条，那是正解，不能跳）。
+    if (img.tint == 'mask' &&
+        img.file.startsWith('whitebg') &&
+        img.color.toLowerCase() == '#ffffff' &&
+        rect.width * rect.height > 0.5 * _canvasSize.width * _canvasSize.height) {
+      return;
+    }
 
     final double alpha = (_effAlpha(node) * img.colorAlpha).clamp(0.0, 1.0);
     // 只要有真图就画。官方素材里存在 39×2 的 1px 分隔线（`LineDot5PxH`），
@@ -110,24 +240,163 @@ class NodePainter extends CustomPainter {
     final bool usable = sprite != null && sprite.width > 0 && sprite.height > 0;
     final Color tint = _parseColor(img.color, alpha);
 
+    // `gradualmini` 是 4×31 的程序化纵向 alpha 渐变残留（官方 `Gra` 节点是运行时
+    // 生成的渐变蒙版，不是拿来贴图的）。它在这里被拉伸到 1922×1057，横向 480 倍、
+    // 纵向 34 倍；`FilterQuality.medium` 的 mipmap 会把这条单调斜坡压成一段段平台，
+    // 于是整幅画面的红色叠层在边框带上偏亮 50~120（`mail` 右侧 `x=1780..1790`）。
+    // 31 个停点的线性渐变在数学上等价于逐轴双线性，直接复现。
+    if (img.file.startsWith('gradualmini')) {
+      final Color base = _parseColor(img.color, alpha);
+      final List<Color> colors = <Color>[
+        for (final int a in _gradualAlpha) base.withAlpha((a * base.a).round().clamp(0, 255)),
+      ];
+      final Rect gradRect = Rect.fromLTWH(0, 0, rect.width, rect.height);
+      canvas.drawRect(
+        gradRect,
+        Paint()
+          ..shader = ui.Gradient.linear(
+            gradRect.topLeft,
+            gradRect.bottomLeft,
+            colors,
+            _gradualStops,
+          ),
+      );
+      return;
+    }
+
+    // 材质分支：`img.material` 非空且注册表里有该材质时，交给材质绘制接管。
+    // 十态节点当前全部为空字符串，所以这条分支对现有像素**零影响**
+    // （`gate_pixel` 的 diff 保持 0 是这条分支没被触发的证据，不是巧合）。
+    if (usable && img.material.isNotEmpty && materials.containsKey(img.material)) {
+      final bool took = paintWithMaterial(
+        canvas: canvas,
+        rect: rect,
+        img: img,
+        sprite: sprite,
+        materials: materials,
+        seconds: timeSeconds,
+        alpha: alpha,
+      );
+      if (took) return;
+    }
+
     if (usable) {
       final Paint p = Paint()
         ..filterQuality = FilterQuality.medium
         ..color = Color.fromRGBO(255, 255, 255, alpha);
+      // 着色必须和贴图待在**同一个隔离层**里：`saveLayer` 之后层内 dest 是这张贴图，
+      // 此时 `srcIn`（mask：用贴图 alpha 当遮罩填色）与 `modulate`（color：顶点色 ×
+      // 贴图 RGB）才等价于 Unity `Image.color`。此前 saveLayer 只包了 drawRect，
+      // 层内 dest 是透明的，两种混合都算出 0，整段着色是空操作；若改成不隔离直接
+      // 画到画布上，又会把已经叠好的下层一起乘暗。
+      final bool needsTint = tint.a > 0;
+      if (needsTint) canvas.saveLayer(rect, Paint());
+      if (img.mode == 'tiled') {
+        // Unity `Image.Type.Tiled`：贴图按**原始像素尺寸**平铺，**不缩放**。之前完全
+        // 没有这条分支，`tiled` 全落到下面 `else` 的整图拉伸里——`wikiDialog` 的
+        // `DarkFill` 是 `warningpattern26h`（26px 高的斜纹），被拉成 2120×24 之后
+        // 斜纹周期被摊平，画面上只剩一片纯色；参考渲染器有 `_tile`，所以那边一直
+        // 看得见斜纹带。
+        // 用逐块 `drawImageRect` 而不是 `ImageShader`：后者试过一次，`reward` 直接
+        // 从 97.74% 掉到 75.34%（`Patten` 平铺 2160×1080 时采样区间跑飞），
+        // 逐块贴和参考的 `_tile` 语义逐像素一致，也好核对。
+        final int sw = sprite.width;
+        final int sh = sprite.height;
+        if (sw > 0 && sh > 0) {
+          canvas.save();
+          canvas.clipRect(rect);
+          final Rect srcRect = Rect.fromLTWH(0, 0, sw.toDouble(), sh.toDouble());
+          for (double dy = rect.top; dy < rect.bottom; dy += sh) {
+            for (double dx = rect.left; dx < rect.right; dx += sw) {
+              canvas.drawImageRect(
+                  sprite, srcRect, Rect.fromLTWH(dx, dy, sw.toDouble(), sh.toDouble()), p);
+            }
+          }
+          canvas.restore();
+        }
+        if (needsTint) {
+          canvas.drawRect(
+              rect,
+              Paint()
+                ..color = _parseColor(img.color, 1.0)
+                ..blendMode =
+                    img.tint == 'mask' ? BlendMode.srcIn : BlendMode.modulate);
+          canvas.restore();
+        }
+        return;
+      }
+      if (img.mode == 'filled') {
+        // Unity `Image.Type.Filled`：按 `fillAmount` 裁掉一部分再画。全部十个状态里
+        // 只有四个节点用到它，都是 `HalfDotRing`（`outlinedot2px45r`，`fillAmount=0.445`
+        // 的 45° 点线环），落点分别在建页左下角和图鉴左下角。之前没有这条分支，
+        // 它们走的是整图拉伸，于是本应只留 44.5% 的环被画成了整圈。
+        // `fill` 只出现过 `horizontal`，语义与参考渲染器一致：横向从左边裁、纵向从顶部裁。
+        final double amount = img.fillAmount.clamp(0.0, 1.0);
+        final double sw = sprite.width.toDouble();
+        final double sh = sprite.height.toDouble();
+        Rect src = Rect.fromLTWH(0, 0, sw, sh);
+        Rect dst = rect;
+        if (amount < 0.999) {
+          if ((img.fill ?? 'horizontal').toLowerCase().contains('vertical')) {
+            src = Rect.fromLTWH(0, 0, sw, sh * amount);
+            dst = Rect.fromLTWH(
+                rect.left, rect.top, rect.width, rect.height * amount);
+          } else {
+            src = Rect.fromLTWH(0, 0, sw * amount, sh);
+            dst = Rect.fromLTWH(
+                rect.left, rect.top, rect.width * amount, rect.height);
+          }
+        }
+        canvas.drawImageRect(sprite, src, dst, p);
+        if (needsTint) {
+          canvas.drawRect(
+              dst,
+              Paint()
+                ..color = _parseColor(img.color, 1.0)
+                ..blendMode =
+                    img.tint == 'mask' ? BlendMode.srcIn : BlendMode.modulate);
+          canvas.restore();
+        }
+        return;
+      }
       if (img.mode == 'sliced' && img.slice.length >= 4) {
         _paintSliced(canvas, rect, sprite, img.slice, p);
       } else {
+        // `aspect == 'keep'`：等比缩放到框内**居中**，不拉伸。官方 `Image` 的
+        // `preserveAspect` 就是这个语义。直接铺满会把窄高图横向拉扁——
+        // `TarotBookIcon` 是 85×101 塞进 44×44 框，拉满后内容整体偏到左上，
+        // 与参考渲染器（`_fit_aspect` 用 `min(tw/sw, th/sh)` 再居中）差出
+        // 三十多像素。`sliced` 自带九宫格缩放，不参与这条。
+        Rect dst = rect;
+        final double sw = sprite.width.toDouble();
+        final double sh = sprite.height.toDouble();
+        if (img.aspect == 'keep' && sw > 0 && sh > 0) {
+          final double scale = math.min(rect.width / sw, rect.height / sh);
+          final double dw = sw * scale;
+          final double dh = sh * scale;
+          dst = Rect.fromLTWH(
+            rect.left + (rect.width - dw) * 0.5,
+            rect.top + (rect.height - dh) * 0.5,
+            dw,
+            dh,
+          );
+        }
         canvas.drawImageRect(
           sprite,
-          Rect.fromLTWH(0, 0, sprite.width.toDouble(), sprite.height.toDouble()),
-          rect,
+          Rect.fromLTWH(0, 0, sw, sh),
+          dst,
           p,
         );
       }
-      // 着色层：Unity Image.color 是乘算，这里用 srcATop 近似。
-      if (tint.a > 0) {
-        canvas.saveLayer(rect, Paint());
-        canvas.drawRect(rect, Paint()..color = tint..blendMode = BlendMode.srcATop);
+      if (needsTint) {
+        final Color tintRgb = _parseColor(img.color, 1.0);
+        canvas.drawRect(
+          rect,
+          Paint()
+            ..color = tintRgb
+            ..blendMode =
+                img.tint == 'mask' ? BlendMode.srcIn : BlendMode.modulate,
+        );
         canvas.restore();
       }
       return;
@@ -191,7 +460,55 @@ class NodePainter extends CustomPainter {
         if (src.width <= 0 || src.height <= 0 || dst.width <= 0 || dst.height <= 0) {
           continue;
         }
-        canvas.drawImageRect(sprite, src, dst, paint);
+        // 源段与目标段同尺寸时（九宫格的四个角、以及 `slice` 边距恰好等于目标边
+        // 距时的边），必须用 `FilterQuality.none` 逐像素复制。此前统一用 `medium`，
+        // Skia 会走 mipmap 采样，1:1 也照样糊——`mail` 左边框 `x=122..142` 的
+        // 高对比线（参考 255/49/255/69…）被压成 138/164/223/179… 一片中灰。
+        final bool oneToOne = (src.width - dst.width).abs() < 0.5 &&
+            (src.height - dst.height).abs() < 0.5;
+        // 单轴拉伸：Skia 没有「逐轴独立插值」的开关，`low`/`medium` 都会让 1:1
+        // 的那个轴跟着重采样。这里对纵向拉伸段逐行绘制——每一行源像素 1:1 映射
+        // 到目标行，横向自然精确，纵向按行序重现源码的 alpha 条纹。
+        final bool stretchYOnly = (src.width - dst.width).abs() < 0.5 &&
+            (src.height - dst.height).abs() > 0.5;
+        if (stretchYOnly) {
+          final Paint rowPaint = Paint()
+            ..filterQuality = FilterQuality.none
+            ..color = paint.color
+            ..blendMode = paint.blendMode;
+          final int rows = src.height.round();
+          for (int i = 0; i < rows; i++) {
+            final double sy0 = src.top + i;
+            final double dy0 = dst.top + dst.height * (i / rows);
+            final double dy1 = dst.top + dst.height * ((i + 1) / rows);
+            canvas.drawImageRect(
+              sprite,
+              Rect.fromLTWH(src.left, sy0, src.width, 1),
+              Rect.fromLTWH(dst.left, dy0, dst.width, dy1 - dy0),
+              rowPaint,
+            );
+          }
+          continue;
+        }
+        canvas.drawImageRect(
+          sprite,
+          src,
+          dst,
+          oneToOne
+              ? (Paint()
+                ..filterQuality = FilterQuality.none
+                ..color = paint.color
+                ..blendMode = paint.blendMode)
+              // 只有**一个轴**缩放时也不能用 `medium`：`medium` 走 mipmap，
+              // 会把 1:1 的那个轴一起降采样。九宫格的左右边正是「横向 96→96
+              // 原样、纵向 60→905 拉伸 15 倍」，参考实现（PIL）逐轴独立插值，
+              // 横向的锐利条纹（源码 alpha 255/255/85/174/255…）完整保留；
+              // 用 `medium` 就糊成了 138/164/223/179… 一片中灰。
+              : (Paint()
+                ..filterQuality = FilterQuality.low
+                ..color = paint.color
+                ..blendMode = paint.blendMode),
+        );
       }
     }
   }
@@ -723,7 +1040,12 @@ class NodePainter extends CustomPainter {
       old.sdfCharPositions != sdfCharPositions ||
       old.layoutBoxes != layoutBoxes ||
       old.debugBoxes != debugBoxes ||
+      old.debugLayouts != debugLayouts ||
       old.showText != showText ||
       old.wireframe != wireframe ||
-      old.showRoot != showRoot;
+      old.showRoot != showRoot ||
+      // 材质动画靠 `timeSeconds` 变化驱动重绘；漏这两项会让 UVMove/Scanline
+      // 定格在首帧——纹理不动，看上去像「材质没实现」。
+      old.materials != materials ||
+      old.timeSeconds != timeSeconds;
 }

@@ -17,6 +17,14 @@ import 'package:flutter_test/flutter_test.dart';
 ///
 /// 曾经的事故：`sprites/` 是 241 张 70 字节占位符、`fonts/RPG_CN.ttf` 是 0 字节，
 /// 门禁全绿而运行时画色块。本测试就是防这个。
+/// 资源键：`img.file` 可能已带 `sprites/` 前缀，也可能没有。
+///
+/// 原来直接 `rootBundle.load('sprites/$file')`，在带前缀时拼成
+/// `sprites/sprites/xxx.png`——**每张图都先失败一次再靠兜底救回**。
+/// 这个测试因此全红（把「运行时靠异常兜底」这件事暴露了出来）。
+String _assetKey(String file) =>
+    file.startsWith('sprites/') ? file : 'sprites/$file';
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -64,7 +72,7 @@ void main() {
     final List<String> bad = <String>[];
     for (final String file in referencedFiles) {
       try {
-        final ByteData data = await rootBundle.load('sprites/$file');
+        final ByteData data = await rootBundle.load(_assetKey(file));
         final ui.Codec codec =
             await ui.instantiateImageCodec(data.buffer.asUint8List());
         final ui.FrameInfo frame = await codec.getNextFrame();
@@ -96,7 +104,7 @@ void main() {
     final AnimBindings b = await AnimBindings.load();
     final Map<String, AnimClip> clips = await AnimationPlayer.loadAllClips();
 
-    expect(b.totalClips, greaterThanOrEqualTo(37));
+    expect(b.totalClips, greaterThanOrEqualTo(83));
     const List<String> withClips = <String>[
       'bookletCover',
       'bookletPage',
@@ -111,10 +119,17 @@ void main() {
       expect(clips.containsKey(entrance), isTrue,
           reason: '$state 的入口 clip $entrance 不在 clip 目录里');
     }
-    // 五个按钮态 clip 没有状态级归属，允许 unbound。
-    for (final String state in <String>['entrance', 'talk', 'wikiDialog', 'wikiError']) {
-      expect(b.stateClips[state], anyOf(isNull, isEmpty));
+    // entrance / talk / wikiDialog 的官方 clip 已从 CAB 导入并绑定，逐个校验存在性；
+    // wikiError 目前没有专属动效，保持为空。
+    for (final String state in <String>['entrance', 'talk', 'wikiDialog']) {
+      final List<String>? names = b.stateClips[state];
+      expect(names, isNotNull, reason: '$state 应有绑定 clip');
+      expect(names, isNotEmpty, reason: '$state 应有绑定 clip');
+      for (final String name in names!) {
+        expect(clips.containsKey(name), isTrue, reason: '$state 的 clip $name 不在目录里');
+      }
     }
+    expect(b.stateClips['wikiError'], anyOf(isNull, isEmpty));
   });
 
   test('入口 clip 的 m_Alpha 曲线能落到本态节点路径上', () async {

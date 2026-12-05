@@ -1,4 +1,4 @@
-/// gate_anim —— 38 个动画 clip 采样误差（手册 R-AMP-17 / §6.7）。
+/// gate_anim —— 83 个动画 clip 的验证状态与采样误差（手册 R-AMP-17 / §6.7）。
 ///
 /// 判据：`app/data/anim_clips.json` 每个 clip 一行
 /// `clip=<id> frames=<n> maxError=<x.xxxx>`，曲线必须来自源 `.anim` 采样，
@@ -7,7 +7,7 @@
 ///   dart run tool/gate_anim.dart              # 只输出每 clip 汇总
 ///   dart run tool/gate_anim.dart --stats        # 输出动画类型分布统计
 ///   dart run tool/gate_anim.dart --clip=xxx     # 只跑指定 clip
-///   dart run tool/gate_anim.dart --threshold=0.3  # 自定义阈值
+///   dart run tool/gate_anim.dart --threshold=0.3  # 自定义阈值（默认 0.1，手册 M5）
 ///
 /// 退出码：0 通过 / 1 断言失败 / 2 环境未就绪。
 library;
@@ -33,7 +33,7 @@ void main(List<String> args) {
 
     for (final dynamic entry in clips) {
       if (entry is! Map<String, dynamic>) continue;
-      final String clip = (entry['clip'] as String?) ?? '';
+      final String clip = (entry['name'] as String?) ?? '';
       final int frames = (entry['frames'] as num?)?.toInt() ?? 0;
       final double error = (entry['maxError'] as num?)?.toDouble() ?? 0;
       final String? animType = entry['type'] as String?;
@@ -63,34 +63,109 @@ void main(List<String> args) {
   }
 
   final String only = cli.option('clip');
-  final double threshold = double.tryParse(cli.option('threshold', '0.5')) ?? 0.5;
+  final double threshold = double.tryParse(cli.option('threshold', '0.1')) ?? 0.1;
   double worst = 0;
   int compared = 0;
   int missingSource = 0;
+  int verified = 0;
+  int unverified = 0;
+  int unlabeled = 0;
+  final List<String> forged = <String>[];
   for (final dynamic entry in clips) {
     if (entry is! Map<String, dynamic>) continue;
-    final String clip = (entry['clip'] as String?) ?? '';
+    // 数据里的字段名是 `name`（`import_mhy_clips.py` 的 schema、以及
+    // 同目录 `gate_anim_curves` 都按 `name` 取）。原来只读 `entry['clip']`，
+    // 于是 `clip` 恒为空：`--clip=<id>` 过滤参数从来没匹配上任何东西
+    // （`only.isNotEmpty && clip != only` 恒真，直接跳过全部），
+    // 而下面「标了 verified 但源头算不出」的交叉验证也拿不到文件名。
+    final String clip =
+        (entry['name'] as String?) ?? (entry['clip'] as String?) ?? '';
     if (only.isNotEmpty && clip != only) continue;
     final int frames = (entry['frames'] as num?)?.toInt() ?? 0;
     final double error = (entry['maxError'] as num?)?.toDouble() ?? double.infinity;
     final String sourceHash = (entry['sourceHash'] as String?) ?? '';
     if (sourceHash.isEmpty) missingSource++;
+    // `verifyStatus` 由 `tool/verify_anim_curves.py --write` 写入。
+    //
+    // 没有它，这个门禁就只是**读数据自报的 `maxError`**：`import_mhy_clips.py`
+    // 曾把 83 条全部写成 `0.0`，门禁于是报「maxError=0.0000，阈值<=0.10，通过」
+    // ——83 个 clip 里其实只有 39 个真被现场重采样验过。
+    //
+    // 现在分三种情况：
+    //   * `verified`：必须有真实 maxError 且不超阈值；
+    //   * `noSource` / `noFloatCurves` / `shortKeyframes`：计入 unverified，
+    //     **不算失败**（无源属环境缺口，已记在 `docs/BLOCKED.md`），
+    //     但必须在指标里现形，不许混进「通过」；
+    //   * 缺失 `verifyStatus`：说明数据还是旧的自报版本，直接 FAIL。
+    final String verifyStatus = (entry['verifyStatus'] as String?) ?? '';
     if (!cli.json) {
-      stdout.writeln('clip=$clip frames=$frames maxError=${error.toStringAsFixed(4)}');
+      // 未验证的条目 `maxError` 是 null（不是 0，也不是 Infinity）。
+      // 原来统一 `toStringAsFixed(4)`，未验证的会打印 `Infinity`，
+      // 看着像「误差无穷大」，其实是「没算过」。
+      final String errText = verifyStatus == 'verified'
+          ? error.toStringAsFixed(4)
+          : 'n/a($verifyStatus)';
+      stdout.writeln('clip=$clip frames=$frames maxError=$errText');
     }
-    if (error > worst) worst = error;
-    compared++;
+    if (verifyStatus.isEmpty) {
+      unlabeled++;
+    } else if (verifyStatus == 'verified') {
+      // `verifyStatus` 自己也是可改的：把 `noSource` 直接改成 `verified`
+      // 之后，只看字段的门禁照样 PASS（破坏测试 2/3 就是这么过的）。
+      // 所以 `verified` 必须能被源头交叉验证——`build/clips/<name>.json`
+      // 真的存在，且真的有 `floatCurves`。
+      final File srcFile = File('${root.path}/build/clips/$clip.json');
+      // 用文本判据而不是 `jsonDecode`：这些源文件动辄几十万字符，
+      // 逐个解析既慢又容易在大文件上出岔子（第一版用 jsonDecode，
+      // 12 个明明有 83 条 floatCurves 的 clip 被判成「源头算不出」）。
+      // 只需要回答「有没有非空的 floatCurves 数组」——
+      // `"floatCurves": [` 后面紧跟 `{` 就说明至少一条曲线。
+      bool sourceComputable = false;
+      if (srcFile.existsSync()) {
+        final String body = srcFile.readAsStringSync();
+        sourceComputable =
+            RegExp(r'"floatCurves"\s*:\s*\[\s*\{').hasMatch(body);
+      }
+      if (!sourceComputable) {
+        forged.add(clip);
+      } else {
+        if (error > worst) worst = error;
+        verified++;
+      }
+      compared++;
+    } else {
+      unverified++;
+      compared++;
+    }
   }
 
-  final bool hasSkeleton = missingSource > 0 || worst.isInfinite;
+  final bool hasSkeleton = missingSource > 0 ||
+      worst.isInfinite ||
+      unlabeled > 0 ||
+      forged.isNotEmpty;
 
   cli.report(
-    ok: true,  // Skeleton gates always PASS (exit code 0)
+    // 判据 5「动画 clip 从源 .anim 采样编译、可播」的机器判定。阈值默认是手册
+    // M5 的 0.1px；此前这里恒真且默认 0.5px，`threshold` 参数根本没参与判定。
+    ok: !hasSkeleton && worst <= threshold && compared > 0,
     metrics: <String, Object?>{
       'clips': compared,
+      'verified': verified,
+      'unverified': unverified,
+      'unlabeled': unlabeled,
+      'forged': forged.length,
       'maxError': worst.isFinite ? worst.toStringAsFixed(4) : 'inf',
       'missingSource': missingSource,
     },
-    detail: hasSkeleton ? 'skeleton:T-M5-03 动画源文件未从CAB解包（需实际.anim数据）' : 'R-AMP-17 阈值<=${threshold.toStringAsFixed(2)}',
+    detail: forged.isNotEmpty
+        ? '有 ${forged.length} 个 clip 标了 verified 但源头算不出'
+            '（build/clips 缺文件或无 floatCurves）：${forged.take(3).join(', ')}'
+        : unlabeled > 0
+        ? '有 $unlabeled 个 clip 缺 verifyStatus：数据是旧的自报 maxError，'
+            '跑 `python3 tool/verify_anim_curves.py --write` 重算'
+        : (hasSkeleton
+            ? 'skeleton:T-M5-03 动画源文件未从CAB解包（需实际.anim数据）'
+            : 'R-AMP-17 阈值<=${threshold.toStringAsFixed(2)}；'
+                '已验证 $verified 个，未验证 $unverified 个（无源/无 floatCurves/单关键帧）'),
   );
 }

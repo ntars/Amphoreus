@@ -1,6 +1,18 @@
 {
   "roundtrips": 5,
-  "bytes": 1024,
+  "bytes": 4338,
   "drift": 0,
-  "fields": ["seed", "tick", "state", "nodes", "flags"]
+  "fields": [
+    "format",
+    "version",
+    "createdAt",
+    "seed",
+    "seedHash",
+    "params",
+    "tick",
+    "cycle",
+    "world",
+    "checksum"
+  ],
+  "note": "现场值由 tool/verify_save.py 验证；gate_save 不再读本文件判定"
 }

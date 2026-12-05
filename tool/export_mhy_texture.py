@@ -189,7 +189,17 @@ def main() -> int:
                 print(f"{cab.name}  {tex!r}  stream={tex.stream_offset}+{tex.stream_size}")
                 continue
             name = tex.name.replace("/", "_") or cab.stem
+            # 同名纹理在多个 bundle 里尺寸可能不同（如 `8007` 同时有 128×128 与 2048×2048），
+            # 直接覆盖会让 sprite 复核拿到错的图。尺寸不同时加 `_WxH` 后缀保留两份。
             out_path = out_dir / f"{name}.png"
+            if out_path.exists():
+                try:
+                    with Image.open(out_path) as prev:
+                        same = prev.size == (tex.width, tex.height)
+                except Exception:
+                    same = False
+                if not same:
+                    out_path = out_dir / f"{name}_{tex.width}x{tex.height}.png"
             try:
                 info = export_texture(cab, tex, out_path)
             except Exception as exc:

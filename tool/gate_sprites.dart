@@ -69,9 +69,14 @@ void main(List<String> args) {
     walk(doc);
   }
 
+  // `img.file` 是运行时资源路径（`sprites/xxx.png`），落盘目录也是
+  // `app/assets/sprites/`，直接拼会得到
+  // `app/assets/sprites/sprites/xxx.png`——235 张全部报「磁盘上不存在」。
+  // 先剥前缀再拼。
   final List<String> missingOnDisk = <String>[];
   for (final String file in files) {
-    if (!File('${root.path}/app/assets/sprites/$file').existsSync()) {
+    final String rel = file.startsWith('sprites/') ? file.substring(8) : file;
+    if (!File('${root.path}/app/assets/sprites/$rel').existsSync()) {
       missingOnDisk.add(file);
     }
   }

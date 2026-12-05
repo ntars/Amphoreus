@@ -54,5 +54,16 @@
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
   <script src="flutter_bootstrap.js" async></script>
+  <!-- PWA 断网（R-AMP-21）：注册真正的离线优先 SW。
+       Flutter 生成的 flutter_service_worker.js 默认自注销，不能承担离线缓存。 -->
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function (e) {
+          console.warn('[AMPHOREUS] SW 注册失败', e);
+        });
+      });
+    }
+  </script>
 </body>
 </html>

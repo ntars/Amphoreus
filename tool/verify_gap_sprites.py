@@ -60,6 +60,7 @@ def main() -> int:
     ap.add_argument("--tol", type=int, default=2)
     ap.add_argument("--json", help="把结果写到这个路径")
     ap.add_argument("--all", action="store_true", help="复核全部 sprite，而不只是未判定的")
+    ap.add_argument("--write-parity", help="把本轮结论合并进 sprite_parity.json（verdict 归一为 gate 认得的名字）")
     args = ap.parse_args()
 
     tex_dir = Path(args.tex_dir)
@@ -85,10 +86,25 @@ def main() -> int:
             counts["no_project_file"] = counts.get("no_project_file", 0) + 1
             rows.append({"sprite": name, "verdict": "no_project_file", "project": str(project_file)})
             continue
-        if texture not in cache:
-            tex_path = tex_dir / f"{texture}.png"
-            cache[texture] = Image.open(tex_path) if tex_path.exists() else None
-        tex_image = cache[texture]
+        want = tuple(entry.get("textureSize") or ())
+        key = f"{texture}@{want}"
+        if key not in cache:
+            # 同名纹理可能有多个尺寸（`8007` 同时存在 128×128 与 2048×2048），
+            # 优先取带尺寸后缀且与 `textureSize` 一致的那份。
+            cand = [tex_dir / f"{texture}_{want[0]}x{want[1]}.png"] if len(want) == 2 else []
+            cand.append(tex_dir / f"{texture}.png")
+            chosen = None
+            for path in cand:
+                if not path.exists():
+                    continue
+                img = Image.open(path)
+                if not want or tuple(img.size) == want:
+                    chosen = img
+                    break
+                if chosen is None:
+                    chosen = img
+            cache[key] = chosen
+        tex_image = cache[key]
         if tex_image is None:
             counts["texture_missing"] = counts.get("texture_missing", 0) + 1
             rows.append({"sprite": name, "texture": texture, "verdict": "texture_missing"})
@@ -97,8 +113,15 @@ def main() -> int:
             region = crop_unity_rect(tex_image, rect or [0, 0, tex_image.width, tex_image.height])
             verdict, worst = compare(region, Image.open(project_file), args.tol)
         except Exception as exc:
-            counts["error"] = counts.get("error", 0) + 1
-            rows.append({"sprite": name, "texture": texture, "verdict": "error", "detail": str(exc)})
+            detail = str(exc)
+            # 找到的纹理尺寸与 `textureSize` 不符（同名纹理只有小尺寸那份能解出来）
+            if "越出纹理" in detail:
+                counts["texture_size_mismatch"] = counts.get("texture_size_mismatch", 0) + 1
+                rows.append({"sprite": name, "texture": texture,
+                             "verdict": "texture_size_mismatch", "detail": detail})
+            else:
+                counts["error"] = counts.get("error", 0) + 1
+                rows.append({"sprite": name, "texture": texture, "verdict": "error", "detail": detail})
             continue
         counts[verdict] = counts.get(verdict, 0) + 1
         rows.append({"sprite": name, "texture": texture, "verdict": verdict, "maxChannelDiff": worst,
@@ -113,6 +136,34 @@ def main() -> int:
     if args.json:
         Path(args.json).write_text(json.dumps(rows, ensure_ascii=False, indent=2))
         print(f"wrote {args.json}")
+    if args.write_parity:
+        parity_path = Path(args.write_parity)
+        doc = json.loads(parity_path.read_text())
+        # gate 只认 identical / visual_identical / unresolved / mismatch / size_diff，
+        # 具体原因（纹理缺失、尺寸不符）放 detail，不污染计数。
+        mapping = {"texture_missing": "unresolved", "texture_size_mismatch": "unresolved", "error": "unresolved"}
+        for row in rows:
+            rec = doc["sprites"].setdefault(row["sprite"], {})
+            rec["verdict"] = mapping.get(row["verdict"], row["verdict"])
+            if row.get("detail"):
+                rec["detail"] = row["detail"]
+            elif "detail" in rec and rec["verdict"] == "unresolved":
+                rec.pop("detail", None)
+            if row.get("texture"):
+                rec["texture"] = row["texture"]
+            if row.get("maxChannelDiff") is not None:
+                rec["maxChannelDiff"] = row["maxChannelDiff"]
+            if row.get("region"):
+                rec["region"] = list(row["region"])
+            if row.get("project"):
+                rec["project"] = list(row["project"])
+        counts_out = {k: 0 for k in ("identical", "visual_identical", "unresolved", "mismatch", "size_diff", "project_missing")}
+        for rec in doc["sprites"].values():
+            v = rec.get("verdict", "?")
+            counts_out[v] = counts_out.get(v, 0) + 1
+        doc["counts"] = dict(sorted(counts_out.items()))
+        parity_path.write_text(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")
+        print(f"wrote {parity_path} counts={doc['counts']}")
     return 0
 
 

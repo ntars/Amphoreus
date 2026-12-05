@@ -6,19 +6,30 @@
 /// 纯 Dart，不依赖 Flutter：`tool/` 下的脚本要能在 `dart run` 里直接用它。
 library;
 
-/// 一个关键帧。`t` 秒，`v` 值（dump 里只有标量）。
+/// 一个关键帧。`t` 秒，`v` 值；`inSlope`/`outSlope` 是 Unity AnimationCurve
+/// 的端点切线（每秒变化量）。旧转译丢弃切线导致运行时退化为线性插值，
+/// 丢失缓动——误差可达几十像素。保留它们才能按 Unity Hermite 还原。
 class Keyframe {
-  const Keyframe(this.t, this.v);
+  const Keyframe(this.t, this.v, [this.inSlope = 0.0, this.outSlope = 0.0]);
 
   factory Keyframe.fromJson(Map<String, dynamic> json) => Keyframe(
         _num(json, 't'),
         _num(json, 'v'),
+        _numOr(json, 'inSlope', 0.0),
+        _numOr(json, 'outSlope', 0.0),
       );
 
   final double t;
   final double v;
+  final double inSlope;
+  final double outSlope;
 
-  Map<String, dynamic> toJson() => <String, dynamic>{'t': t, 'v': v};
+  Map<String, dynamic> toJson() => <String, dynamic>{
+        't': t,
+        'v': v,
+        'inSlope': inSlope,
+        'outSlope': outSlope,
+      };
 
   @override
   String toString() => 'Keyframe($t, $v)';
@@ -111,23 +122,40 @@ class AnimClip {
         return c.path.startsWith('path_') && int.tryParse(c.path.substring(5)) != null;
       }).toList(growable: false);
 
+  /// Unity AnimationCurve 插值：非加权三次 Hermite。
+  ///
+  /// 切线是「每秒变化量」，乘区间长度 dt 才是 Hermite 的端点导数。
+  /// weightedMode 在源导出里恒为 0（旧版 Unity），故用经典 Hermite。
+  static double _evaluateCurve(List<Keyframe> keys, double t) {
+    if (keys.isEmpty) return 0.0;
+    if (t <= keys.first.t) return keys.first.v;
+    if (t >= keys.last.t) return keys.last.v;
+    for (int i = 0; i < keys.length - 1; i++) {
+      final Keyframe k0 = keys[i];
+      final Keyframe k1 = keys[i + 1];
+      if (t < k0.t || t > k1.t) continue;
+      final double dt = k1.t - k0.t;
+      if (dt <= 0) return k1.v;
+      final double u = ((t - k0.t) / dt).clamp(0.0, 1.0);
+      // 若两边切线都为 0，Hermite 退化为 smoothstep（Unity 的缓入缓出）。
+      final double m0 = k0.outSlope * dt;
+      final double m1 = k1.inSlope * dt;
+      final double u2 = u * u;
+      final double u3 = u2 * u;
+      return (2 * u3 - 3 * u2 + 1) * k0.v +
+          (u3 - 2 * u2 + u) * m0 +
+          (-2 * u3 + 3 * u2) * k1.v +
+          (u3 - u2) * m1;
+    }
+    return keys.last.v;
+  }
+
   /// 在指定时间 t（秒）插值求值，返回 path → value 映射。
   Map<String, double> evaluateAt(double t) {
     final Map<String, double> result = <String, double>{};
     for (final Curve curve in curves) {
       if (curve.keyframes.isEmpty) continue;
-      // 线性插值
-      double value = curve.keyframes.first.v;
-      for (int i = 0; i < curve.keyframes.length - 1; i++) {
-        final Keyframe k0 = curve.keyframes[i];
-        final Keyframe k1 = curve.keyframes[i + 1];
-        if (t >= k0.t && t <= k1.t) {
-          final double ratio = (k1.t == k0.t) ? 0 : (t - k0.t) / (k1.t - k0.t);
-          value = k0.v + (k1.v - k0.v) * ratio;
-          break;
-        }
-      }
-      result[curve.path] = value;
+      result[curve.path] = _evaluateCurve(curve.keyframes, t);
     }
     return result;
   }
@@ -141,18 +169,8 @@ class AnimClip {
         <String, Map<String, double>>{};
     for (final Curve curve in curves) {
       if (curve.keyframes.isEmpty) continue;
-      double value = curve.keyframes.first.v;
-      for (int i = 0; i < curve.keyframes.length - 1; i++) {
-        final Keyframe k0 = curve.keyframes[i];
-        final Keyframe k1 = curve.keyframes[i + 1];
-        if (t >= k0.t && t <= k1.t) {
-          final double ratio = (k1.t == k0.t) ? 0 : (t - k0.t) / (k1.t - k0.t);
-          value = k0.v + (k1.v - k0.v) * ratio;
-          break;
-        }
-        if (t > k1.t) value = k1.v;
-      }
-      (result[curve.path] ??= <String, double>{})[curve.attribute] = value;
+      (result[curve.path] ??= <String, double>{})[curve.attribute] =
+          _evaluateCurve(curve.keyframes, t);
     }
     return result;
   }
@@ -180,6 +198,16 @@ double _num(Map<String, dynamic> json, String key) {
   final Object? value = json[key];
   if (value is num) return value.toDouble();
   throw FormatException('clip 字段 $key 不是数字：$value');
+}
+
+/// 可选数字字段（旧数据缺斜率时回退默认）。
+double _numOr(Map<String, dynamic> json, String key, double fallback) {
+  final Object? value = json[key];
+  if (value is num) {
+    final double v = value.toDouble();
+    return v.isFinite ? v : fallback;
+  }
+  return fallback;
 }
 
 String _str(Map<String, dynamic> json, String key) {

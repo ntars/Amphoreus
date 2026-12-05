@@ -1,12 +1,20 @@
-/// gate_all —— 按手册顺序串跑 11 个门禁（assets → sprites → bundle → notice →
-/// seed → save → geometry → anim → nav → pixel → pwa）。
+/// gate_all —— 按手册顺序串跑 16 个门禁（assets → sprites → bundle → notice →
+/// seed → save → geometry → anim → anim_curves → nav → pixel → pwa → coverage →
+/// font_glyphs → sim → materials）。
 ///
-/// 每个门禁用 `--json` 跑，本脚本负责把它渲染成一行 `PASS <gate> k=v ...`，
-/// 最后一行汇总。任一 gate 退出 1 → 本脚本退出 1；任一 gate 退出 2 → 退出 2。
+/// coverage 是 §0.4 第 13 条判据（覆盖率不低于声明值），补在第 11 个门禁之后。
+/// font_glyphs 是判据 4「字形覆盖」的机器判定（§6.11 / T-M2-04），旧
+/// font_verify.dart 只查文件存在，这里补上真正的 cmap 比对。各门禁用 `--json`
+/// 跑，本脚本负责把它渲染成一行 `PASS <gate> k=v ...`，最后一行汇总。任一 gate 退出 1 → 本脚本退出 1；任一 gate 退出 2 → 退出 2。
 ///
-///   dart run tool/gate_all.dart              # 全部跑完
-///   dart run tool/gate_all.dart --fail-fast  # 遇到第一个 FAIL 立即退出
-///   dart run tool/gate_all.dart --json       # JSON 输出
+///   dart run tool/gate_all.dart          # 默认 fail-fast：第一个 FAIL 立即停
+///   dart run tool/gate_all.dart --all    # 全部跑完（要一份完整失败清单时用）
+///   dart run tool/gate_all.dart --json   # JSON 输出
+///
+/// 默认 fail-fast 是手册 §14 第 1332 行的原文要求：「任何一步非 0 立刻停，
+/// 不继续跑后面的。理由：`pixel` 要起浏览器、要 3 分钟，前面 7 步只要 20 秒。
+/// 让快速失败先失败。」这是**无条件**的，不是可选项——原来写成 `--fail-fast`
+/// 开关、默认却是全跑完，等于把手册的强制要求降级成了偏好。
 ///
 /// 退出码：0 全部通过 / 1 有 FAIL / 2 环境未就绪。
 library;
@@ -16,23 +24,77 @@ import 'dart:io';
 
 import 'lib/gate_io.dart';
 
-const List<String> _order = <String>[
-  'gate_assets',
-  'gate_sprites',
-  'gate_bundle',
-  'gate_notice',
-  'gate_seed',
-  'gate_save',
-  'gate_geometry',
-  'gate_anim',
-  'gate_nav',
-  'gate_pixel',
-  'gate_pwa',
+/// 门禁执行表：(脚本名, 额外参数)。同一脚本可带不同参数跑多次——
+/// `gate_seed --frozen` 是 R-AMP-10 的静态扫描，此前**从未**被 gate_all 跑到。
+const List<(String, List<String>)> _order = <(String, List<String>)>[
+  // 台账放最前：门禁脚本本身被人改过时，后面十九项的「PASS」都不作数。
+  ('gate_acceptance', <String>[]),
+  ('gate_assets', <String>[]),
+  ('gate_screenshots', <String>[]),
+  ('gate_version', <String>[]),
+  ('gate_canon', <String>[]),
+  ('gate_handoff', <String>[]),
+  ('gate_lint', <String>[]),
+  ('gate_blocked', <String>[]),
+  ('gate_evidence', <String>[]),
+  ('gate_frame', <String>[]),
+  ('gate_docs', <String>[]),
+  ('gate_todo', <String>[]),
+  ('gate_errors', <String>[]),
+  ('gate_doc_paths', <String>[]),
+  ('gate_doc_numbers', <String>[]),
+  ('gate_doc_tables', <String>[]),
+  ('gate_sprites', <String>[]),
+  ('gate_bundle', <String>[]),
+  ('gate_notice', <String>[]),
+  ('gate_seed', <String>[]),
+  ('gate_seed', <String>['--frozen']),
+  ('gate_save', <String>[]),
+  ('gate_geometry', <String>[]),
+  ('gate_anim', <String>[]),
+  ('gate_anim_curves', <String>[]),
+  ('gate_nav', <String>[]),
+  ('gate_pixel', <String>[]),
+  // S2 自回归也必须跑。手册 R-AMP-05 的原话是「S1/S2 差异率必须 = 0」，
+  // 两条并列。而 `_order` 里只有默认的 s1（entrance）、下面的 s3，
+  // **s2（catalog）从来没在常规流程里执行过**——手动 `--scene s2` 是
+  // `diff=0 total=2073600`，能过，但没人跑。
+  //
+  // 这是「强制要求被藏在可选参数后面」的第三个实例（前两个是
+  // `--fail-fast` 默认 false、`--scene s3` 未接入）。
+  ('gate_pixel', <String>[
+    '--scene',
+    's2',
+  ]),
+  // S3 分支必须也跑一次。
+  //
+  // 上一条只跑默认的 `--scene s1`。R-AMP-05 的 S3 冒烟（十态可打开 /
+  // 不碎图 / 布局不炸）是上一轮才补上的，但 `gate_all` 从不传 `--scene s3`，
+  // 那套检查就只在手动调用时才会执行——判据写好了没人跑，等于没写。
+  //
+  // 这与 `gate_pixel` 自身「S3 恒真」是同一类病的两个阶段：先是分支空着，
+  // 补好之后又没接进常规流程。
+  ('gate_pixel', <String>[
+    '--scene',
+    's3',
+    '--reason',
+    '常规三场景分流校验：S3 不做像素判定，只验能打开、不碎图、布局不炸',
+  ]),
+  ('gate_pwa', <String>[]),
+  ('gate_coverage', <String>[]),
+  ('gate_font_glyphs', <String>[]),
+  ('gate_sim', <String>[]),
+  ('gate_materials', <String>[]),
+  ('gate_canvas', <String>[]),
+  ('gate_sprite_paths', <String>[]),
+  ('gate_field_usage', <String>[]),
 ];
 
 Future<void> main(List<String> args) async {
   final bool json = args.contains('--json');
-  final bool failFast = args.contains('--fail-fast');
+  // 默认 fail-fast；`--all` 显式要求跑完。
+  // `--fail-fast` 仍然接受（保持向后兼容，语义与默认相同）。
+  final bool failFast = !args.contains('--all');
   final Directory root = repoRoot();
   final String dart = Platform.resolvedExecutable;
 
@@ -40,10 +102,10 @@ Future<void> main(List<String> args) async {
   int envFailed = 0;
   final List<Map<String, Object?>> rows = <Map<String, Object?>>[];
 
-  for (final String gate in _order) {
+  for (final (String gate, List<String> extra) in _order) {
     final ProcessResult result = await Process.run(
       dart,
-      <String>['run', '${root.path}/tool/$gate.dart', '--json'],
+      <String>['run', '${root.path}/tool/$gate.dart', '--json', ...extra],
       workingDirectory: root.path,
     );
     if (result.exitCode == 2) envFailed++;
@@ -62,6 +124,10 @@ Future<void> main(List<String> args) async {
     }
 
     final bool ok = result.exitCode == 0 && (payload?['ok'] as bool? ?? false);
+    // 这里必须累加：此前 failed 只被声明、从未自增，导致任一子门禁 FAIL 时
+    // 汇总行仍打 ALL PASS 且退出 0——判据 8/11/13 全靠 gate_all 的退出码，
+    // 这个漏洞会让所有门禁形同虚设。
+    if (!ok) failed++;
     final Map<String, dynamic> metrics =
         (payload?['metrics'] as Map<String, dynamic>?) ?? const <String, dynamic>{};
 
@@ -72,7 +138,9 @@ Future<void> main(List<String> args) async {
       final String body = metrics.entries
           .map((MapEntry<String, dynamic> e) => '${e.key}=${e.value}')
           .join(' ');
-      stdout.writeln('${ok ? 'PASS' : 'FAIL'} $gate${body.isEmpty ? '' : ' $body'}');
+      // 同名脚本带不同参数时打上参数，否则两行 gate_seed 无法区分。
+      final String label = extra.isEmpty ? gate : '$gate ${extra.join(' ')}';
+      stdout.writeln('${ok ? 'PASS' : 'FAIL'} $label${body.isEmpty ? '' : ' $body'}');
       if (json) {
         stdout.writeln(jsonEncode(<String, Object?>{
           'gate': 'gate_all',

@@ -2,8 +2,8 @@
 
 import 'dart:convert';
 
-import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import '../dev/log.dart';
 
 class AssetLoader {
   static const String _manifestPath = 'assets/data/asset_index.json';
@@ -158,7 +158,7 @@ class AssetLoader {
         final ByteData atlasBytes = await rootBundle.load('fonts/$atlasName');
         entries.add(AssetBundleEntry(type: 'sdf_atlas', name: atlasName, bytes: atlasBytes));
       } on Exception {
-        debugPrint('[AMPHOREUS] SDF atlas 缺失（降级渲染）：$atlasName');
+        appLog('[AMPHOREUS] SDF atlas 缺失（降级渲染）：$atlasName');
       }
     }
 
@@ -180,7 +180,7 @@ class AssetLoader {
               await rootBundle.loadString('assets/data/asset_index.json')) as Map)
           .cast<String, dynamic>();
     } catch (e) {
-      debugPrint('[AMPHOREUS] asset_index.json 不可读，跳过 sprite 加载：$e');
+      appLog('[AMPHOREUS] asset_index.json 不可读，跳过 sprite 加载：$e');
       return result;
     }
     final List<dynamic> assets = indexData['assets'] as List? ?? <dynamic>[];
@@ -192,7 +192,7 @@ class AssetLoader {
           entry.cast<String, dynamic>(),
     ];
 
-    debugPrint('[AMPHOREUS] 找到 ${spriteEntries.length} 个 Sprite 资产');
+    appLog('[AMPHOREUS] 找到 ${spriteEntries.length} 个 Sprite 资产');
 
     // 从资源束清单里枚举 sprites/ 下的 PNG（Web 没有目录列举能力）
     final Set<String> pngFiles = <String>{};
@@ -203,18 +203,22 @@ class AssetLoader {
         if (key.startsWith('sprites/') && key.endsWith('.png')) pngFiles.add(key);
       }
     } catch (e) {
-      debugPrint('[AMPHOREUS] 资源清单不可用：$e');
+      appLog('[AMPHOREUS] 资源清单不可用：$e');
     }
     if (pngFiles.isEmpty) {
       // 兜底：用 asset_index 的 sprite 名 + 状态数据里的文件名不现实，直接按 index 里的 sprite 名试。
       for (final Map<String, dynamic> entry in spriteEntries) {
         final String name = (entry['name'] as String?) ?? '';
         if (name.isEmpty) continue;
+        // 这里的 `name` 是 `asset_index` 里的 **sprite 名**（裸名，无目录），
+        // 不是节点数据的 `img.file`（那个已带 `sprites/` 前缀）。所以这里
+        // 拼前缀是对的——`gate_sprite_paths` 报这一行属于误报，按「变量来源」
+        // 放行，判据见该门禁的白名单说明。
         pngFiles.add('sprites/${name.toLowerCase()}.png');
       }
     }
 
-    debugPrint('[AMPHOREUS] 资源束里 ${pngFiles.length} 个 sprite PNG');
+    appLog('[AMPHOREUS] 资源束里 ${pngFiles.length} 个 sprite PNG');
 
     // 加载所有 sprite PNG
     for (final String key in pngFiles) {
@@ -223,17 +227,18 @@ class AssetLoader {
         result.add(AssetBundleEntry(
             type: 'sprite', name: key.split('/').last, bytes: bytes));
       } on Exception catch (e) {
-        debugPrint('[AMPHOREUS] Sprite 加载失败：$key — $e');
+        appLog('[AMPHOREUS] Sprite 加载失败：$key — $e');
       }
     }
 
-    debugPrint('[AMPHOREUS] 成功加载 ${result.length} 个 sprite');
+    appLog('[AMPHOREUS] 成功加载 ${result.length} 个 sprite');
     return result;
   }
 
   /// 资源束里是否有这张 sprite。
   static Future<bool> hasSprite(String name) async {
     try {
+      // 同上：`name` 是裸 sprite 名，拼前缀正确。
       await rootBundle.load('sprites/$name');
       return true;
     } catch (_) {
