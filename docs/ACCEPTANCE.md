@@ -6,7 +6,7 @@
 ```bash
 cd /Users/ntars/Documents/Github/Amphoreus
 dart run tool/gate_all.dart 2>&1 | tail -1
-# ALL PASS gates=37 failed=0
+# ALL PASS gates=38 failed=0
 ```
 
 ## 12 条判据
@@ -31,14 +31,14 @@ dart run tool/gate_all.dart 2>&1 | tail -1
 | 阶段 | 下限 | 实测 | 门禁 |
 |---|---|---|---|
 | M2 素材（Sprite） | ≥30% | 241/787 = **30.6%** | `gate_coverage` |
-| M2 素材（Texture2D） | — | 408/698 = **58.5%**（差集 290） | `gate_coverage` |
+| M2 素材（Texture2D） | — | 412/698 = **59.0%**（差集 286） | `gate_coverage` |
 | M5 动画 | ≥24% | 361/371 = **97.3%** | `gate_coverage` |
 | M6 材质 | ≥12% | 34/281 = **12.1%** | `gate_coverage` |
 
 M6 的 12.1% 贴着下限。这不是「达标就完事」——手册 §0.6.2 明确说
 「门禁全绿而覆盖率 12%，是这套判据体系最大的盲区」，分母修正在 T-M1-06。
 
-## 34 个门禁脚本（37 项调用）
+## 35 个门禁脚本（38 项调用）
 
 | 门禁 | 手册条目 | 关键指标 |
 |---|---|---|

@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "tolerance": 0.05,
+  "note": "每态 match% 的下限。低于此值即 FAIL。mail 偏低是材质名在提取时丢失所致（docs/BLOCKED.md），基线化后只允许改进，不许退步。",
+  "states": {
+    "bookletCover": 97.86,
+    "bookletPage": 97.86,
+    "catalog": 97.96,
+    "entrance": 99.67,
+    "mail": 97.84,
+    "reward": 97.73,
+    "star": 97.85,
+    "talk": 97.73,
+    "wikiDialog": 99.12,
+    "wikiError": 99.12
+  }
+}

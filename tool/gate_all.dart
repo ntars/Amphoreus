@@ -54,6 +54,9 @@ const List<(String, List<String>)> _order = <(String, List<String>)>[
   ('gate_anim', <String>[]),
   ('gate_anim_curves', <String>[]),
   ('gate_nav', <String>[]),
+  // 与官方数据合成参照的逐像素比对。`gate_pixel` 证明「没退步」，
+  // 这一项证明「没画错」——`mail` 全屏白就是它抓出来的（25.35%）。
+  ('gate_official_ref', <String>[]),
   ('gate_pixel', <String>[]),
   // S2 自回归也必须跑。手册 R-AMP-05 的原话是「S1/S2 差异率必须 = 0」，
   // 两条并列。而 `_order` 里只有默认的 s1（entrance）、下面的 s3，

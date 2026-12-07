@@ -43,8 +43,13 @@ EXPORT_ROOT = '/Users/ntars/Temp/hsr-export-full'
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument('--block-dir', required=True,
-                    help='相对 %s 的 block 目录，如 ui/6c59002a...' % EXPORT_ROOT)
+    ap.add_argument('--block-dir',
+                    help='相对 %s 的 block 目录，如 ui/6c59002a...；'
+                         '不给则自动扫描（见 --scan）' % EXPORT_ROOT)
+    ap.add_argument('--scan', type=int, default=40,
+                    help='未给 --block-dir 时，自动扫前 N 个 block，找出第一个'
+                         '含 MonoBehaviour 的（默认 40）。这条模式存在的理由：'
+                         '手动给的 hash 往往是纯素材包，monoBehaviours=0，白跑一趟。')
     ap.add_argument('--limit', type=int, default=0, help='只扫前 N 个 CAB')
     args = ap.parse_args()
 
@@ -54,45 +59,82 @@ def main() -> int:
         print('ENV UnityPy 未安装', file=sys.stderr)
         return 2
 
-    root = os.path.join(EXPORT_ROOT, args.block_dir)
-    if not os.path.isdir(root):
-        print(f'ENV 目录不存在: {root}', file=sys.stderr)
-        return 2
-
-    cabs = [c for c in sorted(glob.glob(os.path.join(root, '*', 'CAB-*')))
-            if not c.endswith('.resS')]
-    if args.limit:
-        cabs = cabs[:args.limit]
-
-    mono = sprite = material = 0
-    hits = []
-    for cab in cabs:
-        try:
-            env = UnityPy.load(cab)
-            objs = list(env.objects)
-        except Exception:
-            continue
-        for o in objs:
-            if o.type.name != 'MonoBehaviour':
-                continue
+    def probe_block(rel: str, limit: int):
+        root = os.path.join(EXPORT_ROOT, rel)
+        if not os.path.isdir(root):
+            return None
+        cabs = [c for c in sorted(glob.glob(os.path.join(root, '*', 'CAB-*')))
+                if not c.endswith('.resS')]
+        if limit:
+            cabs = cabs[:limit]
+        mono = sprite = material = 0
+        hits = []
+        broken = 0
+        for cab in cabs:
             try:
-                d = o.read(check_read=False)
+                env = UnityPy.load(cab)
+                objs = list(env.objects)
             except Exception:
+                broken += 1
                 continue
-            mono += 1
-            sp = getattr(d, 'm_Sprite', None)
-            if sp is None:
-                continue
-            sprite += 1
-            mm = getattr(d, 'm_Material', None)
-            pid = getattr(mm, 'm_PathID', None) if mm is not None else None
-            if pid:
-                material += 1
-                if len(hits) < 10:
-                    hits.append((os.path.relpath(cab, root), pid))
+            for o in objs:
+                if o.type.name != 'MonoBehaviour':
+                    continue
+                try:
+                    d = o.read(check_read=False)
+                except Exception:
+                    continue
+                mono += 1
+                sp = getattr(d, 'm_Sprite', None)
+                if sp is None:
+                    continue
+                sprite += 1
+                mm = getattr(d, 'm_Material', None)
+                pid = getattr(mm, 'm_PathID', None) if mm is not None else None
+                if pid:
+                    material += 1
+                    if len(hits) < 10:
+                        hits.append((os.path.relpath(cab, root), pid))
+        return (len(cabs), mono, sprite, material, hits, broken)
 
-    print(f'PROBE cabs={len(cabs)} monoBehaviours={mono} '
-          f'withSprite={sprite} withMaterial={material}')
+    if args.block_dir:
+        targets = [args.block_dir]
+    else:
+        ui_dir = os.path.join(EXPORT_ROOT, 'ui')
+        if not os.path.isdir(ui_dir):
+            print(f'ENV 目录不存在: {ui_dir}', file=sys.stderr)
+            return 2
+        # 只取目录：`os.listdir` 会带上 `.DS_Store`，直接拼进去会撞
+        # 「ENV 目录不存在」然后整趟白跑（第一次就踩了）。
+        names = sorted(d for d in os.listdir(ui_dir)
+                       if os.path.isdir(os.path.join(ui_dir, d)))
+        targets = [os.path.join('ui', d) for d in names[:args.scan]]
+        print(f'AUTO 扫描 {len(targets)} 个 block 找含 MonoBehaviour 的')
+
+    chosen = None
+    for rel in targets:
+        r = probe_block(rel, args.limit)
+        if r is None:
+            print(f'ENV 目录不存在: {rel}', file=sys.stderr)
+            return 2
+        cabs, mono, sprite, material, hits, broken = r
+        if mono == 0 and not args.block_dir:
+            print(f'  skip {rel.split("/")[-1][:12]} cabs={cabs} mono=0'
+                  + (f' 解析失败={broken}' if broken else ''))
+            continue
+        chosen = (rel, r)
+        break
+
+    if chosen is None:
+        print(f'AUTO 扫完 {len(targets)} 个 block，一个含 MonoBehaviour 的都没有')
+        return 1
+
+    rel, (cabs, mono, sprite, material, hits, broken) = chosen
+    if not args.block_dir:
+        print(f'AUTO 命中 {rel}')
+    print(f'PROBE block={rel} cabs={cabs} monoBehaviours={mono} '
+          f'withSprite={sprite} withMaterial={material}'
+          + (f' 解析失败={broken}' if broken else ''))
     for h in hits:
         print('  HIT', h)
 

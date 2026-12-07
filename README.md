@@ -60,7 +60,7 @@ lib/            Flutter 应用（13 个子目录）
 ├── sim/        确定性世界模拟（与 UI 解耦）
 ├── stage/      1920×1080 舞台
 └── states/     生成的状态数据（GENERATED CODE）
-tool/           34 个门禁脚本 + 生成/对账脚本
+tool/           35 个门禁脚本 + 生成/对账脚本
 tools/hsrext/   Unity bundle 解包器（Python 包：ENCR + Oodle + Mr0k + AES）
 test/           225 个测试（含渲染探针与帧耗时探针）
 web/            PWA shell
@@ -73,11 +73,11 @@ docs/           设计文档与覆盖率台账（含 22 份编号文档）
 
 ## 门禁
 
-34 个门禁脚本、37 项调用，一次跑完：
+35 个门禁脚本、38 项调用，一次跑完：
 
 ```bash
 dart run tool/gate_all.dart 2>&1 | tail -1
-# ALL PASS gates=37 failed=0
+# ALL PASS gates=38 failed=0
 
 dart run tool/acceptance.dart --verify   # 台账校验（防改门禁与断言）
 dart run tool/gate_all.dart --list       # 逐条指标

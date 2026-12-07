@@ -60,7 +60,7 @@ lib/            Flutter app (13 subdirectories)
 ├── sim/        deterministic world simulation (decoupled from UI)
 ├── stage/      1920×1080 stage
 └── states/     generated state data (GENERATED CODE)
-tool/           34 gate scripts + generation and reconciliation scripts
+tool/           35 gate scripts + generation and reconciliation scripts
 tools/hsrext/   Unity bundle extractor (Python package: ENCR + Oodle + Mr0k + AES)
 test/           225 tests (including render probe and frame-time probe)
 web/            PWA shell
@@ -73,11 +73,11 @@ docs/           design docs and coverage ledgers (including 22 numbered docs)
 
 ## Gates
 
-37 gate invocations in one command:
+38 gate invocations in one command:
 
 ```bash
 dart run tool/gate_all.dart 2>&1 | tail -1
-# ALL PASS gates=37 failed=0
+# ALL PASS gates=38 failed=0
 
 dart run tool/acceptance.dart --verify   # ledger check (guards gate scripts and assertions)
 dart run tool/gate_all.dart --list       # per-gate metrics

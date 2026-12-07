@@ -74,7 +74,12 @@ def _nine_patch(src: Image.Image, size: tuple[int, int], border: list[float]) ->
             target = (dx1 - dx0, dy1 - dy0)
             if piece.size != target:
                 piece = piece.resize(target, RESAMPLE)
-            out.paste(piece, (dx0, dy0), piece)
+            # **不能**把 `piece` 同时当 mask：`paste(im, box, mask)` 会用 mask 的
+            # alpha 做 `out = piece*piece_a + out*(1-piece_a)`，而 `out` 初始全透明，
+            # 结果 alpha 变成 `piece_a^2`。九宫格边框贴图的 alpha 本来就在 0.5 附近，
+            # 平方后掉到 0.25——`talk` 的 `x=130` 处源 alpha 137 被算成 75，
+            # 整条边框比参考暗一半。九宫格九块互不重叠，直接覆盖即可。
+            out.paste(piece, (dx0, dy0))
     return out
 
 
@@ -99,12 +104,17 @@ def _fit_aspect(src: Image.Image, size: tuple[int, int]) -> Image.Image:
     sw, sh = src.size
     if sw == 0 or sh == 0:
         return Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-    # Unity UGUI `Image.type = Simple` 默认**拉伸填满** RectTransform；
-    # 只有 `m_PreserveAspect = 1` 才保持宽高比。项目导出数据里没有该标记，
-    # 且官方 RectTransform 本身已是目标的等比尺寸（如 1675.2×952.8 对
-    # 192×108 的原图，比例 1.758 vs 1.778 是设计值），因此这里按 stretch 处理。
-    # 此前用 aspect-fit 居中贴入，会在四角产生 5px 级错位与亮度差。
-    return src.resize((tw, th), RESAMPLE)
+    # Unity UGUI `Image.type = Simple` 默认拉伸填满，只有 `m_PreserveAspect = 1`
+    # 才保持宽高比。**导出数据里确实带着这个标记**：节点的 `img.aspect` 为 `"keep"`
+    # 就是 `preserveAspect` 为真。原来这里注释写「导出数据里没有该标记」并按
+    # stretch 处理，与 Dart 侧的等比居中实现正好相反——
+    # `entrance` 的 `TarotBookIcon`（85×101 塞进 44×44 框）：Dart 等比得宽 37，
+    # 这里拉伸得宽 44，实测两侧跨度 35 vs 41，`x=74` 整条竖带对不上。
+    scale = min(tw / sw, th / sh)
+    dw, dh = max(1, round(sw * scale)), max(1, round(sh * scale))
+    out = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+    out.alpha_composite(src.resize((dw, dh), RESAMPLE), (round((tw - dw) / 2), round((th - dh) / 2)))
+    return out
 
 
 def _apply_tint(layer: Image.Image, img: dict, node_alpha: float) -> Image.Image:
@@ -250,8 +260,13 @@ def render_state(state: str, out_path: Path) -> dict:
             continue
 
         img = node.get("img")
-        if node.get("mask"):
-            img = None  # mask 节点只定义裁剪区，不参与绘制
+        # `RectMask2D`（`mask == "rect"`）是**组件**，挂在有 Image 的 GameObject 上时
+        # 图像照常渲染，只额外裁剪子节点。原来一律 `img = None`，把这类节点整个吞掉：
+        # `reward` 的 `order 142`（`#161d34` 0.8 的暗蓝底条，348×43）因此从未绘制，
+        # 实测把它涂成纯红后参考图**一个红像素都没有**，`drawn` 45 也纹丝不动。
+        # 只有 `Image + Mask`（`mask == "sprite"`）才是「图只用来定义裁剪区」。
+        if node.get("mask") == "sprite":
+            img = None
         if img:
             if not img.get("resolved"):
                 # Unity `Image` 没有 sprite 时 `mainTexture` 回退到 `s_WhiteTexture`
@@ -364,7 +379,8 @@ def compare(state_png: Path, probe_png: Path, tol: int = 2, skip: list[list[int]
     b = Image.open(probe_png).convert("RGB")
     if a.size != b.size:
         return {"state": state_png.stem, "sizeMismatch": [a.size, b.size]}
-    diff = Image.new("RGB", a.size)
+    # 这里原先有一行 `diff = Image.new("RGB", a.size)`，变量创建后从未写入
+    # 也从未保存——差异图从没生成过。定位差异请用 `tool/diff_grid.py`。
     pa, pb = a.load(), b.load()
     w, h = a.size
     worst = 0

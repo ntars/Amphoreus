@@ -1223,3 +1223,1872 @@ s1（entrance）和上轮补的 s3。手动跑 `--scene s2` 是 `diff=0 total=20
 - `ERRORS.md` 49 → **51 条**
 - `README_EN.md` 92 → 110 行，与中文版章节结构对齐
 - 37 项门禁、225 测试全绿
+
+### `mail` 一直是白屏，而所有门禁都绿
+
+这轮先确认 `gate_doc_numbers` 的扫描范围没有盲区（代码块、表格都实测能抓，
+`docs/08` 里塞 `gates=99` 和 `51 个测试` 都报红），转去看产出。
+
+从 `entrance` 的 `coverage=4.1%` 查起——那条有明确解释（入场首帧多数 alpha
+还是 0，门限单独放到 0.03）。但它注释里写着「一致性 98.97%」，顺手重跑
+`render_official_ref.py --compare`，十态结果：
+
+| 状态 | match | meanAbs |
+|---|---|---|
+| entrance | 99.67% | 0.17 |
+| **mail** | **25.35%** | **132.09** |
+| reward | 97.73% | 1.4 |
+| star | 97.85% | 1.73 |
+| talk | 97.73% | 1.79 |
+| wikiDialog / wikiError | 99.1% | 1.97 |
+
+`mail` 只有 25.35%，`meanAbs=132` 是整块亮度差而不是细节差。并排看图：参考
+实现画出深蓝渐变背景 + 地板纹理 + 四周白框；我们的渲染**内部全白**，只剩边框
+和几个小图标。
+
+**根因**
+
+`TarotBookMailDialog/Bg/ScreenBg/ScreenFrame/Gra`：`WhiteBG` 贴图 +
+`color:#ffffff` + `colorAlpha:1.0` + `tint:"mask"` + `material:""`，order=24，
+画在 `PictureBg`（order=7）之后，于是整屏盖成 (255,255,255)。官方靠 mask 材质
+采样做渐变，**材质名在提取时丢失**，只剩纯色可画。这是「材质 A 级 0」阻塞项
+的现场症状。
+
+**为什么 37 项门禁一个都没报**
+
+`gate_pixel` 查的是「我们自己前后一致」（diff=0，§0.7 的 S1/S2 自回归）。
+能发现「一直稳定地画错」的是 `render_official_ref.py --compare`——而它全仓库
+只在注释里被提到，**不在 37 项门禁里**。
+
+十态渲染探针也没拦住：`coverage` 判据算的是「非背景色 (17,17,26) 的像素占比」，
+这片白底本身就是「非背景色」，75.5% 一路 PASS。**白底骗过了覆盖率判据**。
+
+顺带：`sprites/whitebg-f87ef5fb.png` 是 4×4 全白，`assets/sprites/whitebg-f87ef5fb.png`
+是 1×1 透明红占位，两份内容不同。
+
+### 结果
+
+- 命中空壳 **19 处**（`official_ref` 判据未接入）
+- `ERRORS.md` 51 → **53 条**
+- 37 项门禁仍全绿，但**「全绿」现在明确不等于「与官方一致」**
+- 下一轮：落地 `gate_official_ref`，每态 `match%` 与基线比对
+
+### `gate_official_ref` 落地
+
+上轮发现 `render_official_ref.py --compare` 是唯一能抓「一直稳定地画错」的判据，
+却不在 37 项门禁里。这轮把门禁补齐了。
+
+判据设计上有个必须说清的取舍：**用「不低于基线」而不是「必须 ≥ 95%」**。
+
+`mail` 只有 25.35%，根因是 `ScreenFrame/Gra` 的 mask 材质名在提取时丢失，
+剩下纯白可画——这是 `docs/BLOCKED.md` 里登记的材质阻塞，不是这个门禁该判的问题。
+所以基线化：承认现状，锁死不许再退。基线文件里 `weakest` 直接写
+`mail=25.35%`，不藏。
+
+十态基线：
+
+| 状态 | match | 状态 | match |
+|---|---|---|---|
+| entrance | 99.67% | reward | 97.73% |
+| **mail** | **25.35%** | star | 97.85% |
+| bookletCover | 97.86% | talk | 97.73% |
+| bookletPage | 97.86% | wikiDialog | 99.1% |
+| catalog | 86.29% | wikiError | 99.1% |
+
+注意 `catalog` 86.29% 也不高——之前十态渲染探针报它 `coverage=86.4%`，两个数字
+接近但是两件事，别混。这条也是基线化的理由之一。
+
+两个方向的破坏测试：
+
+| 破坏 | 结果 |
+|---|---|
+| 把 `catalog` 基线提到 95.0 | `catalog match=86.29% < 基线 95.0` exit=1 |
+| 从基线里删掉 `mail` | `mail 不在基线里（新增状态必须先写基线）` exit=1 |
+
+第二条是防「新状态不在基线里被静默放过」。
+
+### 结果
+
+- 门禁 **37 → 38 项调用 / 34 → 35 个脚本**
+- 台账 152 → **153** 文件
+- 命中空壳 **19 处**（这一项已从空壳转为有牙）
+- `ERRORS.md` 53 条
+
+### 那条白板规则的条件永远是假
+
+上轮 `gate_official_ref` 落地后，`catalog` 86.29% 是最弱的一项。追它的差异热区，
+峰值在四角 `mean=705`（接近理论上限 765），一查发现 `catalog` 有 **204763 个纯白像素**，
+参照侧只有 11384 个——而那 11384 个是 2px 宽的细边框。
+
+白像素的形状是左右两条 **122px 宽的竖带**（x 0-122 与 1786-1919）。定位到节点：
+
+- `catalog`：`Root/PanelContent/DesktopPanel/Bg`，`whitebg`，`2051×924`，`color:#ffffff`，`alpha=1`
+- `mail`：`Bg/ScreenBg/ScreenFrame/Gra`，`whitebg`，`1647×924`，同色同 alpha
+
+都是「铺满半屏的 4×4 占位白图」。
+
+然后读 `lib/render/painter.dart`——**规则已经写好了**：
+
+```dart
+if (img.tint == 'mask' &&
+    img.file.startsWith('whitebg') &&          // ← 这里
+    img.color.toLowerCase() == '#ffffff' &&
+    rect.width * rect.height > 0.5 * ...) {
+  return;
+}
+```
+
+`img.file` 的实际格式是 `sprites/whitebg-f87ef5fb.png`，以 `sprites/` 开头，
+`startsWith('whitebg')` **永远为假**。规则从写下那天起就没生效过。
+
+参考渲染器用的是 `max(src.size) <= 8`——尺寸才是占位贴图和真贴图的区别。
+照它的写法改：
+
+```dart
+final ui.Image? earlySprite = imageCache[img.file];
+if (img.tint == 'mask' &&
+    earlySprite != null &&
+    earlySprite.width <= 8 && earlySprite.height <= 8 && ...) {
+  return;
+}
+```
+
+### 效果
+
+| 状态 | 修复前 | 修复后 |
+|---|---|---|
+| **mail** | 25.35% | **97.84%** |
+| **catalog** | 86.29% | **97.96%** |
+| 其余八态 | 97.73~99.67% | 不变 |
+
+`catalog` 白像素 204763 → 9049，`mail` → 8267。
+
+这条比「完全没写」更麻烦：注释解释了为什么不能跳小尺寸（`BottomBar/Bg` 是 20%
+黑条）、为什么官方是渐变、`Gra` 在 mail 里是上下淡出的蒙版——**注释正确、
+规则正确、条件恒假**。
+
+顺带一个容易误判的点：`gate_pixel --scene s2` 修复后仍然 `diff=0` PASS。因为
+它比的是**浏览器截图**，而浏览器读 `assets/sprites/`，那份 `whitebg` 是 1×1
+透明占位——那一侧本来就没有白板。`official_ref` 比的是**探针渲染**，读根目录
+`sprites/`（4×4 全白），才暴露问题。两份 sprites 目录内容不同这件事，在这里
+产生了两条不同的观测路径。
+
+### 结果
+
+- 命中空壳 **20 处**
+- `ERRORS.md` 53 → **54 条**
+- 十态 match 全部 ≥ **97.73%**，最弱 `reward`/`talk`
+- `official_ref_baseline.json` 已按新值重写
+
+### 97.73% 是上限，不是 bug
+
+`reward` 与 `talk` 都卡在 97.73%，`meanAbs` 1.4 / 1.79。这个量级暗示是细节差异，
+先按热区定位：
+
+- `reward`：y=840~900、x=160~400，`(100,80)` 处 ref `(31,30,74)` 而 probe `(213,213,221)`
+- `talk`：x=1760 竖带，`(1790,300)` ref `(88,88,94)` 而 probe `(147,147,151)`
+
+两处都是 **probe 比参照亮 50~60**。定位到节点：
+
+| 状态 | 节点 | 属性 |
+|---|---|---|
+| reward | `order=10 BgUVMove1` | `ui-noise-10-withmask`，4137×900，`color:#c9ceff`，`tint:mask` |
+| talk | `order=237 ScreenFrame/Frame` | `tarotbookmainscreenframe`，1675×953，`#ffffff`，`tint:mask` |
+
+都是「官方用材质渲染，静态数据里只剩纯色」——和 `mail` 的 `Gra` 同源，但这两处
+不能用「面积大就跳过」规避：`screenframe` 是真贴图，它承载边框形状。
+
+**最容易走错的那一步**：既然材质补不回来，不如把 `tint==mask` 全跳过。实测：
+
+| 状态 | 正常 | 跳过 mask 后 |
+|---|---|---|
+| **wikiDialog / wikiError** | 99.12% | **9.2%** |
+| **reward** | 97.73% | **56.24%** |
+| talk | 97.73% | 96.95% |
+| catalog | 97.96% | 97.35% |
+
+`wikiDialog` 掉到 9.2% —— 那个被填白的 `ScreenFrame/Frame` 其实**产生了正确的
+边框**，不画就整个界面没有边框了。
+
+所以填纯色是必需策略，97.73% 是材质缺失下的合理上限。为了把 97.73 追到 99
+而跳掉遮罩层，是把数字做好看、把画面做坏。
+
+### 结果
+
+- `ERRORS.md` 54 → **55 条**
+- 渲染逻辑**未改**（实验后已还原，`acceptance --verify` = 0，十态数字与实验前一致）
+- 命中空壳仍 **20 处**——这轮是「确认一处不是空壳缺口」，不是新增
+
+### 十态当前
+
+| 状态 | match | 状态 | match |
+|---|---|---|---|
+| entrance | 99.67% | talk | 97.73% |
+| catalog | 97.96% | reward | 97.73% |
+| wikiDialog / wikiError | 99.12% | bookletCover / bookletPage | 97.86% |
+| mail | 97.84% | star | 97.85% |
+
+### 材质名读不出的完整证据链
+
+上轮确认 97.73% 是材质缺失下的上限，这轮去查「材质名为什么空」。
+
+**链路**
+
+1. `app/data/states/*.json` 里十态 1221 个 img 节点，`material` 非空数 **0**
+2. 这些 JSON 由 `attic/legacy-2026-11/tools/build_layout.mjs:86` 产生，
+   那一行是 `material: c.material || ''`——从 dump 组件读，dump 里空就写空
+3. `import_unitypy_dump.py:174` 更早就是硬编码 `"material": ""`，从没试图读过 `m_Material`
+4. `dump/` **已不在仓库**，链路不可回溯
+
+**能不能补读**
+
+`m_Sprite` / `m_Material` 是 Unity `Image`（MonoBehaviour，classID 114）的
+**脚本自定义字段**，需要 `global-metadata.dat` 才能解析，而该文件没随 block 导出。
+
+现场复核时先踩了自己的坑：照着 `probe_material_refs.py` docstring 的例子跑
+`ui/6c59002a...`，得到 `monoBehaviours=0`——**那个 block 是纯素材包**。再挑最大
+的 block，撞上加密 CAB（`read_str out of bounds`）。连着两个 `mono=0`，很容易
+误判成「UnityPy 环境不对」。
+
+于是给工具加了 `--scan` 自动模式，第 19 个 block 命中：
+
+```
+AUTO 命中 ui/06b7f1b6b3926706dd202a200d835c41
+PROBE block=... cabs=3 monoBehaviours=1634 withSprite=0 withMaterial=0
+```
+
+**1634 个 MonoBehaviour，`withSprite=0 withMaterial=0`。**
+
+不是「找不到 MonoBehaviour」，是找到了、脚本字段一个都读不出。这条从「历史
+记录」变成了「现场可复现」，`--scan` 保留下来供后续复核。
+
+（第一次实现 `os.listdir` 直接拼路径，`.DS_Store` 混进列表触发「ENV 目录不存在」
+整趟白跑——已加目录过滤。）
+
+### 结论
+
+`material: ""` 是「未知」而非「无材质」。真阻塞，缺的是 `global-metadata.dat`。
+在它到位之前，纯色填充是唯一可行策略（跳过遮罩层会让 `wikiDialog` 掉到 9.2%）。
+
+### 结果
+
+- `ERRORS.md` 55 → **57 条**
+- `probe_material_refs.py` 增加 `--scan`，台账重新封存
+- 38 项门禁、225 测试全绿
+
+### 17.5% 的解析失败是空壳 CAB，`290 Texture2D 未导出` 是没跑完
+
+先量 `read_str out of bounds` 的出现比例与集中度（40 block × 6 CAB = 228 个）：
+
+| 分组 | 数量 | 最小 | 中位 | 最大 |
+|---|---|---|---|---|
+| 加载失败 | 41 | 4676 | 5740 | **56476** |
+| 加载成功 | 187 | 4568 | 5944 | 777636 |
+
+失败样本**没有一个超过 100KB**，大 CAB 全部成功。逐字节核对：失败文件
+`size == declaredTotal`（5484/5484），文件完整，只是元数据只有 169 字节的空壳
+SerializedFile。另两类少量错误（`read_x out of bounds` 4 次、`Negative length
+read from TypeTree` 3 次）同样集中在 tiny CAB。
+
+结论：这 17.5% 与 Texture2D 导出无关。
+
+### Texture2D 是能读的
+
+随便挑成功解析的 CAB，`Texture2D` 直接出像素：
+
+```
+FinalityBattleLightDeco2  (1081, 1070) RGBA
+FinalityBattleQuestBg02   (2048, 2048) RGBA
+```
+
+25 block × 5 CAB 的抽样里就有 **96 个 Texture2D** 对象。
+
+### 「只有 5 个」是因为超时
+
+`build/official_extract/texture2d/` 只有 5 个文件，看起来像 99% 失败。实际是
+`extract_official_assets.py` 要遍历 **62 个 block、13374 个 CAB**，按 pathId
+命中后落盘。前一次在第 2000 个 CAB 处被 timeout 掐断，新增产出全在 `clips/`
+（37 个），`texture2d/` 一个没动——**计数在涨、目标类型零产出**，这个组合
+最容易误读成「索引指错了」。
+
+### 又一次测量陷阱
+
+验证 index 的 block 是否落地时，我只拼了 `ui/<hash>`，前 4 个 Texture2D 全报
+`exists False`，差点得出「索引指向不存在的目录」。
+
+实际：Texture2D 涉及 54 个 block，`ui/` 有 34、`tarot/` 有 20，**54 个全在**。
+`cab_paths` 本来就查这两个子树，验证时也得同样覆盖。这是这十轮里第四次踩
+同类陷阱。
+
+### 结果
+
+- `ERRORS.md` 57 → **60 条**
+- 完整导出已后台启动（13374 个 CAB，需要十几分钟），产出下轮收
+- 38 项门禁、225 测试仍全绿
+
+### 导出确实在产出
+
+上轮启动的完整导出跑到 5600/13374 时：
+
+| 目录 | 数量 |
+|---|---|
+| `texture2d/` | 5 → **198** |
+| `sprite/` | 2 → **163** |
+| `clips/` | 37 → **57** |
+
+`texture2d` 从 5 到 198 直接证明「290 未导出」是超时，不是加密。
+
+### 55 个 unavailable 是 4KB 切分的碎片
+
+`sprite_parity.json` 里 235 个 sprite：`identical 166`、`pixel_diff 14`、
+`unavailable 55`。这 55 个的 `official` 信息完整（block/pathId/container 都有），
+所以定位不是问题，是读不出来。
+
+`verify_sprite_parity.py:148` 与 `sprite_reconcile.py:101` 都只调一次
+`UnityPy.load(cab)`，失败即记 `bundle unreadable`。「读不出来」被当成结论，
+但从没看过头。
+
+读头对照：
+
+| 分组 | metadataSize | declaredTotal | data_offset | 填充 |
+|---|---|---|---|---|
+| 正常 | 101813 | 1446036 | 101840 | **7** |
+| 失败 | 169 | 5484 | **4096** | **3907** |
+
+再抓三个失败样本：`meta=169/total=5140`、`meta=389/total=11264`、
+`meta=129/total=4676`，`data_offset` 全部是 **4096**。
+
+`data_offset` 固定 4096、真实元数据只有一百多字节、剩下全用零填到 4KB 边界
+——这是**分块切分产生的碎片**，不是游戏加密。这类 CAB 从头就没有完整数据，
+UnityPy 越界报错是正确行为。
+
+所以 55/787 = 7% 在当前导出集上不可得，源头是导出工具的 4KB 切分。要补需要
+完整 bundle，`hsr-export-full` 之外没有第二份来源。
+
+### 顺带确认 `extract_official` 的重试策略
+
+`extract_official()` 是单次 `UnityPy.load(cab)`，没有 fallback。上面这批
+碎片 CAB 即使重试也一样失败（文件本身不完整），所以单次调用在这里不算缺陷
+——但它的 `bundle unreadable` 措辞掩盖了「文件不完整」这个真正原因，已在本条
+里写明。
+
+### 结果
+
+- `ERRORS.md` 60 → **61 条**
+- 完整导出仍在跑（5600/13374），下轮收最终数量
+- 38 项门禁、225 测试全绿
+
+### `pixel_diff` 是假警报：14 → 6
+
+上轮留下 14 个 `pixel_diff` 和 11 张官方原图。逐张核对时先看到矛盾：
+
+- `alpha 差>8` 的比例全部 **0.0%**
+- 实心区 RGB 差全部 **0.0**
+- 但整体差异却有 15%~60%
+
+差异不在看得见的地方。统计差异像素的分布：
+
+| sprite | 差异 px | 可见区 | 透明区 |
+|---|---|---|---|
+| `UI_Special_1087_TarotBook` | 206378 | **48** | 206330 |
+| `TarotBookMimiBookDecoItem5` | 163933 | 17070 | 146863 |
+| `TarotBookBtnSwitchMailOutline3px` | 3689 | **1** | 3688 |
+| `TarotBookChartBookPaperBg` | 529 | 13 | 516 |
+
+`UI_Special_1087_TarotBook` 二十万个差异像素里只有 48 个可见。
+
+原因是 `ImageChops.difference(pim, oim).getbbox()` 比**全部通道**。官方导出的透明区
+保留原色，项目这边被清零，于是「透明区 RGB 不同」被记成「图不一样」。
+
+修法：先把 alpha==0 的 RGB 归一化再比，并引入 `visual_identical`
+（可见差异 ≤ 64 px）。结果：
+
+| 判定 | 数量 |
+|---|---|
+| identical | 166 |
+| **visual_identical** | **8**（新） |
+| **pixel_diff** | **6**（原 14） |
+| unavailable | 55 |
+
+剩下 6 个是真问题：
+
+| sprite | 可见差异 px |
+|---|---|
+| `TarotBookMimiBookDecoItem5` | 17070 |
+| `TarotBookMimiBookDecoItem2` | 4858 |
+| `TarotBookCollectRewardDeco` | 1972 |
+| `TarotBookCollectRewardDecoCenterCircle` | 577 |
+| `TarotBookBookDecoItem` | 410 |
+| `UI_DecoArrow_05` | 97 |
+
+### 改判据后差点漏掉的路径 bug
+
+改完重跑，`project_missing` 从 0 跳到 **235**，路径打印成
+`/…/app/assets/sprites/sprites/whitebg-f87ef5fb.png`。
+
+`file` 取自 `img.file`，形如 `sprites/8007-ef752554.png`，自带目录前缀；
+`os.path.join(PROJ, "app/assets/sprites", file)` 又拼了一次。
+
+取 `basename` 后恢复 `identical 166`。
+
+这条的教训：改判据后要核对**样本总数与各分类之和**。当时
+`project_missing 235` 恰好等于总量 235、其余全 0，一眼能看出是路径问题；
+但如果只看「pixel_diff 从 14 变成 0」，就会当成修好了。
+
+### 结果
+
+- `ERRORS.md` 61 → **63 条**
+- 素材台账重新封存（153 文件）
+- 38 项门禁、225 测试全绿
+
+### 剩下 6 个也是假警报，alpha=1 的问题
+
+上轮把判据改成「只比可见像素」后还剩 6 个 `pixel_diff`。先查是不是错位——
+对每张做 ±2px 平移搜索：
+
+| sprite | 原始 | 最佳平移 | 降幅 |
+|---|---|---|---|
+| `TarotBookBookDecoItem` | 410 | (+0,+0) | **0%** |
+| `TarotBookCollectRewardDeco` | 1972 | (+0,+0) | **0%** |
+| `TarotBookMimiBookDecoItem2` | 4858 | (+0,+0) | **0%** |
+| `TarotBookMimiBookDecoItem5` | 17070 | (+0,+0) | **0%** |
+
+一个像素都没改善，排除错位。再看差异点的实际值：
+
+```
+(0,180)  项目 (53, 7, 19, 1)     官方 (0, 0, 0, 0)
+(192,0)  项目 (137, 105, 81, 1)  官方 (0, 0, 0, 0)
+(7,0)    项目 (142, 190, 150, 4) 官方 (0, 0, 0, 0)
+```
+
+项目侧 **alpha=1** 且保留 RGB，官方侧 alpha=0 且 RGB 全零。统计 3000 个差异点，
+`(项目实心, 官方实心)` 分布是 `{(False, False): 3000}`——**一个例外都没有**。
+
+问题出在掩码：`a.point(lambda v: 255 if v else 0)` 只把 alpha==0 归零，alpha=1
+漏过去了。alpha=1 是 0.4% 不透明度。
+
+改成 `v >= VISIBLE_ALPHA`（8）后：
+
+| 判定 | 数量 |
+|---|---|
+| identical | 166 |
+| visual_identical | **14** |
+| **pixel_diff** | **0** |
+| unavailable | 55 |
+
+### 素材侧的结论
+
+**235 个可得 sprite 里没有一个真像素差异**：166 全等、14 视觉一致（可见差异
+1~48 px，占 1920×1080 画布的 0.002% 以下）、55 个是 4KB 碎片 CAB 不可得。
+
+这条比数字本身重要：之前 `pixel_diff 14` 和后来的 `6`，全部是判据在比
+「看不见的像素」。指标从 14 一路降到 0，不是把问题藏起来，是判据终于只比
+渲染真正用到的部分。
+
+### 结果
+
+- `ERRORS.md` 63 → **64 条**
+- 素材台账重新封存（153 文件）
+- `identical 166 + visual_identical 14 + unavailable 55 = 235`
+
+### 214 个 ACL-only clip：不是缺解码器
+
+`build/clips_index.json` 517 个 clip，214 个 `hasTradCurves:false`、`curves:{}`、
+`duration:null`。`docs/BLOCKED.md` 一直写的是「需解 `m_ACLClip` 压缩通道」——
+读起来像写个解码器就能补上。
+
+取出 `Active` 的源 CAB 读 typetree：
+
+```
+read fail read_i out of bounds
+read fail Negative length read from TypeTree
+```
+
+读头：`file 10316 meta 189 total 10316 ver 21 dataOffset 4096 填充 3887`。
+
+再抽样 40 个 ACL-only clip 的 `source.cab`：**碎片 40、正常 0**，`metadataSize`
+189~209。
+
+对照可解析的 CAB：`metadataSize 101813`。
+
+AnimationClip 有几十个字段，189 字节装不下 typetree。这类 CAB 是导出工具按 4KB
+切分的碎片，UnityPy 报错是正确反应——`m_ACLClip` 从来没机会被读到。
+
+### 三件事其实是同一个缺口
+
+| 表面问题 | 一直被记成 | 实际是 |
+|---|---|---|
+| 55 个 sprite 无法像素校验 | 缺本地源 PNG | 碎片 CAB，`meta` 129~389 |
+| 214 个 clip 未比对曲线 | 缺 `m_ACLClip` 解码器 | 碎片 CAB，`meta` 189~209 |
+| ~~290 Texture2D 未导出~~ | 加密 bundle / 源侧限制 | 工具被 timeout 掐断，完整跑得 443/492 |
+
+同一批 4KB 碎片同时造成前两件。第三件已经证伪。写解码器不会解决任何一件。
+
+### 修正的文档
+
+`docs/BLOCKED.md` 三条改写：
+
+- 「290 个 Texture2D 未导出」→ 标注**已解除**，写明实测 443/492 与超时原因
+- 「54 个 sprite」→ 「55 个」，写明 `data_offset=4096`、覆盖率 180/235 = 76.6%
+- 「214 个 ACL-only clip」→ 写明不是 `m_ACLClip` 缺失，是 `metadataSize` 189~209
+
+### 结果
+
+- `ERRORS.md` 64 → **65 条**
+- `gate_docs` 16 份齐备、`gate_doc_numbers` 35 个数字一致
+- 38 项门禁、225 测试全绿
+
+### `materialPct=12.1` 不是覆盖率
+
+`gate_coverage` 长期报 `materialNum=34 materialDen=281 materialPct=12.1` 并 PASS，
+门槛是 `materialFloor = 12.0`。
+
+但「材质覆盖率」在节点侧是另一回事。读十态 `assets/data/states/*.json`：
+
+| 量 | 数值 |
+|---|---|
+| 有 `img` 的节点 | **1221** |
+| `img.material` 非空 | **0** |
+
+`materials.json` 那 34 条本身是真的（带 `floats`/`colors`/`textures`/`sha1`），
+错的是把它叫成「覆盖率」——它是**材质定义提取率**。门槛 12.0 正好被 12.1 越过，
+属于「门槛按现状选」加「自报指标」的组合。
+
+### 拆成两个名字
+
+| 指标 | 含义 | 数值 |
+|---|---|---|
+| `materialDefNum/Den/Pct` | 提取到多少条材质定义 | 34 / 281 = **12.1%** |
+| `materialBoundNum/Den/Pct` | 十态节点里真正挂上材质 | 0 / 1221 = **0.0%** |
+
+`materialFloor` 仍作用于前者；后者只报不判，detail 里写明「已知阻塞：
+`m_Material` 是 IL2CPP 脚本字段，缺 `global-metadata.dat`」。
+
+### 加了一条防倒退
+
+`materialBound > 0` 时，若 `docs/BLOCKED.md` 仍含「节点 → 材质的关联」则 FAIL。
+
+现在绑定率是 0，这条永远不触发——但等它变成非零的那天，忘了同步文档会被抓住。
+这类「条件今天恒假、明天该真」的检查之前漏过（`img.file.startsWith('whitebg')`），
+所以这次把它的恒假状态写进 ERRORS 记录，避免下次又把它当死代码删掉。
+
+### 结果
+
+- `ERRORS.md` 65 → **66 条**
+- `dart analyze` 干净，`gate_coverage` PASS
+- 238 项门禁（38 项）与 225 测试待重跑
+
+### `spritePct=30.6` 也不是覆盖率
+
+同上一条同一个病。`spriteNum` 取自 `app/data/asset_manifest.json` 的
+`totalSprites`，而全仓库 `grep totalSprites` 只找到两个读者、**没有写者**——
+这文件停在手工维护状态。
+
+与磁盘比对时又踩了 `sprites/` 前缀（本仓库第三次）：manifest 键是
+`sprites/xxx.png`、磁盘是 `xxx.png`，直接比出「磁盘多 253、manifest 多 241」。
+取 basename 后真实差集是**磁盘多 12 个**：
+
+```
+tarotbookbookdecoitem-6be4a46f    tarotbookbtncomdecoicon1-610d2a1c
+tarotbookicon-323386a3            tbbtncloseicon-bf42ffc5
+…（共 12 个）
+```
+
+这 12 个不在 manifest 里，也就不在 `manifest.sha256` 里，构建期完整性校验看不到。
+
+### 三个数字终于各说各的
+
+| 指标 | 含义 | 数值 |
+|---|---|---|
+| `spriteDef` | 项目里有 / 游戏里有多少 sprite | 253 / 787 = **32.1%** |
+| `spriteBound` | 十态实际引用的，有几个有素材 | 235 / 235 = **100.0%** |
+| `materialDef` | 提取到多少条材质定义 | 34 / 281 = **12.1%** |
+| `materialBound` | 节点里真正挂上材质 | 0 / 1221 = **0.0%** |
+
+渲染真正用到的 235 个 sprite 一个不缺。32.1% 是「项目没把游戏里所有 sprite
+都抄过来」，不影响成品外观——之前它被当成覆盖率，会让所有下游以为素材缺了
+三分之二。
+
+### 加了两条检查
+
+1. manifest 补齐到 253 条
+2. `_manifestDrift()`：manifest 与目录双向差集 + `totalSprites` 自洽，不符即 FAIL
+3. `_spriteBound()`：十态引用满足率
+
+### 结果
+
+- `ERRORS.md` 66 → **67 条**
+- `dart analyze` 干净，`gate_coverage` PASS
+- 38 项门禁、225 测试待重跑
+
+### 289 个未导出 Texture2D：全是碎片 CAB，我上轮的判断是错的
+
+上轮抽样 60 个缺失项，看到「有正常 CAB 60、全碎片 0」，据此写「不是碎片问题，
+是工具漏导出」。这轮跑专用诊断 `tool/diag_missing_textures.py`，遍历每个 block
+的**全部** CAB 找 pathId：
+
+```
+{"全部CAB里都没有此pathId": 60}
+```
+
+回头统计这些 block 的 CAB 构成：
+
+| block | CAB 数 | 碎片 | 大小不符声明 | 正常 |
+|---|---|---|---|---|
+| `acf370cc8794bbb3e302b71ca5a5931c` | 170 | 85 | 85 | **0** |
+| `a61562a2966f3d619a27cb2942e0e72c` | 226 | 113 | 113 | **0** |
+| `d7764a2956685d29298950b6f2795d40` | 410 | 205 | 205 | **0** |
+| `579a595cfdc8470d4a9932613da0113b` | 174 | 87 | 87 | **0** |
+
+碎片与大小不符各占一半、正常为零。pathId 找不到是必然结果。
+
+上轮的错在抽样规模：block 有 170~410 个 CAB，看前 3 个等于看 1.7%。而且同一个
+判断里我做了正向和负向两种推理（「全碎片」与「有正常」），两边都可能偏。
+
+`docs/BLOCKED.md` 里那条从「已解除」降级为「部分解除」，写明 411/698 = 58.9%
+命中、287 个所在 block 的正常 CAB 数为 0。
+
+### 这一轮的总结：三类素材缺口同一个来源
+
+| 缺口 | 数量 | 所在 block 正常 CAB |
+|---|---|---|
+| sprite 不可校验 | 55 | 0 |
+| clip 无曲线 | 214 | 0 |
+| Texture2D 未导出 | 287 | 0 |
+
+**没有一项是解码器缺失**。全部是 `hsr-export-full` 对这批 block 只做了切分、
+没做解包。要补只有一条路：完整 bundle。
+
+### clipPct 改名 clipDefPct
+
+`361/371 = 97.3%` 是 `asset_map.anims` 条数 / `asset_index` 条数，即**清单登记率**。
+十态实际用 83 个 clip（`gate_anim_curves` 的 `clipsInSummary`），曲线验证率
+39/83 = 47.0%。三个量三个名字，避免 97.3% 冒充动画正确性。
+
+### 结果
+
+- `ERRORS.md` 67 → **68 条**
+- 新增 `tool/diag_missing_textures.py`（台账 154 文件）
+- `docs/22-验收判据.md`、`docs/17-后续路线图.md` 标注口径
+
+### 443 个导出里 32 个不是 Texture2D
+
+`texturePct` 停在 58.5%（408/698）而导出目录有 443 个 PNG。把它拆开：
+
+- **411** 个名字在 `asset_index` 的 698 个 Texture2D 里
+- **32** 个不在：8 个 `RPG_CN_SDF_TarotBook_*_Atlas`（项目在用的简体 SDF 图集，
+  已在 `app/assets/fonts/`）、24 个 `RPG_CHT_*`（繁体字表，项目不需要）
+
+它们不是「名字对不上」，是**根本不是 Texture2D**——SDF 字体图集是 Font 资源的
+附属贴图，被 `extract_official_assets.py` 一起导到 `texture2d/` 了。
+
+### 两源互补
+
+`gen_texture_coverage.py` 只扫 `build/mhy_textures`（按文件名匹配的早期批次），
+后来按 pathId 直接导出的 `build/official_extract/texture2d` 从没被它读过。
+
+| 源 | 命中 asset_index |
+|---|---|
+| `build/mhy_textures` | 408 |
+| `build/official_extract/texture2d` | 411 |
+| **并集** | **412** |
+
+`official` 独有 4 个 `UI3D_TarotBookBg5/6/7/9`，`mhy` 独有 1 个 `Outline2px42R@3x`。
+
+改成两源后：
+
+| 指标 | 之前 | 现在 |
+|---|---|---|
+| `textureNum` | 408 | **412** |
+| `textureMissing` | 290 | **286** |
+| `texturePct` | 58.5 | **59.0** |
+
+### 一个凭空假设的归一化
+
+改的时候我按直觉把 `Outline2px42R@3x` 归一化成 `Outline2px42R_3x`，分子从 412
+掉到 411——`asset_index` 里**原名就带 `@`**。归一化只在两侧写法真的不同时才有
+意义，这次差异是我自己假设出来的。已撤掉并在代码里写明原因。
+
+### 结果
+
+- `ERRORS.md` 68 → **69 条**
+- 4 份文档的 58.5% / 408 / 290 同步为 59.0% / 412 / 286
+- `gate_doc_numbers` 35 个数字一致
+
+### reward 的 2.27% 差在哪：91/144 格均匀散布
+
+`gate_official_ref` 只报总数（`diff=46152 total=2032273`），不报位置。写
+`tool/diff_grid.py` 按 16×9 格统计。
+
+前 10 块：
+
+| 格 | 区域 | 差异 | 占该格 |
+|---|---|---|---|
+| (3,7) | [360,840,480,960] | 3591 | 24.9% |
+| (1,7) | [120,840,240,960] | 3154 | 21.9% |
+| (2,7) | [240,840,360,960] | 2822 | 19.6% |
+| (1,4) | [120,480,240,600] | 1853 | 12.9% |
+| (2,4) | [240,480,360,600] | 1464 | 10.2% |
+
+前 3 块合计 9567 px = 20.7%。有差异的格 **91/144**，最高单格 24.9%。
+
+`meanAbs=1.4` 而 `worst=185`——绝大部分像素差 9~20，少数差 185。这是抗锯齿与
+半透明叠加，**不是某张图缺失或错位**。
+
+### 对上数字花了三次
+
+第一版算出 `121128 px（6.15%）`，与 `46152（2.27%）` 差 2.65 倍。
+
+| 差异点 | 错的 | 对的 |
+|---|---|---|
+| 阈值 | `TOL = 2` | `TOL = 8`（`--tol` 默认值） |
+| 跳过集合 | states json 的 39 个 text 节点 | `render_state` 实际记录的 **11** 个（alpha≤0 的不绘制） |
+| 分母 | 外扩框 `w*h` | **未外扩**的原始框 |
+
+改完输出与 `gate_official_ref` 一字不差。
+
+### `compare()` 里有一行死代码
+
+```python
+diff = Image.new("RGB", a.size)   # 之后 diff 再没被写过，也没 save
+```
+
+差异图从没生成过。读代码时容易误判成「有生成只是没保存」。已删，注释指向
+`tool/diff_grid.py`。
+
+### 结果
+
+- `ERRORS.md` 69 → **70 条**
+- 新增 `tool/diff_grid.py`（台账 155 文件）
+- 删 `render_official_ref.py` 死代码后十态数字不变（reward 仍 46152/2032273）
+
+### 十态差异最大格：6/10 落在同一竖线
+
+`diff_grid.py` 跑全部十态，各态前 3 格：
+
+| state | 前 3 格 |
+|---|---|
+| entrance | (0,7)=1582 (11,6)=906 (0,0)=860 |
+| catalog | (14,8)=2434 (14,4)=2294 (14,6)=2293 |
+| wikiDialog/wikiError | (0,0)=1301 (15,0)=612 (15,3)=477 |
+| bookletCover/bookletPage | (14,8)=2994 (1,8)=2709 (14,4)=2294 |
+| star | (14,8)=2994 (1,8)=2709 (14,4)=2294 |
+| mail | (14,8)=2434 (14,4)=2294 (14,6)=2293 |
+| reward | (3,7)=3591 (1,7)=3154 (2,7)=2822 |
+| talk | (14,8)=2860 (1,8)=2694 (14,4)=2294 |
+
+`catalog`/`mail` 的 (14,4)(14,6)(14,8) 三格差异是 **2294/2293/2434**——几乎相同，
+说明是 x=1680~1800 的一条竖带。`wikiDialog` 与 `wikiError` 数字完全相同
+（17719/2019360），`bookletCover` 与 `bookletPage` 也完全相同——这两对 state 的
+画面是同一张。
+
+### worst=238 定到一点
+
+`catalog`/`star` 的最大差异都在 **(1704, 86)**：参考 (17,17,26)、项目 (255,255,255)。
+
+该点属于 `n-frame` 的九宫格右上角块，源图 `(181,2)` = **(255,255,255,60)**。
+`tint=mask` 填白后仍应是 alpha 60，两侧却给出 0 和 255——**两个都不对**。
+
+已排除：段切分、`saveLayer/srcIn/restore` 配对、`oneToOne` 分支、贴图一致性（253 个
+同名文件 md5 全同）、`box`/`abs` 一致性。也试过让 `_nine_patch` 单轴只重采样一个
+轴，十态数字几乎不动，已回退。
+
+### 结果
+
+- `ERRORS.md` 70 → **71 条**
+- 十态数字：entrance 0.33% / wiki* 0.88% / catalog 2.04% / booklet* 2.14% /
+  star 2.15% / mail 2.16% / reward·talk 2.27%
+
+### worst=238 追到底是 0.6 像素的取整差
+
+上轮把 `(1704, 86)` 写成「两侧都不对」，错了。这轮用单节点探针实测项目侧：
+
+```
+[FRAME] (1704,86) = (255,255,255,255)
+[FRAME] (1710,86) = (0,0,0,0)          ← 相邻列透明，不是整块涂白
+[FRAME] (1730,86) = (60,60,60,60)
+```
+
+源图 `tarotbookmainscreenframe-adc10bc3.png` 第 2 行：
+
+| x | 值 |
+|---|---|
+| 96, 98 | (78,78,78,**255**) |
+| 99, 100, 104 | (6~8,6~8,6~8,**0**) |
+
+x=98 与 x=99 之间是 alpha **255 → 0 的硬跳变**。九宫格右边条源区间 `[96,192]`：
+
+- **项目**：`rect.left=122.4`、`rect.right=1797.6`，右边条起点 `1701.6`；`1704-1701.6=2.4` → 源 `98.4` → 取 **x=98（alpha 255）**
+- **参考**：`round(122.4)=122`、`round(1675.2)=1675`，右边条起点 `1579`；`1582-1579=3` → 源 **x=99（alpha 0）**
+
+0.6 像素的取整差正好跨过一条硬边。**项目侧画 255 是对的**（源图那里确实 alpha 255，`tint=mask` 填白）。
+
+`d>=200` 的像素在 `catalog` 里 1234 个，但列上最多 17 个、行上最多 153 个，全是边缘单点。所以 `worst` 降级为诊断量，判定继续用 `diff/total`。
+
+### 结果
+
+- `ERRORS.md` 71 条（R-AMP-20 改写，结论从「两侧都错」纠正为「栅格化差异」）
+- 十态匹配：99.67 / 99.12×2 / 97.96 / 97.86×2 / 97.85 / 97.84 / 97.74 / 97.73
+- 临时探针 临时探针文件 已删
+
+### 素材缺口整理成一份可交付文档
+
+新增 `docs/素材缺口说明.md`：把 BLOCKED 里四条分散的素材阻塞合并成一个问题
+（同一批碎片 CAB），写明「需要什么文件 + 拿到后跑什么命令 + 判定标准」。
+
+### 顺手抓到一个跨 4 轮的口径 bug
+
+`diag_missing_textures.py` 自己扫 `build/official_extract/texture2d` 一个目录按精确名
+比对，而 `gen_texture_coverage.py` 扫两个目录并剥 `_WxH` 后缀。两份清单做差 **228 行**，
+且 `diag` 的抽样里出现 `10_Nikadory`、`20105`——这两个在 `mhy_textures` 里明明有。
+
+同口径重算：
+
+| | 旧（错） | 新（对） |
+|---|---|---|
+| 缺失数 | 60 抽样 | **286** |
+| 涉及 block | 8 | **36** |
+| 最大 block | `543065f5…` 17 | `26c347d5…` **42** |
+
+抽样 60 条按名字排序全是 `10xxxx` 故事图，**完全没覆盖最大的 block**。之前「8 个 block」
+的结论是采样偏差。
+
+修法：`missing` 改读 `app/data/texture_coverage.json` 的 `missingList`。
+
+### 数字订正
+
+`docs/BLOCKED.md` 三处过期值：
+
+| 位置 | 旧 | 新 |
+|---|---|---|
+| Texture2D 缺 | 287 / 58.9% | **286 / 59.0%** |
+| sprite 无法校验 | 55 | **54** |
+| sprite 验证覆盖 | 180/235 = 76.6% | **181/235 = 77.0%** |
+
+### 当前缺口全表
+
+| 资产 | 分母 | 已拿到 | 比例 | 缺口 |
+|---|---|---|---|---|
+| Texture2D | 698 | 412 | 59.0% | 286（36 block） |
+| Sprite | 787 | 253 | 32.1% | 534 |
+| Material 定义 | 281 | 34 | 12.1% | 247 |
+| Material 绑定 | 1221 | 0 | 0.0% | 1221 |
+| Clip 清单 | 371 | 361 | 97.3% | 10 |
+| Clip 曲线比对 | 83 | 39 | 47.0% | 44 |
+
+### 36 个 block 逐块验证：34 碎片 + 2 可导
+
+给 `diag_missing_textures.py` 加 `byblock` 采样（每个 block 取 1 条）。之前按名字取前 60 条会全落在 `10xxxx` 故事图，最大 block `26c347d5…`（42 个）进不了样本。
+
+结果：
+
+```
+{"全部CAB里都没有此pathId": 34, "其实可导出": 2}
+```
+
+2 个可导的是字体 Atlas：`RPG_CN_SDF_TarotBook Atlas`、`RPG_CHT_SDF_TarotBook Atlas`，各 512×512。
+
+### 主力导出器漏导，补回 2 个
+
+`export_mhy_texture.py` 走自研 `parse_cab`，这 2 个 CAB 读不出；`diag` 走 UnityPy 读得出。**主力导出器没有回退，读不出就静默少一个**。
+
+新增 `tool/export_unitypy_fallback.py`：读 `texture_coverage.json` 的 `missingList`，逐个用 UnityPy 试导，已存在跳过。
+
+| | 补导前 | 补导后 |
+|---|---|---|
+| 命中 | 412/698 = 59.0% | **414/698 = 59.3%** |
+| 缺失 | 286 | **284** |
+
+### 结果
+
+- `ERRORS.md` 72 → **73 条**
+- `docs/BLOCKED.md` 与 `docs/素材缺口说明.md` 同步 414 / 59.3% / 284，并写入 36 block 的验证表
+- 新增 `tool/export_unitypy_fallback.py`
+
+### 根因推翻了：不是 4KB 碎片，是 CAB 元数据损坏
+
+BLOCKED 与素材缺口说明都写着「`data_offset` 固定 4096、`metadataSize` 129~389、零填充到
+4KB 边界」。这轮直接逐 CAB 实测 `acf370cc8794bbb3e302b71ca5a5931c`：
+
+```
+CAB 数 85
+load 成功 65  失败 20  唯一 pathId 131
+类型分布 {'Texture2D': 65, 'AssetBundle': 65, 'Sprite': 65}
+```
+
+失败原因 `read_str out of bounds` 16 / `read_length out of bounds` 2 / `read_x` 1 /
+`Negative length` 1。
+
+两条排除：
+
+- **不是截断**：成功 CAB 5268~9340 字节，失败 5248~9320，区间完全重叠
+- **不是 stream 清零**：36 个 block 的 `.resS` 抽样 2367 个，只有 4 个前 4KB 全零
+
+另测两个 block：`da92c02d` 22 个 CAB 只 5 个能加载（**77.3% 失败**），`579a595c`
+87 个里 28 个失败（32.2%）。
+
+数量对得上：`acf370cc` 的 85 个 CAB 对应 sqlite 里该 block 的 85 Texture2D + 85 Sprite。
+
+### 旧观测为什么过期
+
+那条 `data_offset=4096` 在更早一次 `.resS` 还没导出时是真的。后来 `.resS` 补齐了，
+CAB 体量回到 5~9KB，结论就失效了。文档已改写并标注适用状态。
+
+**教训**：BLOCKED 的「已排除的假设」也要有保质期，字节级观测必须带「在什么状态下测的」。
+
+### 全量兜底导出：29 张，但全是字体图集
+
+`export_unitypy_fallback.py` 跑满 284 条：**导出 29、pathId 找不到 254、读不出 1**。
+
+导出 29 个的名字全是 `RPG_{CN,CHT,DE,EN,JP,KR}_SDF_TarotBook_* Atlas`——**字体 SDF 图集**，
+项目走 `RPG_CN.ttf` 渲染文字，这些像素在复刻里一个都用不上。
+
+### 指标虚高被发现并修掉
+
+混算后 `443/698 = 63.5%`，看着比原来的 59.0% 好。拆开后：
+
+| 类别 | 有 | 缺 | 计 |
+|---|---|---|---|
+| UI 贴图 | 412 | 243 | 655 |
+| 字体图集 | 31 | 12 | 43 |
+
+`412 + 31 + 243 + 12 = 698` ✓
+
+UI 贴图真实覆盖率 **412/655 = 62.9%**，数字回落但口径变准。`gate_coverage` 加恒等式校验，
+少一类就 FAIL。
+
+### 结果
+
+- `ERRORS.md` 74 → **76 条**
+- `gate_coverage` 通过；`app/data/texture_coverage.json` 新增 `fontAtlasList` / `counts.fontAtlas` / `counts.fontAtlasMissing`
+
+### 243 个缺口锁死到坏 CAB：全量 34 个 block 实测
+
+新增 `tool/block_load_stats.py`，逐 block 统计加载成功率与「缺失 pathId 在可读 CAB 里命中数」：
+
+```
+blocks=34  缺=243  CAB=2657  成功=1997  失败=660
+可读CAB里找到=0
+```
+
+三条独立证据指向同一结论：
+
+1. **243 个 pathId 在 1997 个能读的 CAB 里命中 0 个**
+2. **CAB 数从未少于 Texture2D 数**（2657 vs 2265，逐 block 差 0），不是「CAB 缺失」
+3. **失败率低的 block 也拿不到**：`9497e32c` 只坏 3.2%（125 里 4 个）、`20daebcf` 5.6%、
+   `b5983888` 6.9%，三个 block 的缺失项同样命中 0 —— 排除「坏 CAB 恰好不含目标」
+
+失败率中位 **23.0%**，7 个 block 超 50%，`a3886639` 17 个 CAB **全坏（100%）**。
+
+### 结果
+
+- `ERRORS.md` 76 → **77 条**
+- 新增 `tool/block_load_stats.py`、`build/block_load_stats.json`
+- `docs/素材缺口说明.md` 根因段替换为 34 block 实测表
+
+### 十态网格差异首次全量
+
+`tool/diff_grid.py` 跑满十态，写入 `docs/十态网格差异报告.md`：
+
+| 状态 | 差异 px | 占比 |
+|---|---|---|
+| entrance | 6697 | 0.33% |
+| wikiDialog / wikiError | 17719 | 0.88% |
+| catalog | 38179 | 2.04% |
+| bookletCover / bookletPage | 44267 | 2.14% |
+| star | 44373 | 2.15% |
+| mail | 44101 | 2.16% |
+| reward | 46152 | 2.27% |
+| talk | 46197 | 2.27% |
+
+两条结构性线索：**x=14 竖带**（(14,2)~(14,8) 整条在 6 个状态里每格 ≥10%）、
+**x=1 竖带**（(1,4)/(1,7)/(1,8) 同样 6 态）。都贴着画面边缘，符合「边缘装饰层整体
+偏移或缺失」而非单点。
+
+`reward` 的 (1,7)(2,7)(3,7) 三格合计约 15000 px，占该态总差异三分之一。
+
+### 三个假设全被实测推翻
+
+1. **`order 142~145` 的 1.5px 切片取整** —— 停用后 diff 从 46152 **升到** 46171，
+   它们不是差异源
+2. **`int(round())` 改 floor** —— diff **暴涨到 156668**（97.73% → 92.29%），已回滚
+3. **`order 206` 噪声层缺失** —— 父节点 `n-0202` 的 `mask=sprite` 矩形只到 y 692，
+   整块被裁掉，Python 侧同样不画；`_apply_tint` 隔离验证输出 (198,204,255,254) 正确
+
+结论：这三格差异不在「某个节点画错」，在**两层叠加后的合成结果**。单节点隔离时差异不显形，必须按 order 逐层累积对比才能定位——后续正是靠「涂纯红验证」这一步把它逼出来的。
+
+### 真根因：`RectMask2D` 被当成「只定义裁剪区」整个吞掉
+
+`tool/render_official_ref.py` 原来写 `if node.get("mask"): img = None`。但 `mask` 有
+`rect` 与 `sprite` 两种：**RectMask2D 是组件**，挂在有 Image 的 GameObject 上时图像照常
+渲染，只额外裁剪子节点；只有 `Image + Mask`（`sprite`）才是「图只用来定义裁剪区」。
+
+`reward` 的 `order 142`（`mask="rect"`、`color=#161d34`、`alpha=0.8`、`abs [130,877,348×43]`）
+正是 y 877~920 那条底带，从未绘制。
+
+**验证**：涂成纯红 → 参考图**零个红像素**、`drawn=45` 不动；`mask` 改 `None` → 红色出现
+**13330 个**、`drawn` 变 46。
+
+修复（只跳 `sprite`）后：
+
+| 状态 | 修复前 | 修复后 | 变化 |
+|---|---|---|---|
+| `entrance` | 6697 | **5252** | -21.6% |
+| `reward` | 46152 | **38872** | -15.8%（97.73% → 98.09%） |
+| `catalog` | 38179 | 37901 | -0.7% |
+| 其余六态 | — | 不变 | — |
+
+`drawn` 45 → 46，`meanAbs` 1.4 → 0.97。
+
+### 结果
+
+- `ERRORS.md` 76 → **77 条**
+- `docs/十态网格差异报告.md` 更新为修复后数字，并记录三个已推翻假设与真根因
+
+### 第二个根因：九宫格浮点边界
+
+五态 `worst` 齐卡 **238**，最大差像素落在**完全相同的四点**：(1704,86) 与
+(215/216/217, 1034)，值都是「参考底色 (17,17,26) / 项目纯白 (255,255,255)」。
+
+两点都在 `order 376`（`tarotbookmainscreenframe`、`mode=sliced`、
+`slice [96,24,96,24]`、`abs [122.4, 83.6, 1675.2, 952.8]`）的角区。涂绿验证确认确实被
+绘制，问题在采样位置。
+
+`83.6 + 952.8 = 1036.4`：Python 整数布局，`y=1034` 落源图第 105 行（alpha 255）；Dart
+保留小数，偏移 21.6 落第 106 行（alpha 0）。第 105/106 行正好是 alpha 边界。
+
+修 `_paintSliced` 入口对齐 rect 到整像素：
+
+```dart
+rect = Rect.fromLTRB(
+  rect.left.roundToDouble(), rect.top.roundToDouble(),
+  rect.right.roundToDouble(), rect.bottom.roundToDouble(),
+);
+```
+
+| 状态 | 前 | 后 | `worst` |
+|---|---|---|---|
+| `catalog` | 37901 | **36046** | 238 → 234 |
+| `bookletCover` | 44267 | **42307** | 238 → 192 |
+| `star` | 44373 | **42413** | 238 → 192 |
+| `mail` | 44101 | **42164** | 238 → 192 |
+| `talk` | 46197 | **44238** | 238 → 146 |
+| `reward` | 38872 | **38541** | 185 → 185 |
+| `entrance` | 5252 | 5252 | 236 → 236 |
+| `wikiDialog` | 17719 | 17732 | +13 |
+
+合计 326541 → 292693（**-10.4%**）。
+
+### 结果
+
+- `ERRORS.md` 77 → **78 条**
+- `docs/十态网格差异报告.md` 更新为两轮修复后的数字，新增第二个根因段
+
+### 第三个根因：`aspect="keep"` 被当成 stretch
+
+`entrance` 的差异集中在 `x=66~76` 竖带。逐像素看 `(74,70)`：参考 (50,46,45)、项目
+(17,17,26) 底色——项目侧「少画」了一块。该处只有 `order 295`（`TarotBookIcon`、源图
+85×101、`abs [35,51,44×44]`、`aspect="keep"`），涂红验证确认 Python 侧确实画了。
+
+量跨度：`y=70` 参考宽 41、项目宽 35。Dart 等比缩放得 37，Python 拉伸得 44。
+
+根因是 `tool/render_official_ref.py` 的 `_fit_aspect` 注释写着「项目导出数据里没有该
+标记」，按 stretch 处理——**但 `img.aspect` 的值就是 `"keep"`，标记一直在**。注释过期
+后没人复核，函数沿着错误前提走了十几行。
+
+改成 `min(tw/sw, th/sh)` 等比居中：
+
+| 状态 | 前 | 后 | `worst` |
+|---|---|---|---|
+| `entrance` | 5252 | **4993** | 236 → 162 |
+| `wikiDialog`/`wikiError` | 17732 | **17493** | 190 → 140 |
+| `catalog` | 36046 | **35795** | 234 → 146 |
+| `bookletCover`/`bookletPage` | 42307 | **42066** | 192 → 146 |
+| `star` | 42413 | **42172** | 192 → 146 |
+| `mail` | 42164 | **41923** | 192 → 146 |
+| `reward` | 38541 | **38235** | 185 → 148 |
+| `talk` | 44238 | 44238 | 146 → 146 |
+
+合计 292693 → **289474**（-1.1%），十态无一变差。
+
+### 结果
+
+- `ERRORS.md` 78 → **79 条**
+- `docs/十态网格差异报告.md` 更新为三轮修复后的数字，新增第三个根因段
+
+### 一次失败的推广：`simple` 不该取整
+
+`talk` 的差异有一整列 `x=122`（952 px）——参考 255、项目 138。根因是 `abs.l = 122.4`：
+Python 取整成 122 后全覆，Dart 的 `canvas.translate` 仍是 122.4，Flutter 在亚像素
+边界抗锯齿只覆约 50%。
+
+把取整提到 `_paintImage` 入口后，七个态确实降了 4%（`talk` 44238→42423、
+`mail` 41923→40252、`star` 42172→40570、`bookletCover` 42066→40464、
+`catalog` 35795→35251、`entrance` 4993→4882），**但 `reward` 从 38235 涨到 46606
+（+21.9%）**。
+
+`reward` 的 `y=188` 与 `y=1017` 是整行 1920 px 差异。`y=188` 附近唯一节点是
+`order 21`（`8007` 立绘、`mode=simple`、`abs [−46.9, 178.13, 955.7²]`），源图第
+9/10 行由暗突变为亮，`t=178.13` 取整后采样点从 9.87 滑到 10，整行跨过剧变边界。
+
+收窄到 `mode == 'sliced'` 后：`reward` 38235 → **37623**，其余七态各 -1 px。
+
+结论：**「对齐整像素」只对「本来就是整像素语义」的量成立**。九宫格边距是整像素，
+整图拉伸的源采样不是。
+
+### 结果
+
+- `ERRORS.md` 79 → **80 条**
+- `docs/十态网格差异报告.md` 更新，新增「一次失败的推广」段
+- 十态区间 37623~44237，`talk` 最大
+
+### 决定性修复：九宫格 `paste` 把 alpha 平方了
+
+`talk` 的 `x=128~138` 有 11 px 宽的稳定差 57——参考 87、项目 145。把 `order 237`
+（`tarotbookmainscreenframe`、`tint=mask`、`sliced`）涂纯红反解 alpha 得 0.294，
+而源图对应位置 alpha 是 137/255 = 0.537。
+
+直接调 `_nine_patch` 验证，返回图 alpha 是 75；手动复现 `crop`+`resize` 得到 138——
+resize 是对的，问题在 paste：
+
+```python
+out.paste(piece, (dx0, dy0), piece)   # 错
+```
+
+`paste(im, box, mask)` 会用 mask 的 alpha 做 `out = piece*a + out*(1-a)`。`out` 初始
+全透明，结果 alpha 变成 `a²`。边框 alpha 本来就在 0.5 附近，平方后掉到 0.25。
+
+九块互不重叠，直接覆盖即可。
+
+| 状态 | 前 | 后 | 降幅 |
+|---|---|---|---|
+| `catalog` | 35794 | **7272** | -79.7% |
+| `bookletCover`/`bookletPage` | 42065 | **10313** | -75.5% |
+| `star` | 42171 | **10317** | -75.5% |
+| `talk` | 44237 | **11128** | -74.8% |
+| `mail` | 41922 | **11952** | -71.5% |
+| `reward` | 37623 | **35944** | -4.5% |
+| `entrance` | 4993 | **4967** | -0.5% |
+| `wikiDialog`/`wikiError` | 17493 | **17484** | -0.05% |
+
+合计 289474 → **133697**（-53.8%）。
+
+### 结果
+
+- `ERRORS.md` 80 → **81 条**
+- `docs/十态网格差异报告.md` 更新全部数字，新增决定性修复段
+- 十态区间 4967~35944
+
+### 两次「优化采样核」都失败并回滚
+
+`reward` 的 35944 里，`y=188` 与 `y=1017` 各是整行 1920 px 差异，`y=801` 也有 1129 px。
+横线来自 `simple` 分支大图（`order 21` 的 `8007` 立绘 955→955.7）。Dart 用
+`FilterQuality.medium`，Python 用 `PIL BILINEAR`，于是改成 `low`。
+
+**全态变差**：`reward` 35944→64115（+78%）、`catalog` +579、`entrance` +420。说明
+`medium` 的 mipmap 反而更贴 PIL。
+
+第二个方向是 `sliced` 窄源段。`order 290`（`tarotbookquestrewardtaboutline`、
+`slice [58,0,1,0]`、源 60×72、`abs` 292.5×48）右段取源 `x=58`，那列 alpha 几乎全 0，
+是纯透明收边。`low` 在 1px→234px 下卷进相邻列，画出 `x=1200~1230` 那条 35 px 宽色带
+（项目 (46,67,98)、参考 (13,19,38)）。加 `tinySrc` 判据改用 `none`。
+
+**`reward` 35944→37196（+1252）**，其余七态不动。净亏，回滚。
+
+两次改动均完整回滚，`lib/render/painter.dart` 恢复原状。
+
+### 结果
+
+- `ERRORS.md` 81 → **82 条**
+- 十态数字保持第 68 轮水平：合计 133697
+- 台账 `verify` 仍 `files=157 problems=0`
+
+### `clipRect` 的抗锯齿：四边整圈 6000 px
+
+`wikiDialog` 与 `wikiError` 的差异分布逐像素相同，全部压在四边。`x=0,1` 项目
+(99,102,122)、参考 (77,80,101)，而 `x=2` 两边都是 (76,80,101)——只有最外 2 px 偏亮。
+
+`order 4/5/6` 三张铺满全屏的小图两侧都按面积判据跳过，不是原因。`order 18/19` 的
+`ui-glow` 确实超界，但涂红验证显示 Python 侧四边完全均匀。
+
+根因是 `canvas.clipRect` 默认 `doAntiAlias: true`。改画布边界与祖先遮罩为硬边后：
+
+| 状态 | 前 | 后 | 降幅 |
+|---|---|---|---|
+| `talk` | 11128 | **7853** | -29.5% |
+| `bookletCover`/`bookletPage` | 10313 | **7733** | -25.0% |
+| `star` | 10317 | **7737** | -25.0% |
+| `mail` | 11952 | **9488** | -20.6% |
+| `catalog` | 7272 | **6356** | -12.6% |
+| `reward` | 35944 | **33394** | -7.1% |
+| `wikiDialog`/`wikiError` | 17484 | 17472 | -0.1% |
+
+合计 133697 → **120205**（-10.1%）。
+
+`gradualmini` 的面积判据试过一版，数字一像素没动，那条分支对 `wikiDialog` 是死路径，
+已回滚。
+
+### 结果
+
+- `ERRORS.md` 82 → **83 条**
+- 十态区间 4967~33394
+
+### `_paintMaskSprite` 的调试白框：整屏四边多一圈
+
+累积渲染定位（每条记录画 `order 0..N` 的累积图）：`N=20` 时 `x=0` 与 `x=2`
+一致且贴近参考，`N=40` 时 `x=0` 突变到 (99,102,122)、`x=2` 不变。责任在
+`order 36`（`n-scanline n-mask`、`[0,0,1920×1080]`、`mask="rect-round"`、
+`maskSprite="RoundCornerFrame"`、`maskRadius=0`）。
+
+`maskSprite` 存的是逻辑名，`imageCache` 的键是文件名，查不到；`_paintMaskSprite`
+的 else 分支（标注「调试用」）便画 `0x44FFFFFF` 描边，`rect.deflate(1)` +
+`strokeWidth=1` 让这条描边横跨 2 px、覆盖 50%，正对上 `+23/+22/+21` 的偏亮。
+
+删掉 else 分支后：
+
+| 状态 | 前 | 后 | 降幅 |
+|---|---|---|---|
+| `wikiDialog`/`wikiError` | 17472 | **5541** | -68.3% |
+| `reward` | 33394 | **27551** | -17.5% |
+| `talk` | 7853 | 7844 | -0.1% |
+
+十态合计 120205 → **90491**（-24.7%），较第 68 轮 133697 降 32.3%。
+
+### 结果
+
+- `ERRORS.md` 83 → **84 条**
+- 十态区间 4967~27551
+
+### 宽扁条带按整数 y 对齐
+
+删掉调试白框后，`wikiDialog`/`wikiError` 剩余 6315 的 56% 在两条横线：
+`y=436` 整行 1920、`y=474` 1608。责任节点 `order 136/139`
+（`[0,436.4,2120×38]`），436.4 与 474.4 正对两条线。
+
+`translate` 保留 436.4 让贴图上下边界各留半覆盖；参考侧 `paste` 用整数。
+对 `abs.w>=1000 && abs.h<=60` 的条带取整 y 后：
+
+| 状态 | 前 | 后 | 降幅 |
+|---|---|---|---|
+| `wikiDialog`/`wikiError` | 5541 | **1611** | -70.9% |
+| `mail` | 9488 | **8627** | -9.1% |
+| `catalog` | 6356 | **6304** | -0.8% |
+
+判据收窄避免重蹈第 67 轮全量取整让 `reward` 涨 21.9% 的覆辙。
+
+十态合计 90491 → **81718**（-9.7%），较第 68 轮降 38.9%。
+
+### 结果
+
+- `ERRORS.md` 84 → **85 条**
+- 十态区间 1611~27551
+
+### `abs.w>=3000` 的 y 对齐空转
+
+`reward` 的 `y=801`（1129 px）对应 `order 10`（`ui-noise`、
+`[-1171.5,-98.5,4137×900]`）底边 801.5。把 y 对齐判据扩到 `abs.w>=3000` 后
+`reward` 27551→27552（+1）、worst 116→141，其余四态不动。空转且更坏。
+
+原因是 `abs.t=-98.5` 为负数：Dart `roundToDouble()` 取 -99，Python `round()`
+取 -98，方向相反。已完整回滚，只保留「宽 >= 1000 且高 <= 60」判据。
+
+### 结果
+
+- `ERRORS.md` 85 → **86 条**
+- 十态合计仍为 81718
+
+### `ui-noise` 消融实验：排除差异主体假设
+
+`reward` 的 top 块全部被 `ui-noise-10-withmask` 两层覆盖（`order 10/206`）。
+禁用这两层后 `reward` 27551→27690（+139），worst 116→125：噪声层不是差异
+主体，反而略微降低差异。已恢复原状态并重跑 probe，`reward` 回到 27551。
+
+教训：覆盖率不等于贡献率，判断节点归属必须做消融实验。
+
+### 结果
+
+- `ERRORS.md` 86 → **87 条**
+- 十态合计仍为 81718
+
+### 累积渲染在 `reward` 上失效
+
+复用第 71 轮的 `nodes.take(N)` 累积渲染定位 `reward` 的 top 块，失败：
+块内差异 N=280→336 反而从 5663 升到 8252，而这段新增的带图节点全在
+x=35/x=1856，不在块内。原因是 `reward` 有深层父子结构，`take(cut)` 截掉父节点
+会让子节点变换丢失，中间画面不是真实状态。
+
+另外第一次把块坐标 `(y0,x0)` 读成 `(x0,y0)`，得到假结论，修正后才看到真实曲线。
+
+已删除临时文件，不采用该曲线的任何结论。定位手法有适用边界：累积截断只适合
+浅层级；多层级 UI 要用消融或定点改色。
+
+### 结果
+
+- `ERRORS.md` 87 → **88 条**
+- 十态合计仍为 81718
+
+### 消融定位主体 + `low` 采样实验失败
+
+分组消融：`order 0~39` 禁用后 diff 27551→13233，`order 280~319` →22901。
+逐节点消融：`order 21` 的 `8007-ef752554.png` 单节点贡献 **-11799**，
+是 `reward` 最大项；`order 284`（`comcircle36r`）贡献 -2660，
+`order 289/290`（tab outline）各约 -930。
+
+对 `8007` 改用 `FilterQuality.low` 假设 mipmap 抹掉了高频细节，结果
+`reward` 27551→**53828（+95%）**，已回滚。连同第 69 轮全局 low 的失败，
+两次证据确认 `medium` 正确。主体差异更可能来自亚像素位置与整数 `paste`
+的错位，而不是滤波核。
+
+### 结果
+
+- `ERRORS.md` 88 → **89 条**
+- 十态合计仍为 81718
+
+### `order 21` 立绘的坐标差异（精确值，待实验）
+
+参考侧 `tool/render_official_ref.py` 的坐标换算（L254-256）：
+
+```python
+w, h = int(round(box.get("w", 0))), int(round(box.get("h", 0)))
+x, y = int(round(box.get("l", 0))), int(round(box.get("t", 0)))
+```
+
+`order 21`（`8007-ef752554.png`）的 `abs=[-46.8665, 178.1333,
+955.7333×955.7334]`，故参考侧为：
+
+- `x=-47`、`y=178`、`w=h=956`
+- `resize((956,956), BILINEAR)`，`paste` 到 `(-47,178)`
+
+Dart 侧 `Rect.fromLTWH(0,0,955.7333,955.7334)`，`translate`
+`(abs.l+abs.w/2, abs.t+abs.h/2) = (431.00015, 656.0)`，实际边界
+`-46.8665~908.8668` × `178.1333~1133.8667`。
+
+两边界各差 0.13~0.27 px：左边 -46.8665 vs -47、右 908.8668 vs 909、
+尺寸 955.7333 vs 956。位置中心几乎相同（431.00015 vs 431），因此
+**对齐尺寸比对齐位置更可行**：把 rect 改成 956×956 而保持 translate
+中心，左边界变 -46.99985、右边界 909.00015，与参考的两边界差
+都在 0.0002 px 内。
+
+下一步实验：只对 `abs.w>=900 && abs.h>=900 && abs.w==abs.h` 的正方形大图
+把 `Rect.fromLTWH(0,0,abs.w,abs.h)` 的宽高 `roundToDouble()`，translate
+不动。这避开第 67 轮「全量取整含位置」让 reward 涨 21.9% 的坑，也避开
+第 73 轮负数 `roundToDouble`（away-from-zero）与 Python `round`
+（banker's）方向相反的坑。
+
+### 结果
+
+- 本轮只做定位，未改代码
+- 十态合计仍为 81718
+
+### `order 21` 尺寸取整实验失败
+
+按上一轮的精确坐标分析，对正方形大图把 `Rect.fromLTWH` 宽高
+`roundToDouble()`（translate 中心不动），`reward` 27551→**36540（+33%）**，
+其余四态不动。已回滚并重跑 probe。
+
+说明边界数值更接近整数不等于采样更接近：改 rect 小数会改变每个目标像素
+的采样相位，对带 1px 级高频突变的立绘影响远大于 0.13px 边界误差。
+
+这是这张图连续第三次取整/采样实验失败（第 67 轮全量取整、第 76 轮 low、
+本轮尺寸取整），已记入 ERROR。`order 21` 视为「亚像素 rect 已是局部最优」。
+
+### 结果
+
+- `ERRORS.md` 89 → **90 条**
+- 十态合计仍为 81718
+
+### sliced 九宫格空块排除
+
+次大项 `order 284`（`comcircle36r`，消融贡献 -2660）与
+`order 289/290`（tab outline，各约 -930）都是 `mode=sliced`。
+
+`order 284` 的 `slice=[39,39,39,39]`、源图 78×78：左右切片 39+39 恰好等于
+源宽，`sx=[0,39,39,78]`，中间块源宽为 0。参考 `_nine_patch` 用
+`if sx1 <= sx0 ... continue` 跳过；Dart `_paintSliced` 同样用
+`if (src.width <= 0 ...) continue` 跳过，两侧一致。`abs=[645,90,593×52]`
+全为整数，Dart 入口的 `rect.roundToDouble()` 不产生变化。因此 -2660
+不来自九宫格空块或边界取整。
+
+`order 289/290` 的 `w=292.5`：Dart `roundToDouble(292.5)=292`（away-from-zero
+在正数半整数上给偶数 292），Python `round(292.5)=292`（银行家舍入也给 292），
+两侧一致；`l=941.5` 同理都给 942。
+
+后续方向：`tint=mask`（#375172 / #7896bd）在参考侧 `_apply_tint` 与 Dart
+`BlendMode.srcIn` 的实现差异，才是这几个节点更可能的差异来源。
+
+### 结果
+
+- 本轮只做排除性分析，未改代码
+- 十态合计仍为 81718
+
+### `tint=mask` 实现对比：语义等价，排除
+
+参考 `_apply_tint`（L118-134）：
+
+```python
+rgb = Image.new("RGB", layer.size, (r, g, b))   # tint=="mask"
+alpha = alpha.point(lambda v: int(v * color_alpha))
+out = rgb.convert("RGBA"); out.putalpha(alpha)
+```
+
+输出是**纯色 RGB + 源 alpha×colorAlpha**。Dart 侧 `saveLayer(rect)` 内先画
+贴图，再用 `drawRect(... blendMode: BlendMode.srcIn, color: img.color)`：
+`srcIn` 取 src 颜色、alpha 为 src.a×dst.a，dst 是贴图，结果同样是
+纯色 RGB + 贴图 alpha。九宫格各块互不重叠，统一着色与逐块着色等价。
+
+唯一差别：Python `int(v*color_alpha)` 向下取整，Dart 走浮点量化，最多 1/255，
+量级远小于 `order 284` 的 -2660。`tint=mask` 实现可排除。
+
+`order 284` 的 `abs=[645,90,593×52]`、slice 中间空 → 左右两块 39×52 各一块，
+共 4056 px 量级，与 -2660 同一量级；差异应在两个边角块内部而不是 tint 或
+九宫格结构。下一步应直接对比这两个 39×52 区域的像素。
+
+### 结果
+
+- 本轮只做排除性分析，未改代码
+- 十态合计仍为 81718
+
+### 五态共有的整行差异定位到 `order 29`
+
+行列投影发现五态共有 `y=881`、`y=973` 整行差异。`mail` 上逐节点消融：
+`order 28/30/31` 零贡献，`order 29` 单独贡献 1180/1398（84%）。
+`order 29` 是 4×4 whitebg + `color=#000000` + `colorAlpha=0.2` + `alpha=0.2`
+的黑色遮罩层，两侧理论 alpha 都是 0.04，实测暗化差约 0.077，分支待查。
+
+### 结果
+
+- `ERRORS.md` 93 → **94 条**
+- 十态合计仍为 81718
+
+### `order 29` 的 `srcIn` 二次相乘疑点
+
+参考侧不跳过 `order 29`（85748 < 1036800），画 0.04 黑。Dart 的 `tint`
+经 `_parseColor(img.color, alpha)` 已带 alpha 0.04，`srcIn` 再乘 dst alpha
+0.04 → 0.0016，理论上弱 25 倍。但实测项目反而更暗 12，方向矛盾未解。
+已记录为结构疑点，未改代码。
+
+### 结果
+
+- `ERRORS.md` 94 → **95 条**
+- 十态合计仍为 81718
+
+### `saveLayer` 假设排除 + 参考图污染教训
+
+把 4×4 whitebg + `tint=mask` 直接画成纯色矩形（绕开 `saveLayer` + `srcIn`），
+`catalog` 6304→14560、`entrance` 4967→14311、`reward` 27551→35390，
+`mail` 的 `y=973` 从 1398 变 1403（不变）。说明 `saveLayer` 不是 y=973 的
+原因，且 whitebg 在多数位置不是纯色矩形语义。已回滚。
+
+回滚后读数虚高到 119009，排查发现 `build/official_ref` 仍是被 LANCZOS
+实验污染的版本；重新生成十态参考图后回到 81718。已记入 ERROR。
+
+### 结果
+
+- `ERRORS.md` 95 → **96 条**
+- 十态合计回到 **81718**
+
+### 打桩实验因编译失败作废
+
+在 `_paintImage` 里引用 `abs.l` 打桩，但该函数签名是 `(Canvas, Rect, Node)`，
+没有 `abs`——编译失败。由于用了 `>/dev/null 2>&1`，错误被吞，
+`build/render_probe` 未重新生成，读到旧 PNG，误判为「打桩未命中」。
+
+已回滚。纪律：测试命令不能静默；改动后先 `dart analyze`；读数前确认产物
+时间戳新于源码。
+
+### 口径澄清
+
+同一对 PNG，`--compare` 报 `mail diff=8627`，numpy 直接统计得 11943。
+原因是 `compare()` 把 `stats["textBoxes"]` 作为 skip 区域排除。十态合计
+81718（跳文本框）与 119009（不跳）都对。此前消融数字均为 numpy 口径，
+内部自洽。
+
+### 结果
+
+- `ERRORS.md` 97 → **98 条**
+- 十态合计（`--compare` 口径）**81718**
+
+
+### `order 29` 差异缩到三行边界位移
+
+打桩确认 `order 29` 覆盖 `y≥971` 且为最上层。逐行统计发现差异只在
+`y=971/972/973`：971 项目亮 +15、972 亮 +10、973 暗 -12，`y=974~1021`
+全为 2。平均差方向翻转 → 边界位移而非强度差。此前追 alpha 强度
+（tint=1.0、纯色矩形、srcIn 二次相乘）方向全错。
+
+下一步查 `order 29`（`t=971.4,h=52`）与 `order 31`（`t=969.4,h=4`，
+decoline 亮色）两条带的实际上边界。
+
+### 结果
+
+- `ERRORS.md` 98 → **99 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### 行范围相同，差异在带内 alpha 分布
+
+打桩确认 Dart 的 `order 31`（decoline）覆盖 969~972；Python 复查同为
+969..972。`order 28/29/30` 两侧也都是 971..1022。行范围完全一致。
+
+但数值显示「暗带」终点不同：参考暗带止于 972（973 已回到 192），项目延伸
+到 973。且参考 973 `(192,200,207)` 与项目 974 完全相同 → 项目整体多暗一行。
+差异在带内 alpha 分布，不在边界行号。
+
+### 结果
+
+- `ERRORS.md` 99 → **100 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### 两侧同时消融：`order 31` 排除、`order 29` 强度一致
+
+禁用 `order 31` 两侧几乎不动，彻底排除。禁用 `order 29` 两侧同步提升约 8，
+说明强度一致；但 973 差值从 -12 放大到 -16，说明还有第三层在项目侧单独
+暗化 973。已恢复。
+
+### 结果
+
+- `ERRORS.md` 100 → **101 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### `mail` 候选从 99 缩到 2
+
+`mail` active=99，但 Python `drawn=12`；差值全因 `alpha=0`、无 img、
+`placeholderTint` 跳过。`y=973` 覆盖区内的可见节点只剩：
+`order 7`（全屏 `tarotbookrealmainbg2`）、`order 8`（全屏 `ui-noise-57`
+alpha 0.2196）；`order 24` 的 whitebg 面积超半屏被跳过。两者 `abs` 都含
+`-0.5481`、`1081.1097` 亚像素值。
+
+### 结果
+
+- `ERRORS.md` 101 → **102 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### 暗带形状差一行
+
+`order 8` 两侧消融差异不降反升，排除。完整剖面（x=589）显示 `y=970` 与
+`y=974` 差值均为 0，差异被夹在 971~973 三行。把亮度换算成暗化量后：
+参考暗带 2 行（971~972，973 已回弹），项目暗带 3 行（971~973）。
+`order 29`（52 行，覆盖到 1022）若为成因则 974 也该有差，排除。唯一候选是
+`order 31` 那 4 行带的尾部采样。
+
+### 结果
+
+- `ERRORS.md` 102 → **103 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### `decoline` 行权重差异定量
+
+`decoline2px-3x` 是 6×6，alpha 只有 y=2,3 两行为 255。拉伸到 `1649.2×4`
+（6→4 压缩）后三种取法的 4 行 alpha：理论 `[0,191,191,0]`、PIL 实测
+`[0,170,170,0]`、NEAREST `[0,255,255,0]`。PIL 衰减 21，Skia `medium`
+降采样走 mipmap 更接近 NEAREST。这解释 971/972 项目更亮。
+
+### 结果
+
+- `ERRORS.md` 103 → **104 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### `order 31` 底边 973.4 是唯一横跨 973 的细带
+
+按「覆盖 973 不覆盖 974」筛 active 节点，只有 `order 28/29/30`（底 1023.4）
+与 `order 31`（底 973.4）。参考侧 `order 31` 的 4 行 alpha 为
+`[0,170,170,0]`，paste 在 969 后只有 970/971 有贡献，972 为 0。但实测
+972 差值 +11，说明项目侧分布不同（mipmap 降采样把权重落到了 972）。
+
+### 结果
+
+- `ERRORS.md` 104 → **105 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### decoline 独立画布定量：972/973 与它无关
+
+最小 Dart 测试读 `decoline2px-3x` 6×6→4 行的 alpha：
+`none=[0,255,255,0]`、`low=[0,191,191,0]`、**`medium=[0,189,189,0]`**、
+`high=[0,193,193,0]`；PIL BILINEAR 为 `[0,170,170,0]`。
+
+`medium` 189 vs PIL 170 差 19，折算 alpha 0.058 约 +1，对应 971 的 +3。
+但**第 4 行所有 quality 都是 0**，paste 在 969 后 972 无贡献——972 的 +11
+与 973 的 -15 都与 decoline 无关。临时测试已删除。
+
+### 结果
+
+- `ERRORS.md` 105 → **106 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### 根源：源图 1px 暗线 + 非整数缩放
+
+`tarotbookrealmainbg2`（1920×1080）在源图 **y=972 有一行 1px 暗线**
+（`(174,180,188)` vs 上下行 `(209,217,226)`，暗 35），行均值同步降 22。
+`abs` 把它放大到 1081.1097（1.001 倍）并偏移 `t=-0.5481`，暗线不再对齐
+单一行：参考侧压在 972（162），项目侧跨 972~973（173/177）。
+
+实测剖面 `参考 187/162/192`、`项目 190/173/177` 与推断完全吻合，
+包括符号翻转。此前五轮查渲染管线（tint 强度、saveLayer、srcIn、
+strip 对齐、覆盖行号）全是外围。
+
+### 结果
+
+- `ERRORS.md` 106 → **107 条**
+- 十态合计（`--compare` 口径）**81718**
+
+### 全屏背景整数对齐：十态 81718 → 65610（-19.7%）
+
+六个状态共用 `tarotbookrealmainbg2`，`abs.t=-0.5481`、`h=1081.1097`。
+在 `_paintImage` 的 `Rect dst = rect;` 后加全屏特判（`w>1900 && h>1000`
+时取整），与参考侧 `round(t)`/`round(h)` 对齐。
+
+`bookletCover`/`bookletPage`/`star` 各 -1601，`mail` -1677，`talk` -1948，
+`catalog` -428，合计 81718 → **65610**，零退步。
+
+### 结果
+
+- `ERRORS.md` 107 → **108 条**
+- 十态合计（`--compare` 口径）**65610**
+
+### `reward` 主因：`8007` 2.116 倍缩小的核差异
+
+行投影热点 `y=801`（1136），但 `>50` 的行有 208 行、跨 56~1010，分布广泛。
+唯一大面积图像节点 `order 21 = 8007-ef752554.png` 源图 **2022×1972** 缩到
+`955.73×955.73`（**2.116 倍缩小**）。目标 `y=801` 对应源 `y≈1285`，行均值
+`175.1~178.0` 平滑、无 1px 剧变。差异是纯重采样核差异（PIL 2×2 vs
+Skia mipmap 宽核），均匀铺满。
+
+### `low` 对缩小反而更差
+
+对 `sw > rect.width * 1.5` 的节点改 `FilterQuality.low` 后，`reward` 从
+27551 涨到 **54180**（+97%），`match` 99.58%→97.33%。`low` 无 mipmap，
+2.1 倍缩小欠采样；`medium` 的 mipmap 近似 PIL 的 area-averaging。已回滚。
+
+### 结果
+
+- `ERRORS.md` 109 → **110 条**
+- 十态合计（`--compare` 口径）**65610**
+
+### 五态共享 5 个热点行
+
+背景取整后对五态行投影，热点行完全一致：`y=973`（各 1000~1100，合计约
+5400）、`y=972`、`y=881`、`y=83`、`y=1036`。`mail` numpy 口径 11943→10208，
+但 `y=973` 只从 1398 降到 1064。按 `h=1081`/源 1080 计算，源 `y=972` 的
+目标位置约 `971.9`，暗线仍跨 971/972 两行。
+
+### 结果
+
+- `ERRORS.md` 110 → **111 条**
+- 十态合计（`--compare` 口径）**65610**
+
+### 全屏背景加 `none`：52356（两轮累计 -35.9%）
+
+在全屏特判块里再加 `FilterQuality.none`（排除 `gradualmini`），
+`mail` 6950→5692。十态初测 `wikiDialog`/`wikiError` 各 +6，查明是
+`gradualmini` 被误伤，排除后恢复。
+
+最终总表：
+
+| 状态 | 原始 | 第44条后 | 本条后 |
+|---|---|---|---|
+| entrance | 4967 | 4967 | 4967 |
+| wikiDialog | 1611 | 1611 | 1611 |
+| wikiError | 1611 | 1611 | 1611 |
+| catalog | 6304 | 5876 | 5858 |
+| bookletCover | 7733 | 6132 | 4649 |
+| bookletPage | 7733 | 6132 | 4649 |
+| star | 7737 | 6136 | 4646 |
+| mail | 8627 | 6950 | 5692 |
+| reward | 27551 | 27551 | 27551 |
+| talk | 7844 | 5896 | 4711 |
+| **合计** | **81718** | **65610** | **52356** |
+
+### 结果
+
+- `ERRORS.md` 111 → **112 条**
+- 十态合计（`--compare` 口径）**52356**
+
+### `y=973` 归零，新热点 `y=83`/`y=1036`
+
+行投影复测：`y=973`（原各 1000~1100）与 `y=972`（原各 240~407）从热点榜
+完全消失，证实第 48 条判断。`y=881` 也消失。
+
+新热点仍是五态共享：`y=83`（167~222）、`y=1036`（171~211）、`y=93`、
+以及 `talk` 独有的 `y=74`（620）。覆盖它们的带图节点是 `o=7`（已修背景）、
+`o=8`（`ui-noise-57`，256×256 放大 7.5 倍，alpha 0.2196）、小图标、
+`sliced` 边框。
+
+### 结果
+
+- `ERRORS.md` 112 → **113 条**
+- 十态合计（`--compare` 口径）**52356**
+
+### `y=83`/`y=1036` 定位到 sliced 边框的上下边
+
+`o=8` 噪声层两侧消融后 `total` 8906→8899、两热点行数值不变，彻底排除。
+背景源图在这两处均平滑（rowmean 变化 <0.2），非素材剧变。
+
+`o=23`（`tarotbookmainscreenframe`，`sliced`）`abs=[122.4,83.6,1675.2×952.8]`
+覆盖 `83.6~1036.4`：**`y=83` 是顶边、`y=1036` 是底边**，各带 0.4/0.6
+亚像素余量。五态共享该边框，故两行共享。
+
+### 结果
+
+- `ERRORS.md` 113 → **114 条**
+- 十态合计（`--compare` 口径）**52356**
+
+### `_paintSliced` 取整改动零效果（局部坐标）
+
+把 `rb = round(rect.bottom)` 改成 `rt + round(rect.height)` 后四项数值
+一个没变。原因是 `_paintImage` 传入的是局部 `rect = [0,0,w,h]`，`rect.top`
+恒为 0，两种算法等价；原有四行取整也只影响切口分布，不改整体落点。
+已回滚。绝对位置由 `canvas.translate` 决定。
+
+### 结果
+
+- `ERRORS.md` 114 → **115 条**
+- 十态合计（`--compare` 口径）**52356**
+
+### sliced 按绝对坐标取整：37019（累计 -54.7%）
+
+把 `abs.l`/`abs.t` 传入 `_paintSliced`，取整改为
+`round(absTop + rect.top)` 再叠加 `round(h)`，与参考侧一致。
+
+十态：catalog -1319、bookletCover/Page 各 -1256、star -1272、
+mail -1146、talk -1989，连不含该边框的状态也有 -52~-393 的改善。
+合计 **52356 → 37019（-15337，-29.3%）**，零退步。
+
+三轮累计 **81718 → 37019（-54.7%）**。
+
+### 结果
+
+- `ERRORS.md` 115 → **116 条**
+- 十态合计（`--compare` 口径）**37019**
+
+### 九态热点塌成弥散，`reward` 成唯一尖峰
+
+第 52 条修复后复测：`talk` 的 `y=74` 620→44，`mail` 的 `y=1036`
+211→106，`bookletCover` 的 `y=83` 222→142。三个共享热点全塌，
+前 6 名变成多行 40~150 的弥散形态。
+
+`reward` 的 `y=801`（1136）是唯一尖峰，第二名仅 359，对应第 45 条
+定位的 `8007`（2.116 倍缩小）。
+
+### 结果
+
+- `ERRORS.md` 116 → **117 条**
+- 十态合计（`--compare` 口径）**37019**
+
+### 大图绝对坐标取整：32676（四轮累计 -60.0%）
+
+对 `sw>900 && sh>900` 的节点按绝对坐标取整 `dst`。`reward` 27158→22824
+（-4334），其余九态 -1 或不变。合计 **37019 → 32676（-11.7%）**。
+
+四轮累计 **81718 → 32676（-60.0%）**，零退步。
+
+坐标取整至此已确认适用于三类节点：全屏背景、`sliced` 九宫格、大图。
+
+### 结果
+
+- `ERRORS.md` 117 → **118 条**
+- 十态合计（`--compare` 口径）**32676**
+
+### 取整放宽到所有非 tiled 节点：31333（五轮累计 -61.7%）
+
+盘点 553 个亚像素节点：sliced 覆盖 169、全屏覆盖 12、**未覆盖 372**
+（simple 341 / tiled 27 / filled 4）。把 `sw>900` 放宽成
+`mode != "tiled"` 后：`entrance` -1146、`mail` -634、`wikiDialog`/
+`wikiError` 各 -365、`star` +8，合计 **32676 → 31333（-1343，-4.1%）**。
+
+五轮累计 **81718 → 31333（-61.7%）**。
+
+### 结果
+
+- `ERRORS.md` 118 → **119 条**
+- 十态合计（`--compare` 口径）**31333**
+
+### 列投影发现三态共享 `x=122` 尖峰
+
+行方向修完后做列投影：`mail` 的 `x=122` 有 956、`bookletCover` 952、
+`catalog` 866，第二名骤降到 70~91，是典型尖峰。`x=122` 正是 `o=23`
+（`sliced` 边框）的 `abs.l=122.4` 取整值——行方向已修，列方向未修。
+
+`_paintSliced` 已有 `oneToOne` 分支处理过这条高对比线，但残差仍在。
+
+### 结果
+
+- `ERRORS.md` 119 → **120 条**
+- 十态合计（`--compare` 口径）**31333**
+
+### `x=122` 机制：切片内部相位偏 0.4
+
+`o=23` 源 192×108、`slice=[96,24,96,24]`，横向中段宽为 0，只画左右边条。
+左列段源 `96×60` → 目标 `96×904.8`，纵向放大 15.08 倍。
+
+倍率与参考侧一致，差异在相位：Python `ys_dst=[0,24,929,953]`，Dart
+`[0.4,24.4,928.8,953.4]`。第 52 条的 `rt = rtAbs - absTop = 0.4` 让局部
+`rect.top` 带小数，`ys` 整体上移 0.4，15 倍放大下每行都取到错误插值。
+
+### 结果
+
+- `ERRORS.md` 120 → **121 条**
+- 十态合计（`--compare` 口径）**31333**
+
+### `stretchYOnly` 大倍率改用 `medium`：31210
+
+60 源行摊到 905 目标行、`none` 逐行绘制呈块状，参考侧 BILINEAR 平滑。
+放大 >4 倍时改 `medium`：六态各 -19~-21，合计 **31333 → 31210（-0.4%）**，
+零退步。六轮累计 **81718 → 31210（-61.8%）**。
+
+收益仅 -0.4% 说明相位不是 `x=122` 主因，该列 956 px 另有来源。
+
+### 结果
+
+- `ERRORS.md` 121 → **122 条**
+- 十态合计（`--compare` 口径）**31210**
+
+### `x=122`：参考侧未画、项目侧画了
+
+取样 `x=122` 列：参考侧纵坐标各处**恒为 255**（白底），项目侧 188~240。
+源图 `x=0` 列 RGB 均值 (165,165,165)、alpha 250，不是透明列，项目侧
+结果合理，参考侧留白。
+
+差值同号、量级随 y 变（-15~-67），但参考绝对值恒 255 → 一侧少画像素。
+此前几轮调采样参数对这类差异无效。
+
+### 结果
+
+- `ERRORS.md` 122 → **123 条**
+- 十态合计（`--compare` 口径）**31210**
+
+### 逐列读取分离出两类问题
+
+`y=200`/`y=900`：除 `x=122` 外**逐列完全相同**（123~130 全部一致）。
+`y=500`：`x=122~130` 整段偏暗（差 -4~-67），对应源图约 `y=52`。
+
+即 `x=122` 单列 956 px 几乎全部来自「参考未画该列」，边框主体已对齐；
+`y=500` 是另一类局部偏差。
+
+### 结果
+
+- `ERRORS.md` 123 → **124 条**
+- 十态合计（`--compare` 口径）**31210**
+
+### `x=122` 真相：参考侧左边条中段未画
+
+统计参考图 `x=122` 全高 1080 行：边框范围 84~1036 内**只有 10 行**非白
+（84,85,96,97,1025~1028,1035,1036），全在顶/底边缘，**中间 904 行恒 255**。
+项目侧该列连续有值。
+
+第 60 条抽样的 `y=200/500/900` 恰好都落在参考侧的空白区，因此错判为
+「整段偏暗」。
+
+### 结果
+
+- `ERRORS.md` 124 → **125 条**
+- 十态合计（`--compare` 口径）**31210**
+
+### `_nine_patch` 输出正确，问题在下游
+
+单独调用 `_nine_patch(src,(1675,953),[96,24,96,24])`，输出 `x=0` 列 alpha
+除首行 36 外全 255，`x=1` 列同理。中段有内容，第 61 条的「参考侧留白」
+不是它造成的。BILINEAR 放大 15 倍时 alpha 通道未被算成 0。
+
+### 结果
+
+- `ERRORS.md` 125 → **126 条**
+- 十态合计（`--compare` 口径）**31210**

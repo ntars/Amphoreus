@@ -26,6 +26,13 @@ ROOT = "/Users/ntars/Temp/hsr-export-full"
 DB = "/Users/ntars/Temp/hsr-ui-extract-all/hsr_all_assets.sqlite3"
 PROJ = "/Users/ntars/Documents/Github/Amphoreus"
 OUT = os.path.join(PROJ, "build", "sprite_parity.json")
+# 可见差异像素数不超过这个值时记 `visual_identical`：官方导出与项目的
+# 抗锯齿边缘会差几个像素，这种差异在下游 1920×1080 画布上看不出来。
+# 超过它的才是真的「图不一样」。
+VISIBLE_TOLERANCE = 64
+# 低于这个 alpha 的像素视觉不可见：alpha=1 是 0.4% 不透明度，
+# 在 1920×1080 画布上的整体贡献远小于 1/255。
+VISIBLE_ALPHA = 8
 
 
 def win_basename(p: str) -> str:
@@ -167,7 +174,8 @@ def main() -> int:
     cur = con.cursor()
 
     results = []
-    counts = {"identical": 0, "pixel_diff": 0, "size_diff": 0, "unavailable": 0, "project_missing": 0}
+    counts = {"identical": 0, "visual_identical": 0, "pixel_diff": 0,
+              "size_diff": 0, "unavailable": 0, "project_missing": 0}
     for name in sorted(ref):
         file = ref[name]
         row = lookup_record(cur, name, prov)
@@ -191,7 +199,11 @@ def main() -> int:
                                     str(path_id) in {str(x) for x in prov[name]["pathIds"]}) else "name",
         }
 
-        proj_path = os.path.join(PROJ, "app/assets/sprites", file)
+        # `file` 来自 `img.file`，形如 `sprites/8007-ef752554.png`，自带
+        # `sprites/` 前缀；`app/assets/sprites/` 已经是素材目录，直接拼会得到
+        # `app/assets/sprites/sprites/...`，235 个全部误判成 `project_missing`。
+        proj_path = os.path.join(PROJ, "app/assets/sprites",
+                                 os.path.basename(file))
         if not os.path.exists(proj_path):
             rec["verdict"] = "project_missing"
             rec["detail"] = proj_path
@@ -214,14 +226,47 @@ def main() -> int:
             rec["detail"] = f"official={oim.size} project={pim.size}"
             counts["size_diff"] += 1
         else:
-            bbox = ImageChops.difference(pim, oim).getbbox()
+            # 只比**可见像素**。全通道直接 `difference` 会把 alpha==0 区域的
+            # RGB 也算进去——官方导出与项目的透明区 RGB 填充不同（预乘与未
+            # 预乘、清零与保留原色），实测 11 个 `pixel_diff` 里差异像素
+            # 99.0%~99.98% 都在透明区，`UI_Special_1087_TarotBook` 更是
+            # 206378 个差异像素里只有 48 个可见。透明区颜色不参与渲染，
+            # 比它没有信息量，只会把「视觉一致」记成「像素不同」。
+            def _visible(im: Image.Image) -> Image.Image:
+                r, g, b, a = im.split()
+                zero = Image.new("L", im.size, 0)
+                # 阈值必须是 `>= VISIBLE_ALPHA`，不是 `if v`。项目的 sprite 在
+                # alpha=1 的像素上保留了 RGB（例如 (53,7,19,1)），而官方导出的
+                # 对应像素是 (0,0,0,0)。alpha=1 是 0.4% 不透明度，视觉上完全
+                # 不可见，但 `if v` 会把它当可见——实测 6 个 `pixel_diff` 的
+                # 差异像素 alpha 全部是 1，一个例外都没有。
+                mask = a.point(lambda v: 255 if v >= VISIBLE_ALPHA else 0)
+                return Image.merge("RGBA", (
+                    Image.composite(r, zero, mask),
+                    Image.composite(g, zero, mask),
+                    Image.composite(b, zero, mask),
+                    a,
+                ))
+
+            bbox = ImageChops.difference(_visible(pim), _visible(oim)).getbbox()
+            vis = 0
+            if bbox is not None:
+                d = ImageChops.difference(_visible(pim), _visible(oim))
+                vis = sum(1 for px in d.getdata() if px[0] or px[1] or px[2])
             if bbox is None:
                 rec["verdict"] = "identical"
                 rec["detail"] = f"{oim.size[0]}x{oim.size[1]}"
                 counts["identical"] += 1
+            elif vis <= VISIBLE_TOLERANCE:
+                rec["verdict"] = "visual_identical"
+                rec["detail"] = (f"{oim.size[0]}x{oim.size[1]} "
+                                 f"visibleDiff={vis} bbox={bbox}")
+                counts.setdefault("visual_identical", 0)
+                counts["visual_identical"] += 1
             else:
                 rec["verdict"] = "pixel_diff"
-                rec["detail"] = f"{oim.size[0]}x{oim.size[1]} bbox={bbox}"
+                rec["detail"] = (f"{oim.size[0]}x{oim.size[1]} "
+                                 f"visibleDiff={vis} bbox={bbox}")
                 counts["pixel_diff"] += 1
         results.append(rec)
 

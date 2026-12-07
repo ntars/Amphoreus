@@ -129,7 +129,12 @@ class NodePainter extends CustomPainter {
     _canvasSize = size;
     final Map<String, List<Box>> maskStacks = _maskStacks();
     canvas.save();
-    canvas.clipRect(Offset.zero & size);
+    // 画布边界必须硬裁。`clipRect` 默认抗锯齿，落在 0 与 1920/1080 上的边缘会
+    // 留 1px 半覆盖，混出来的亮度比参考高一截——`wikiDialog` 的 `x=0,1` 项目
+    // (99,102,122)、参考 (77,80,101)，`y=0,1` 项目 (50,50,58)、参考 (18,18,27)，
+    // 四条边各占整行/整列 1080~1920，合计 6000 px。参考渲染器用 `Image.new`
+    // 建画布，越界部分直接丢弃，是硬边。
+    canvas.clipRect(Offset.zero & size, doAntiAlias: false);
 
     for (final Node node in nodes) {
       if (!node.active || !node.selfActive) continue;
@@ -148,10 +153,25 @@ class NodePainter extends CustomPainter {
       if (inherited != null) {
         for (final Box box in inherited) {
           if (box.isEmpty) continue;
-          canvas.clipRect(Rect.fromLTWH(box.l, box.t, box.w, box.h));
+          // 祖先遮罩在变换之前用全局矩形裁剪，是轴对齐的，同样要硬边；
+          // 跟随旋转的节点遮罩（下面的 `clipRect(rect)`）保留抗锯齿。
+          canvas.clipRect(Rect.fromLTWH(box.l, box.t, box.w, box.h),
+              doAntiAlias: false);
         }
       }
-      canvas.translate(abs.l + abs.w * 0.5, abs.t + abs.h * 0.5);
+      // 宽扁的水平条带要按整数 y 对齐。参考侧 `paste` 用整数位置，亚像素
+      // `translate` 会让贴图上下边界各留半覆盖：`wikiDialog`/`wikiError` 的
+      // `order 136/139`（`[0,436.4,2120×38]`、`whitebg` + `outline2px`）顶边
+      // 436.4 被画成 436 与 437 各半，`y=436` 整行 1920 px 差异；底边 474.4
+      // 同理在 `y=474` 留下 1608 px。两行合计占剩余 6315 的 56%。
+      // 判据收窄到「宽 >= 1000 且高 <= 60」，`reward` 那种 955×955 的大图
+      // 不进去——第 67 轮全量取整曾让它从 38235 涨到 46606（+21.9%）。
+      final double tx = abs.l + abs.w * 0.5;
+      double ty = abs.t + abs.h * 0.5;
+      if (abs.w >= 1000 && abs.h <= 60) {
+        ty = abs.t.roundToDouble() + abs.h * 0.5;
+      }
+      canvas.translate(tx, ty);
       // 整 180° 的这批 `rot` 是伪值，跳过。
       // 证据在 `TarotBookWikiDialog/Root/Contents/Timeline/CheckLine/Down/Arrow`：
       // `comtrianglearrow-1467ce83.png`（36×34）逐行非零宽度是 `y=2→36`、`y=30→2`，
@@ -197,6 +217,20 @@ class NodePainter extends CustomPainter {
   void _paintImage(Canvas canvas, Rect rect, Node node) {
     final ImageComp? img = node.img;
     if (img == null) return;
+    // 边界统一对齐到整像素，**入口处一次**，而不是只在 `_paintSliced` 里面。
+    // `abs` 带小数（`tarotbookmainscreenframe` 是 `122.4, 83.6, 1675.2×952.8`）：
+    // 切片内部对齐到 122 之后，外层 `saveLayer(rect)` 仍拿着 122.4，图层边界把
+    // 左侧 0.4px 裁掉——`talk` 的 `x=122` 只剩部分覆盖，得到 129 而不是 255，
+    // 单列 952 px 的差异全从这里来；`x=1797` 同理（右侧多出 1px）。
+    // 只对 `sliced` 生效。`simple` 的整图拉伸**不能**对齐：源图内部常有 1px 级
+    // 剧变（`reward` 的 `8007` 立绘 `t=178.13`，第 9/10 行由暗变亮），把 9.87
+    // 取整成 10 会整行跨过边界，`reward` 反而从 38235 涨到 46606。
+    if (img.mode == 'sliced') {
+      rect = Rect.fromLTRB(
+        rect.left.roundToDouble(), rect.top.roundToDouble(),
+        rect.right.roundToDouble(), rect.bottom.roundToDouble(),
+      );
+    }
     if (img.isPlaceholder) {
       // Unity 的 `Image` 在没有 sprite 时，`mainTexture` 回退到
       // `s_WhiteTexture`（4×4 纯白），所以它画的是一块 `Graphic.color`
@@ -225,10 +259,20 @@ class NodePainter extends CustomPainter {
     // 静态数据里只剩那张 4×4 纯白，铺满半屏再叠不透明白着色就是一块白板，
     // 而官方那里是渐变——按面积判定跳过，并保留 tint 为纯色的小尺寸用法
     // （例如 `BottomBar/Bg` 用同一个贴图做 20% 黑条，那是正解，不能跳）。
+    // 判定必须用**贴图尺寸**，不能用文件名前缀。原来写的是
+    // `img.file.startsWith('whitebg')`，而 `img.file` 的格式是
+    // `sprites/whitebg-f87ef5fb.png`——以 `sprites/` 开头，这个条件永远是假，
+    // 于是整条规则从未生效过（`mail` 的 `Gra`、`catalog` 的 `DesktopPanel/Bg`
+    // 都照常铺成不透明白板，实测 `catalog` 有 204763 个白像素、参照侧 11384 个）。
+    // 参考渲染器用的是 `max(src.size) <= 8`：`whitebg` 是 4×4 程序化占位贴图，
+    // 尺寸才是它和真贴图的区别。
+    final ui.Image? earlySprite = imageCache[img.file];
     if (img.tint == 'mask' &&
-        img.file.startsWith('whitebg') &&
-        img.color.toLowerCase() == '#ffffff' &&
-        rect.width * rect.height > 0.5 * _canvasSize.width * _canvasSize.height) {
+        earlySprite != null &&
+        earlySprite.width <= 8 &&
+        earlySprite.height <= 8 &&
+        rect.width * rect.height >
+            0.5 * _canvasSize.width * _canvasSize.height) {
       return;
     }
 
@@ -360,7 +404,7 @@ class NodePainter extends CustomPainter {
         return;
       }
       if (img.mode == 'sliced' && img.slice.length >= 4) {
-        _paintSliced(canvas, rect, sprite, img.slice, p);
+        _paintSliced(canvas, rect, sprite, img.slice, p, node.abs.l, node.abs.t);
       } else {
         // `aspect == 'keep'`：等比缩放到框内**居中**，不拉伸。官方 `Image` 的
         // `preserveAspect` 就是这个语义。直接铺满会把窄高图横向拉扁——
@@ -368,8 +412,30 @@ class NodePainter extends CustomPainter {
         // 与参考渲染器（`_fit_aspect` 用 `min(tw/sw, th/sh)` 再居中）差出
         // 三十多像素。`sliced` 自带九宫格缩放，不参与这条。
         Rect dst = rect;
+        // 全屏背景特判：与参考侧 round(t)/round(h) 对齐，避免源图内 1px 剧变跨行摊开
+        if (rect.width > 1900 && rect.height > 1000) {
+          dst = Rect.fromLTWH(
+            rect.left.roundToDouble(),
+            rect.top.roundToDouble(),
+            rect.width.roundToDouble(),
+            rect.height.roundToDouble(),
+          );
+          if (!img.file.contains("gradualmini")) {
+            p.filterQuality = FilterQuality.none;
+          }
+        }
         final double sw = sprite.width.toDouble();
         final double sh = sprite.height.toDouble();
+        // 大图按绝对坐标取整落位：`abs` 带亚像素（如 `t=178.1333`）时，
+        // 整块图会整体偏移不到一行，缩小后的高频内容因此产生单行尖峰。
+        if (img.mode != "tiled") {
+          dst = Rect.fromLTWH(
+            (node.abs.l + dst.left).roundToDouble() - node.abs.l,
+            (node.abs.t + dst.top).roundToDouble() - node.abs.t,
+            dst.width.roundToDouble(),
+            dst.height.roundToDouble(),
+          );
+        }
         if (img.aspect == 'keep' && sw > 0 && sh > 0) {
           final double scale = math.min(rect.width / sw, rect.height / sh);
           final double dw = sw * scale;
@@ -421,8 +487,25 @@ class NodePainter extends CustomPainter {
     Rect rect,
     ui.Image sprite,
     List<double> slice,
-    Paint paint,
-  ) {
+    Paint paint, [
+    double absLeft = 0,
+    double absTop = 0,
+  ]) {
+    // 九宫格边界对齐到整像素：`abs` 带小数（本节点 `t=83.6 h=952.8`），
+    // 小数会一路累积到切片偏移上。`bookletCover` 的底边因此比参考低 0.6px，
+    // 采样点从源图第 105 行（alpha 255）滑到第 106 行（alpha 0），整行变透明，
+    // 五个态的 `worst` 全部卡在 237（=255-17 的底色差）。切片是「边距 + 拉伸」，
+    // 边距本来就是整像素概念，先对齐再算。
+    // 按**绝对**坐标取整：`rect` 是局部坐标（top 恒为 0），只有加上 translate
+    // 偏移后才知道这条边落在屏幕的哪一行。参考侧 `_nine_patch` 用的是
+    // `y=round(t)` 再 `+round(h)`，与 `round(t+h)` 在亚像素下差 1 行。
+    final double rlAbs = (absLeft + rect.left).roundToDouble();
+    final double rtAbs = (absTop + rect.top).roundToDouble();
+    final double rl = rlAbs - absLeft;
+    final double rt = rtAbs - absTop;
+    final double rr2 = rl + rect.width.roundToDouble();
+    final double rb = rt + rect.height.roundToDouble();
+    rect = Rect.fromLTRB(rl, rt, rr2, rb);
     // Unity RectOffset 顺序 l/b/r/t；源图像素边距。
     final double l = slice[0], b = slice[1], r = slice[2], t = slice[3];
     final double sw = sprite.width.toDouble();
@@ -473,7 +556,9 @@ class NodePainter extends CustomPainter {
             (src.height - dst.height).abs() > 0.5;
         if (stretchYOnly) {
           final Paint rowPaint = Paint()
-            ..filterQuality = FilterQuality.none
+            ..filterQuality = (dst.height / src.height) > 4
+                ? FilterQuality.medium
+                : FilterQuality.none
             ..color = paint.color
             ..blendMode = paint.blendMode;
           final int rows = src.height.round();
@@ -584,16 +669,16 @@ class NodePainter extends CustomPainter {
         rect,
         Paint()..blendMode = BlendMode.srcATop,
       );
-    } else {
-      // 遮罩精灵缺失：用半透明灰色矩形表示（调试用）
-      canvas.drawRect(
-        rect.deflate(1),
-        Paint()
-          ..color = const Color(0x44FFFFFF)
-          ..style = PaintingStyle.stroke
-          ..strokeWidth = 1,
-      );
     }
+    // 原来这里有个「遮罩精灵缺失就画 0x44FFFFFF 白描边」的兜底，标注为调试用，
+    // 却在产品渲染路径上跑着。`maskSprite` 存的是**逻辑名**不是文件名：
+    // `wikiDialog`/`wikiError` 的 `order 36`（`n-scanline n-mask`、`[0,0,1920×1080]`、
+    // `mask="rect-round"`、`maskRadius=0`）写的是 `RoundCornerFrame`，而
+    // `imageCache` 的键是 `roundcornerframe-xxxxxxxx.png` 这种，永远查不到，
+    // 于是每个态都在整屏边缘描一圈 50% 覆盖的白框——`x=0,1` 项目 (99,102,122)、
+    // 参考 (77,80,101)，`x=2` 两边一致；四边各 2 px，合计约 6000 px。
+    // 遮罩的语义由 `kind` 决定（`mask != null` 时上面已经 `clipRect` 过），
+    // 找不到贴图就什么都不做才是正确行为。
 
     // 对于 rect-round 类型的遮罩，用圆角矩形近似。
     if (mask.kind == 'rect-round' && mask.radius > 0) {
