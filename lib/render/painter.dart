@@ -325,9 +325,11 @@ class NodePainter extends CustomPainter {
     }
 
     if (usable) {
+      final Color tintColor = _parseColor(img.color, alpha);
       final Paint p = Paint()
         ..filterQuality = FilterQuality.medium
-        ..color = Color.fromRGBO(255, 255, 255, alpha);
+        ..color = tintColor
+        ..blendMode = BlendMode.modulate;
       // 着色必须和贴图待在**同一个隔离层**里：`saveLayer` 之后层内 dest 是这张贴图，
       // 此时 `srcIn`（mask：用贴图 alpha 当遮罩填色）与 `modulate`（color：顶点色 ×
       // 贴图 RGB）才等价于 Unity `Image.color`。此前 saveLayer 只包了 drawRect，
