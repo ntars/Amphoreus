@@ -2,8 +2,7 @@
 
 ![version](https://img.shields.io/badge/version-0.0.1-blue)
 ![platform](https://img.shields.io/badge/platform-Web%20(Flutter)-blue)
-![license](https://img.shields.io/badge/code-Apache--2.0-green)
-![docs](https://img.shields.io/badge/docs-MIT-green)
+![license](https://img.shields.io/badge/license-MIT-green)
 
 「如我所书」界面（下称「十态」）的 Web 复刻，以及一个可播种、可回放、可锁定的世界模拟层。
 
@@ -13,8 +12,8 @@
 - 本项目是**研究性复刻**，用于学习 Flutter Web 渲染与游戏 UI 结构分析。
 - 本项目**不用于任何商业用途**。
 - 本项目与米哈游（miHoYo / HoYoverse）**无隶属、赞助或背书关系**。
-- 游戏素材版权归**米哈游**所有；仓库不含素材二进制，见 [NOTICE](NOTICE)。
-- `RPG_CN.ttf` **不属于 MIT** 许可，单独声明于 [NOTICE](NOTICE)。
+- 游戏素材版权归**米哈游**所有；仓库不含素材二进制，见 [THIRD-PARTY.md](THIRD-PARTY.md)。
+- `RPG_CN.ttf` **不属于 MIT** 许可，单独声明于 [THIRD-PARTY.md](THIRD-PARTY.md)。
 
 ## 状态
 
@@ -94,8 +93,9 @@ dart run tool/gate_all.dart --list       # 逐条指标
 
 ## 许可
 
+本项目采用 **MIT 许可**，全文见 [LICENSE](LICENSE)。全部原创代码与文档统一适用，不按目录区分，不存在第二套许可。
+
 | 层 | 许可 | 文件 |
 |---|---|---|
-| 代码 `lib/` `tool/` `test/` | Apache-2.0 | [LICENSE](LICENSE) |
-| 原创文档 | MIT | [LICENSE](LICENSE) |
-| 游戏素材、`RPG_CN.ttf` | 版权归米哈游，非上述许可 | [NOTICE](NOTICE) |
+| 原创代码 `lib/` `tool/` `test/` `web/` 与文档 | **MIT** | [LICENSE](LICENSE) |
+| 游戏素材、`RPG_CN.ttf` | 版权归米哈游，不属于本项目许可 | [THIRD-PARTY.md](THIRD-PARTY.md) |

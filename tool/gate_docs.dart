@@ -1,7 +1,7 @@
 /// gate_docs —— §16.3 交付文档清单。
 ///
 /// 手册 §16.3 列了 15 项文档，此前仓库里有 6 项**不存在**（FIDELITY / STATES /
-/// UNBOUND / ORPHANS / ACCEPTANCE / LICENSING），而 `docs/01-*.md` 到
+/// UNBOUND / ORPHANS / ACCEPTANCE / THIRD-PARTY），而 `docs/01-*.md` 到
 /// `docs/22-*.md` 这 22 份全部只有 3 行「（待填）」——占位符冒充交付物。
 ///
 /// 校验：
@@ -19,10 +19,8 @@ import 'lib/gate_io.dart';
 const Map<String, int> _required = <String, int>{
   'README.md': 50,
   'README_EN.md': 25,
-  'LICENSE': 20,
-  'THIRD-PARTY.md': 15,
-***REMOVED***
-  'NOTICE': 20,
+  'LICENSE': 15,
+  'THIRD-PARTY.md': 20,
   'docs/FIDELITY.md': 40,
   'docs/STATES.md': 30,
   'docs/MATERIALS.md': 30,

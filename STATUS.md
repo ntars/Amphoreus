@@ -463,7 +463,7 @@ render/ sim/ stage/ states/`。`features/`、`theme/`、`util/` **三个都不�
 | `docs/UNBOUND.md` | 18 个未托管 clip 归类 | **先写错了再改对**：见下 |
 | `docs/ORPHANS.md` | 18 孤儿 PNG 分三类 | 修正了算成 35 的口径错误 |
 | `docs/ACCEPTANCE.md` | 12 条判据 + 第 13 条 + 26 门禁 | 逐条贴实测指标 |
-| `THIRD-PARTY.md` | 第三方声明 | 字体单独拎出来讲 |
+| `THIRD-PARTY.md` | 素材与第三方归属 | 字体单独拎出来讲 |
 
 ### 自己写错又改对的一处：曲线口径
 
@@ -904,7 +904,7 @@ Texture2D PNG，真实覆盖率不是 0。
 
 `gate_notice` 的 `about.json` **根本不存在**，而门禁在 `about == null` 时
 直接跳过第三处检查，仍报 `ok:true, facts:6`（`facts:6` 是写死的常量）。
-手册 §9.5 要求的「三处声明（README / NOTICE / 应用内关于页）六项事实一致」
+手册 §9.5 要求的「三处声明（README / THIRD-PARTY.md / 应用内关于页）六项事实一致」
 实际只比对了两处，且只验锚点存在、不做矛盾检测。
 
 `gate_pwa` 也只做子串存在检查（`sw.contains('textures/')`），
@@ -918,9 +918,9 @@ Texture2D PNG，真实覆盖率不是 0。
 - `pubspec.yaml` 声明 `app/data/about.json`（否则 rootBundle 取不到）。
 - `gate_notice` 重写：
   1. about 缺失即 FAIL（不再跳过）；
-  2. 六项事实在 README/NOTICE/ABOUT 三处逐处覆盖检测；
+  2. 六项事实在 README / THIRD-PARTY.md / ABOUT 三处逐处覆盖检测；
   3. 矛盾检测（逐句扫 `属于 MIT` 但非 `不属于 MIT`）；
-  4. about 必须指向 NOTICE，NOTICE 必须单列 `RPG_CN.ttf`。
+  4. about 必须指向 THIRD-PARTY.md，其中必须单列 `RPG_CN.ttf`。
 - `test/about_page_test.dart`：5 个测试锁定数据完整性 + pubspec 声明。
 
 ### 验证

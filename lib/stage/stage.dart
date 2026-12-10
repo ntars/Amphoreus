@@ -120,7 +120,7 @@ class _StageState extends State<Stage> {
   bool _frozen = false;
 
   /// 应用内「关于」页（`?about=1`）：三处声明之一的真实可达入口。
-  /// 数据来自 `app/data/about.json`，与 README/NOTICE 逐字一致（R-AMP-13）。
+  /// 数据来自 `app/data/about.json`，与 README / THIRD-PARTY.md 逐字一致（R-AMP-13）。
   bool _showAbout = false;
   Map<String, dynamic>? _aboutData;
 
@@ -551,7 +551,7 @@ class _StageState extends State<Stage> {
   }
 
   /// 应用内「关于」页：六项事实 + 许可声明 + 指向 THIRD-PARTY.md。
-  /// 与 README.md / NOTICE 逐字一致（R-AMP-13 三处声明）。
+  /// 与 README.md / THIRD-PARTY.md 逐字一致（R-AMP-13 三处声明）。
   Widget _aboutPage() {
     final Map<String, dynamic>? data = _aboutData;
     if (data == null) {
@@ -674,7 +674,7 @@ class _StageState extends State<Stage> {
                   ),
                 const SizedBox(height: 24),
                 Text(
-                  '完整声明见 ${(data['noticeLink'] as String?) ?? 'NOTICE'}',
+                  '完整声明见 ${(data['noticeLink'] as String?) ?? 'THIRD-PARTY.md'}',
                   style: const TextStyle(color: Color(0xFF7F7A6B), fontSize: 13),
                 ),
               ],

@@ -11,27 +11,22 @@
   ],
   "licenses": [
     {
-      "layer": "代码（lib/ tool/ test/ web/）",
-      "license": "Apache-2.0",
-      "file": "LICENSE"
-    },
-    {
-      "layer": "原创文档（README.md docs/）",
+      "layer": "原创代码与文档（lib/ tool/ test/ web/ README.md docs/）",
       "license": "MIT",
-      "file": "THIRD-PARTY.md"
+      "file": "LICENSE"
     },
     {
       "layer": "游戏素材（贴图/Spine/动画）",
       "license": "不属于上述任何许可，版权归米哈游",
-      "file": "NOTICE"
+      "file": "THIRD-PARTY.md"
     },
     {
       "layer": "字体 RPG_CN.ttf",
       "license": "不属于 MIT，版权归米哈游",
-      "file": "NOTICE"
+      "file": "THIRD-PARTY.md"
     }
   ],
-  "noticeLink": "NOTICE",
+  "noticeLink": "THIRD-PARTY.md",
   "noAssetsInRepo": true,
   "designNote": "世界模拟中的城邦起手数值（人口/秩序/信仰/潮汐）与地图配色方位为本作设计，不是官方数据。"
 }

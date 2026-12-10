@@ -12,8 +12,8 @@ replayable, lockable world-simulation layer.
 - This is a **research recreation** for studying Flutter Web rendering and game UI structure.
 - This project is **not for commercial use**.
 - This project has **no affiliation, sponsorship, or endorsement** relationship with miHoYo / HoYoverse.
-- Game assets are **copyright miHoYo**; the repository contains no asset binaries. See [NOTICE](NOTICE).
-- `RPG_CN.ttf` is **not MIT-licensed**; see [NOTICE](NOTICE).
+- Game assets are **copyright miHoYo**; the repository contains no asset binaries. See [THIRD-PARTY.md](THIRD-PARTY.md).
+- `RPG_CN.ttf` is **not MIT-licensed**; see [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ## Status
 
@@ -97,8 +97,9 @@ without resealing the ledger, every later PASS is void (manual §0A.6).
 
 ## License
 
+This project is licensed under the **MIT License**; see [LICENSE](LICENSE). It applies uniformly to all original code and documentation — there is no per-directory split and no second licence.
+
 | Layer | License | File |
 |---|---|---|
-| Code (`lib/` `tool/` `test/`) | Apache-2.0 | [LICENSE](LICENSE) |
-| Original docs | MIT | [LICENSE](LICENSE) |
-| Game assets, `RPG_CN.ttf` | © miHoYo, not covered above | [NOTICE](NOTICE) |
+| Original code (`lib/` `tool/` `test/` `web/`) and docs | **MIT** | [LICENSE](LICENSE) |
+| Game assets, `RPG_CN.ttf` | © miHoYo, not covered by this project's licence | [THIRD-PARTY.md](THIRD-PARTY.md) |

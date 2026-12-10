@@ -4,11 +4,11 @@
 /// 仍报 `ok:true, facts:6`——第三处声明缺失却判通过，「六项事实一致」
 /// 从未真正比对。
 ///
-/// 现逐处（README / NOTICE / app/data/about.json）抽取六项事实，要求：
+/// 现逐处（README / THIRD-PARTY.md / app/data/about.json）抽取六项事实，要求：
 ///   1. 三处都存在（about 缺失即 FAIL）；
 ///   2. 六项事实在三处各自都被覆盖；
 ///   3. 无相互矛盾（一处说属于 MIT、另一处说不属于 → FAIL）；
-///   4. about 有指向 NOTICE 的链接。
+///   4. about 有指向 THIRD-PARTY.md 的链接。
 ///
 /// 退出码：0 通过 / 1 断言失败 / 2 环境未就绪。
 library;
@@ -30,11 +30,11 @@ void main(List<String> args) {
   final GateCli cli = GateCli.parse(args, name: 'gate_notice');
   final Directory root = repoRoot();
   final File readme = File('${root.path}/README.md');
-  final File notice = File('${root.path}/NOTICE');
+  final File notice = File('${root.path}/THIRD-PARTY.md');
   final Map<String, dynamic>? about = readJsonMap(root, 'app/data/about.json');
 
   if (!readme.existsSync() || !notice.existsSync()) {
-    cli.environmentError('缺少 README.md 或 NOTICE');
+    cli.environmentError('缺少 README.md 或 THIRD-PARTY.md');
   }
   if (about == null) {
     cli.report(
@@ -53,7 +53,7 @@ void main(List<String> args) {
 
   final Map<String, String> sources = <String, String>{
     'README': readmeText,
-    'NOTICE': noticeText,
+    'THIRD-PARTY': noticeText,
     'ABOUT': aboutAll,
   };
 
@@ -91,7 +91,7 @@ void main(List<String> args) {
   // 用哪个许可证。原来这门禁**一次都没读过它**：
   // 把 `原创文档 → MIT` 改成 `WTFPL`，`gate_notice` 照样 PASS。
   //
-  // 于是「代码 Apache-2.0、文档 MIT、素材不属两者」这套边界只剩
+  // 于是「原创内容 MIT、素材不属本项目许可」这套边界只剩
   // 文字表述在守，结构化数据可以随便改而无人过问。
   final List<dynamic> licenses =
       (about['licenses'] as List<dynamic>?) ?? const <dynamic>[];
@@ -105,29 +105,26 @@ void main(List<String> args) {
       problems.add('about.licenses 有一项缺 layer 或 license');
       continue;
     }
-    // 素材层**不许**标成 MIT / Apache-2.0（R-AMP-12：素材版权归米哈游）。
-    if (layer.contains('素材') &&
-        (lic.contains('MIT') || lic.contains('Apache'))) {
+    // 素材层**不许**标成 MIT（R-AMP-12：素材版权归米哈游）。
+    if (layer.contains('素材') && lic.contains('MIT')) {
       problems.add('about.licenses 把素材层标成了 $lic（应为「不属于」类）');
     }
-    // 每一项的许可证都必须在 README 与 NOTICE 里有落点，否则三处不一致。
+    // 每一项的许可证都必须在 README 与 THIRD-PARTY.md 里有落点，否则三处不一致。
     //
     // 判据按层分开，别指望整句匹配：
     //   * 素材层的 `license` 是一整句话（「不属于上述任何许可，版权归米哈游」），
-    //     README/NOTICE 里当然不会逐字出现。素材层要查的是**版权归属**
+    //     README/THIRD-PARTY.md 里当然不会逐字出现。素材层要查的是**版权归属**
     //     ——「米哈游」必须出现，这才对应 R-AMP-12 的边界。
-    //   * 其余层（代码 / 文档）`license` 是 SPDX 名，取关键词比对
-    //     （`Apache-2.0` → `Apache`，避免措辞差异 `Apache License 2.0`）。
+    //   * 其余层（代码与文档）`license` 是 SPDX 名，取关键词比对
+    //     （`MIT`，避免措辞差异 `MIT License`）。
     //
     // 第一版对素材层也做整句比对，立刻报了两条假问题。
     final String key = layer.contains('素材')
         ? '米哈游'
-        : (lic.contains('Apache')
-            ? 'Apache'
-            : (lic.contains('MIT') ? 'MIT' : lic));
+        : (lic.contains('MIT') ? 'MIT' : lic);
     for (final MapEntry<String, String> src in <String, String>{
       'README': readmeText,
-      'NOTICE': noticeText,
+      'THIRD-PARTY': noticeText,
     }.entries) {
       if (!src.value.contains(key)) {
         problems.add('${src.key} 未提及 about.licenses 里的 $lic（层：$layer，'
@@ -140,14 +137,14 @@ void main(List<String> args) {
         '三类内容（代码/文档/素材）必须分别声明');
   }
 
-  // 字体边界必须单列（R-AMP-12）：NOTICE 必须提到 RPG_CN.ttf。
+  // 字体边界必须单列（R-AMP-12）：THIRD-PARTY.md 必须提到 RPG_CN.ttf。
   if (!noticeText.contains('RPG_CN.ttf')) {
-    problems.add('NOTICE 未单列 RPG_CN.ttf');
+    problems.add('THIRD-PARTY.md 未单列 RPG_CN.ttf');
   }
   // about 必须指向 THIRD-PARTY.md。
   final String aboutLink = (about['noticeLink'] as String?) ?? '';
-  if (!aboutLink.contains('NOTICE')) {
-    problems.add('关于页未指向 NOTICE');
+  if (!aboutLink.contains('THIRD-PARTY')) {
+    problems.add('关于页未指向 THIRD-PARTY.md');
   }
 
   cli.report(

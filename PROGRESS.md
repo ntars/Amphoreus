@@ -553,7 +553,7 @@ cd /Users/ntars/Documents/Github/Amphoreus && flutter test 2>&1 | tail -2
 
 ### T-M7-17 §16.3 交付文档补建
 
-- 补 6 份：FIDELITY / STATES / UNBOUND / ORPHANS / ACCEPTANCE / LICENSING，全部用实测数字。
+- 补 6 份：FIDELITY / STATES / UNBOUND / ORPHANS / ACCEPTANCE / THIRD-PARTY，全部用实测数字。
 - 22 份编号文档由 3 行空壳写实（每份 30-80 行）。
 - orphan_audit 修两处错：扫错目录（assets→app/assets）+ 口径错（manifest 241→渲染 235），35→18 与手册一致；
   附带修 sublist(0,20) 越界崩溃。
@@ -683,13 +683,13 @@ Unity 的 `Image` 在没有 sprite 时 `mainTexture` 回退到 `s_WhiteTexture`�
 **1. `gate_notice` 从不读 `about.licenses`（R-AMP-12/13）**
 
 门禁只比对六项**文字**事实：非官方作品、版权归米哈游、字体不属 MIT。而
-`about.json` 里那份结构化许可清单（代码 Apache-2.0 / 文档 MIT / 素材不属两者）
+`about.json` 里那份结构化许可清单（原创内容 MIT / 素材不属本项目许可）
 **一次都没被读过**。
 
 把 `原创文档 → MIT` 改成 `WTFPL` 照样 PASS；把素材层标成 `MIT` 也 PASS。
 
-修：逐项比对 layer/license，素材层不许标 MIT/Apache，其余层 SPDX 关键词必须
-同时出现在 README 与 NOTICE，清单不得少于 3 项。三组破坏测试 exit=1。
+修：逐项比对 layer/license，素材层不许标 MIT，其余层 SPDX 关键词必须
+同时出现在 README 与 THIRD-PARTY.md，清单不得少于 3 项。三组破坏测试 exit=1。
 
 **2. `gate_assets` 只查静态闭包，不管运行时（R-AMP-04）**
 

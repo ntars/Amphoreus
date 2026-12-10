@@ -88,7 +88,6 @@ void main(List<String> args) {
     'README.md',
     'README_EN.md',
     'THIRD-PARTY.md',
-    'NOTICE',
     'TODO.md',
     'ERRORS.md',
     'PROGRESS.md',

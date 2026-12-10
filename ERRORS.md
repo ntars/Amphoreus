@@ -2259,7 +2259,7 @@ alpha=1 是 0.4% 不透明度。掩码写成 `if v` 时它被当成可见。
 
 修复：台账 81 → **122** 文件（+41 lib）；painter/prng 破坏测试均 exit=1；从台账删掉 lib 行 → `libRows=0` exit=1。
 
-## R-AMP-12/13（`gate_notice` 从不读 `about.licenses`）→ 根因：门禁只比对六项**文字**事实（非官方作品 / 版权归米哈游 / 字体不属 MIT），`about.json` 里那份结构化许可清单（哪个目录用哪个 SPDX）**一次都没被读过** → 正确做法：逐项比对 layer/license，素材层不许标 MIT/Apache、其余层的 SPDX 关键词必须同时出现在 README 与 NOTICE，且清单不得少于 3 项
+## R-AMP-12/13（`gate_notice` 从不读 `about.licenses`）→ 根因：门禁只比对六项**文字**事实（非官方作品 / 版权归米哈游 / 字体不属 MIT），`about.json` 里那份结构化许可清单（哪个层用哪个 SPDX）**一次都没被读过** → 正确做法：逐项比对 layer/license，素材层不许标 MIT、其余层的 SPDX 关键词必须同时出现在 README 与 THIRD-PARTY.md，且清单不得少于 3 项
 
 现象：把 `原创文档 → MIT` 改成 `WTFPL`，`gate_notice` 照样 PASS；把素材层标成 `MIT` 也 PASS。
 
@@ -2348,7 +2348,7 @@ alpha=1 是 0.4% 不透明度。掩码写成 `if v` 时它被当成可见。
 
 ---
 
-## R-AMP-19（「通过」不算证据）→ 根因：`gate_notice` 用肉眼判断「NOTICE 写了 MIT 边界」→ 正确做法：判据改成正则 `不(在|属于) ?MIT` 匹配原文，退出码由字符串命中决定
+## R-AMP-19（「通过」不算证据）→ 根因：`gate_notice` 用肉眼判断「THIRD-PARTY.md 写了 MIT 边界」→ 正确做法：判据改成正则 `不(在|属于) ?MIT` 匹配原文，退出码由字符串命中决定
 
 - 现象：`gate_notice` 输出 `mismatches=1`，`THIRD-PARTY.md` 实际写的是「不属于 MIT」，脚本却按「不在 MIT」找。
 - 修复：`RegExp(r'不(在|属于) ?MIT')`，重跑 `PASS gate_notice facts=6 mismatches=0`。

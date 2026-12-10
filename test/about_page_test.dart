@@ -1,7 +1,7 @@
 // about 页数据完整性（R-AMP-13 应用内「关于」页）。
 //
 // 验证 app/data/about.json 存在、六项事实齐全、许可声明三条、
-// 指向 NOTICE、且 pubspec 声明了该资源（否则 rootBundle 取不到）。
+// 指向 THIRD-PARTY.md、且 pubspec 声明了该资源（否则 rootBundle 取不到）。
 import 'dart:convert';
 import 'dart:io';
 
@@ -30,7 +30,7 @@ void main() {
     }
   });
 
-  test('六项事实逐项可识别（与 README/NOTICE 同义的六个锚点）', () {
+  test('六项事实逐项可识别（与 README / THIRD-PARTY.md 同义的六个锚点）', () {
     final String joined = (about['facts'] as List<dynamic>).cast<String>().join('\n');
     expect(RegExp(r'非官方').hasMatch(joined), isTrue, reason: '非官方');
     expect(RegExp(r'研究').hasMatch(joined), isTrue, reason: '研究性复刻');
@@ -45,7 +45,7 @@ void main() {
 
   test('许可声明三条且指向 THIRD-PARTY.md / LICENSE', () {
     final List<dynamic> licenses = about['licenses'] as List<dynamic>;
-    expect(licenses.length, 4);
+    expect(licenses.length, 3);
     final Set<String> files = <String>{};
     for (final dynamic row in licenses) {
       final Map<String, dynamic> m = row as Map<String, dynamic>;
@@ -53,13 +53,12 @@ void main() {
       expect((m['license'] as String).isNotEmpty, isTrue);
       files.add(m['file'] as String);
     }
-    expect(files, contains('NOTICE'));
-    expect(files, contains('LICENSE'));
     expect(files, contains('THIRD-PARTY.md'));
+    expect(files, contains('LICENSE'));
   });
 
-  test('指向 NOTICE 且声明仓库不含素材', () {
-    expect(about['noticeLink'], 'NOTICE');
+  test('指向 THIRD-PARTY.md 且声明仓库不含素材', () {
+    expect(about['noticeLink'], 'THIRD-PARTY.md');
     expect(about['noAssetsInRepo'], isTrue);
   });
 }
