@@ -15,7 +15,9 @@
 **不能。** Unity 的 UI `Image` 是 `MonoBehaviour`（classID 114），
 它的字段（`m_Material` / `m_Sprite` / `m_Type` …）属于**脚本自定义字段**，
 需要脚本类型定义才能解析。HSR 是 IL2CPP，这些定义在
-`global-metadata.dat` 里，而该文件没有随 block 导出。
+`global-metadata.dat` 里。2026-12-10 修订：该文件**已找到**（见下），
+旧结论「没有随 block 导出 / 全盘不存在」已推翻；剩余缺口是把 metadata 转成
+UnityPy 可读 typetree/dummy DLL 的步骤，不是文件本身。
 
 于是 UnityPy 只能读到 MonoBehaviour 的**基类布局**
 （`m_GameObject` / `m_Enabled` / `m_Script` / `m_Name`），
@@ -28,7 +30,7 @@
 
 退出码：
     0  查到至少一个非空 m_Material（说明环境变了，可以继续提取）
-    1  一个都没有（当前现实：缺 IL2CPP 元数据）
+    1  一个都没有（当前现实：IL2CPP 元数据尚未转成 typetree/dummy；global-metadata.dat 已找到）
     2  环境未就绪（UnityPy 缺失或目录不存在）
 """
 from __future__ import annotations
@@ -143,7 +145,7 @@ def main() -> int:
         return 1
     if not sprite:
         print('NOTE 读到 MonoBehaviour 但无 m_Sprite 字段 —— '
-              '脚本类型定义缺失（IL2CPP global-metadata.dat 不在）', file=sys.stderr)
+              '脚本类型定义缺失（IL2CPP 元数据未转 typetree/dummy；global-metadata.dat 已找到）', file=sys.stderr)
         return 1
     return 0 if material else 1
 

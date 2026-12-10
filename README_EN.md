@@ -62,7 +62,7 @@ lib/            Flutter app (13 subdirectories)
 └── states/     generated state data (GENERATED CODE)
 tool/           35 gate scripts + generation and reconciliation scripts
 tools/hsrext/   Unity bundle extractor (Python package: ENCR + Oodle + Mr0k + AES)
-test/           225 tests (including render probe and frame-time probe)
+test/           225 tests (including render probe and frame-time probe)  # Currently 215 passed / 10 failed (render_probe ten-state probe pending fix)
 web/            PWA shell
 app/data/       10-state JSON, animation curves, materials, about page (committed)
 app/assets/     local asset source (not committed, `git ls-files` = 0)

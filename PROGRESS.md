@@ -17,8 +17,12 @@ cd /Users/ntars/Documents/Github/Amphoreus && flutter test 2>&1 | tail -2
 
 ### 阻塞
 
-无。290 个 Texture2D 与 54 个 sprite 像素校验受加密 bundle 限制（`read_str out of bounds`），
-属源侧限制，已在 `docs/COVERAGE.md` 与 `gate_sprites` 如实计入，不作阻塞。
+无。290 个 Texture2D 与 54 个 sprite 像素校验此前归因为「加密 bundle 限制（`read_str out of bounds`）」，
+**2026-12-10 已推翻**：原始 block 9893 个 / 59 GB 全在 `Asb/Windows/`，每个 bundle 内含完整
+`CAB-xxx` + `.resS`，Convert 链路已产出 62 张 PNG。真实卡点是 `archive:/CAB-xxx/CAB-xxx.resS`
+虚拟路径未映射到 block 内存 stream（`Unable to read beyond the end of the stream`），属工具链 bug。
+已在 `docs/COVERAGE.md` 与 `gate_sprites` 如实计入覆盖率，不作阻塞。详见 `docs/BLOCKED.md`
+与 `docs/素材缺口说明.md` 的 2026-12-10 修订段。
 
 ### 证据
 
@@ -628,8 +632,8 @@ cd /Users/ntars/Documents/Github/Amphoreus && flutter test 2>&1 | tail -2
 - 新建 tool/probe_material_refs.py：扫 block 目录统计 MonoBehaviour / 含 m_Sprite / m_Material 非零，退出码 0/1/2 区分「可提取/不可提取/环境未就绪」。
 - 实测 ui/6c59002a（含十态三张 sprite）214 CAB：7276 MonoBehaviour，m_Sprite 命中 0，m_Material 非零 0。
 - 实测 ui/038c68（34 材质 manifest）1220 CAB：0 MonoBehaviour（纯素材包）。
-- 根因：UI Image 是 MonoBehaviour(classID 114)，脚本字段需类型定义；HSR 为 IL2CPP，global-metadata.dat 未随 block 导出；全盘无该文件与 typetree 目录。
-- UnityPy.load(path) 与 load_file(bytes) 结果相同；read(check_read=False) 仍无脚本字段；原始 block 只剩 4 个。
+- 根因：UI Image 是 MonoBehaviour(classID 114)，脚本字段需类型定义；HSR 为 IL2CPP，global-metadata.dat 未随 block 导出；全盘无该文件与 typetree 目录。**（2026-12-10 修订：此条已推翻，文件在 `StarRail_Data/il2cpp_data/Metadata/global-metadata.dat`，106 MB）**
+- UnityPy.load(path) 与 load_file(bytes) 结果相同；read(check_read=False) 仍无脚本字段；原始 block 只剩 4 个。**（2026-12-10 修订：已推翻，实际 9893 个 / 59 GB，见文件头交接段）**
 - docs/BLOCKED.md 新增一行（四列齐备）；gate_blocked 增加 m_Material / global-metadata 必登记校验，删除即 exit=1。
 - ERRORS.md 新增一条 R-AMP-19 测量错误复发（| head 吃掉退出码）。
 

@@ -1,3 +1,23 @@
+## R-AMP-63（素材根因连续误判：先「4KB 碎片」→ 再「CAB 元数据损坏 / 需完整 bundle」→ 实际是 `archive:/` 路径映射 bug）→ 根因：每轮都拿当前导出集的报错当根因，没去核对真源目录里原始 block 的结构 → 正确做法：定位素材根因先看原始容器（`.block`）内部结构，别只看切分残留的报错
+
+现象：R-AMP-15 及后续多条把 UI 贴图/sprite/ACL clip/prefab 缺口归为「CAB 元数据损坏」「4KB 切分碎片」「原始 block 只剩 4 个」「全盘无 global-metadata.dat」，并据此要求人提供完整 bundle。
+
+2026-12-10 逐项实测推翻：
+
+- 原始 block：`StarRailGame-full/StarRail_Data/StreamingAssets/Asb/Windows/` 下 **9893 个 `.block` / 59 GB**；`asset_index.json` 涉及 83 个 block 全部存在、0 缺失。
+- `.block` = 多个 ENCR bundle 串联，每个 bundle 内含 `CAB-xxx` + **完整** `CAB-xxx.resS`（0x3C7E0 = 247776 字节）。`data_offset=4096` 是 bundle 头 `flags:4` 的 padding-at-start 标准对齐，能正常解析的 CAB 同样取值——不是切分。
+- `global-metadata.dat`：`StarRail_Data/il2cpp_data/Metadata/global-metadata.dat`，106 MB，已找到。
+- 出图链路可用：AnimeStudio.CLI Convert 导出 62 张 PNG；UnityPy 直读 4 个 CAB 全解出 712×348；Raw 对象字节自洽（`128×128 BC7`、16384 字节、resS 引用精确匹配）。
+- 4 个 prefab：索引命中 41/29/175/199 条，`--types GameObject+MonoBehaviour --group_assets ByContainer` 已导出 1429/7157 assets。明文 `grep` 找不到是因为 block 是 LZ4HC 压缩容器。
+
+真正根因：`archive:/CAB-xxx/CAB-xxx.resS` 虚拟路径未映射到 block 内存 stream，`ResourceReader.GetReader()` 只按明文文件名查 → `Unable to read beyond the end of the stream`。工具链 bug，非素材缺失。
+
+修复：`docs/BLOCKED.md`、`docs/素材缺口说明.md`、`docs/MATERIALS.md` 及生成源 `tool/grade_materials.py`、`tool/block_load_stats.py`、`tool/export_prefabs.py` 同步修正；`PROGRESS.md` 交接段改写。历史条目保留，以本条为准。
+
+教训：**报错发生在切分残留上，不等于根因在素材**。定位素材问题必须先打开原始容器看结构，再判断报错属于素材还是工具链。
+
+---
+
 ## R-AMP-62（`_nine_patch` 输出正确：`x=0` 列 alpha 除首行 36 外全 255，不是透明——问题在下游 `alpha_composite` 或贴图坐标）→ 根因：`_nine_patch` 的 `paste` 与 `resize` 都没问题，中段有内容；参考图 `x=122` 却留白，说明 `base.alpha_composite(layer, (x, y))` 的 `x` 不等于 122，或该列被后续节点覆盖 → 正确做法：打印实际贴图坐标与图层顺序
 
 现象：直接调用 `_nine_patch(src, (1675,953), [96,24,96,24])` 并读输出：

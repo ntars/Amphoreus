@@ -5,8 +5,15 @@
 文件名就是 AssetBundle.m_Container 里的容器路径，所以
 「产物里 *.prefab-derived JSON 的容器路径覆盖」可以直接用文件名对账。
 
-只解 hsrext 已解压好的 CAB（`CAB-<hash>` + `.resS`），不再碰原始 block：
-原始 block 是 Oodle 压缩 + HSR 专有封装，UnityPy/AnimeStudio 都读不了；
+只解 hsrext 已解压好的 CAB（`CAB-<hash>` + `.resS`）：这条路径对当前导出集够用。
+2026-12-10 修订：旧注释「原始 block 是 Oodle 压缩 + HSR 专有封装，UnityPy/AnimeStudio
+都读不了」已推翻。AnimeStudio.CLI（本地编译 `AnimeStudio-src-35036`）可直接读原始
+`.block`，4 个目标 prefab 在 `0c3c1fe8...` / `09cae973...` 两个 block，索引命中
+41/29/175/199 条，`--types GameObject+MonoBehaviour --group_assets ByContainer`
+已实测导出 1429/7157 assets。原始 block 位于
+`/Users/ntars/Temp/hsr-ui-extract-all/StarRailGame-full/StarRail_Data/StreamingAssets/Asb/Windows/`
+（9893 个 / 59 GB）。
+
 解压后的 CAB 是标准 SerializedFile（version 21，target_platform 19 = Switch，小端）。
 
 用法：

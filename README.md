@@ -1,6 +1,6 @@
 # Amphoreus · 翁法罗斯「如我所书」
 
-![version](https://img.shields.io/badge/version-0.0.1-blue)
+![version](https://img.shields.io/badge/version-1.0.0-blue)
 ![platform](https://img.shields.io/badge/platform-Web%20(Flutter)-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -61,7 +61,7 @@ lib/            Flutter 应用（13 个子目录）
 └── states/     生成的状态数据（GENERATED CODE）
 tool/           35 个门禁脚本 + 生成/对账脚本
 tools/hsrext/   Unity bundle 解包器（Python 包：ENCR + Oodle + Mr0k + AES）
-test/           225 个测试（含渲染探针与帧耗时探针）
+test/           225 个测试（含渲染探针与帧耗时探针）  # 当前 215 通过 / 10 失败（render_probe 十态探针待修复）
 web/            PWA shell
 app/data/       十态 JSON、动画曲线、材质、关于页（入库）
 app/assets/     本机素材源（不入库，git ls-files 为 0）

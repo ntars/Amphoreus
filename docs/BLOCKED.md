@@ -5,17 +5,46 @@
 > 本文件是 `TODO.md` 的「做不到」对偶面：TODO 是待决事项，BLOCKED 是尝试过且卡住的事项。
 > `gate_blocked` 校验格式，缺列或空列一律 FAIL。
 
+> 2026-12-10 实测修订：素材类阻塞的根因曾写成「原始 block 只剩 4 个 / CAB 元数据损坏 / 4KB 切分」，
+> 现已在两个真源目录（`/Users/ntars/Temp/hsr-export-full`、`/Users/ntars/Temp/hsr-ui-extract-all`）
+> 逐项推翻。证据见文末「2026-12-10 素材根因修订」。仅保留仍成立的缺口（Shader 源码）。
+
 | 事项 | 缺什么 | 已排除的假设 | 谁来决 |
 |---|---|---|---|
 | Shader 源码（材质 A 级的前提） | 客户端 1641 个 Shader 全为 `Shader #<hash>`，无名称、无内容、无 HLSL/GLSL | 试过按材质名反查（`LIKE %Tarot%/Glitch%/Dissolve%` 全无命中）；试过 sqlite `assets` 表（只有 name/pathid/offset 元数据，无字节流）；确认不是导出遗漏而是 Unity 打包后只剩编译产物 | 人：能否接受「按参数名 + 图形学常识反推算法」的 A 级，或明确 A 级必须等反编译工具 |
-| 节点 → 材质的关联（`img.material`） | Image 组件的 `m_Material` PPtr。IL2CPP 的脚本字段定义在 `global-metadata.dat`，未随 block 导出，UnityPy 只能读 MonoBehaviour 基类布局 | ①扫 `ui/6c59002a…`（含十态 `GradualTalkBg`/`WhiteBG`/`GradualMini` 三张 sprite 的 block）214 个 CAB：7276 个 MonoBehaviour，`m_Sprite` 命中 **0**、`m_Material` 非零 **0**；②扫 `ui/038c68…`（34 材质 manifest 所在 block）1220 个 CAB：116 个可解析、MonoBehaviour **0**（纯素材包）；③`UnityPy.load(path)` 与 `load_file(bytes)` 两种加载方式结果相同；④放宽到 `read(check_read=False)` 后仍无脚本字段；⑤全盘找 `global-metadata.dat` 与 typetree/dummy 目录，均不存在；⑥原始 block 只剩 4 个（`0000bf1c`/`0048f9e3`/`small`/`tiny`），目标 block 不在 | 人：提供 `global-metadata.dat`（或 AssetRipper 导出的完整游戏目录），或接受「材质无法挂到节点」 |
-| 243 个 UI Texture2D 未导出（部分解除；另有 12 个字体图集也未导出，单列） | 可解析的 CAB。**导出工具本身没问题**：完整跑完（62 block / 13374 CAB）拿到 443 个 Texture2D / 492 个 Sprite，UI 贴图 412/655 = 62.9% 命中（字体图集 31/43 另计，两者相加 443/698 = 63.5%）。243 个 UI 贴图分布在 **36 个 block**（最大 `26c347d5…` 占 42 个），根因是**部分 CAB 元数据损坏**（UnityPy 报 `read_str out of bounds`）。**34 个 block 全部实测**：CAB 2657 个、能加载 1997、失败 660（24.8%），失败率中位 23.0%、最高 100%（`a3886639` 17 个 CAB 全坏）；243 个缺失 pathId 在 1997 个可读 CAB 里**找到 0 个**，即对象就在坏 CAB 里。CAB 数从未少于 Texture2D 数（2657 vs 2265），不是「CAB 缺失」。成功的 CAB 5.2K~9.3K、失败 5.2K~9.3K，大小区间完全重叠，**不是截断也不是 4KB 碎片**（早期 `data_offset=4096` 的结论已推翻）。**36 个 block 已逐块验证**：各取 1 条查 pathId，34 个「全部 CAB 里都没有此 pathId」，2 个「其实可导出」（`RPG_CN/CHT_SDF_TarotBook Atlas`，UnityPy 能读而自研解析器读不出，已由 `tool/export_unitypy_fallback.py` 补导） | ①原先 `texture2d/` 停在 5 个是 timeout 掐断（`kinds` 在涨、目标类型零产出），已排除；②对 60 个缺失项遍历所在 block 的**全部** CAB，`pathId` 一个都找不到；③抽 4 个 block 统计 CAB 构成，正常 CAB 均为 0（例：`acf370cc…` 170 个 CAB，碎片 85、大小不符 85） | 人：提供完整 bundle；或接受 UI 贴图 62.9% 并停止在本机补素材。详见 `docs/素材缺口说明.md` |
-| 54 个 sprite 无法像素校验 | 完整 CAB。这些 CAB 的 `data_offset` 固定 4096、`metadataSize` 只有 129~389，剩余全零填到 4KB 边界——**导出工具的 4KB 切分产物，文件本身不完整** | 逐字节核对 `size == declaredTotal`；已遍历 tarot/ui 两处 bundle；不是引用缺失（missingOnDisk=0） | 人：提供完整 bundle，或接受 181/235 = 77.0% 验证覆盖（147 identical + 34 visualIdentical，`pixel_diff` 为 0） |
-| 214 个 ACL-only clip 未比对曲线 | 带 TypeTree 的完整 CAB。**不是 `m_ACLClip` 解码器缺失**：抽样 40 个，40 个的 `source.cab` 全部是 `data_offset=4096` 的碎片，`metadataSize` 189~209——这个大小装不下 AnimationClip 的字段定义，UnityPy 报 `read_i out of bounds` / `Negative length read from TypeTree` 是正确反应 | 已有 39/54 个 enriched clip 的 Hermite 采样比对；另核对 `meta=101813` 的正常 CAB 可读出完整 typetree | 人：提供完整 CAB，或接受 39/54 的曲线验证范围 |
-| wikiDialog prefab 未导出 | 可降级的 CAB 字符串表（`read_str out of bounds`） | 已遍历 ui/ 与 tarot/ 下列出的 bundle；`tarotbookwikidialog` 无可用 CAB | 人：确认是否接受由其余状态数据重建的 `wikiDialog.json` |
+| 节点 → 材质的关联（`img.material`） | Image 组件 `m_Material` 的脚本字段定义（IL2CPP typetree / dummy DLL）。**`global-metadata.dat` 已找到**：`/Users/ntars/Temp/hsr-ui-extract-all/StarRailGame-full/StarRail_Data/il2cpp_data/Metadata/global-metadata.dat`（106 MB）；原始 block 9893 个也全在 | ①扫 `ui/6c59002a…` 214 个 CAB：7276 个 MonoBehaviour，`m_Sprite` 命中 0、`m_Material` 非零 0；②扫 `ui/038c68…` 1220 个 CAB：116 个可解析、MonoBehaviour 0（纯素材包）；③`UnityPy.load(path)` 与 `load_file(bytes)` 结果相同；④放宽到 `read(check_read=False)` 后仍无脚本字段；⑤旧「全盘找 global-metadata.dat 不存在 / 原始 block 只剩 4 个」已被推翻（见文末修订）；⑥缺的是把 metadata 转成 UnityPy 可读 typetree/dummy DLL 的步骤，不是文件本身 | 人：是否用已找到的 `global-metadata.dat` 生成 typetree/dummy（如 Il2CppDumper）后重解析；或接受「材质无法挂到节点」 |
+| 243 个 UI Texture2D 未导出（部分解除；另有 12 个字体图集也未导出，单列） | `archive:/CAB-xxx/CAB-xxx.resS` 虚拟路径到 block 内存 stream 的映射（工具链 bug），**不是素材缺失**。完整原始素材已在 `Asb/Windows`（9893 block / 59 GB），每个 bundle 内含 `CAB-xxx` + `CAB-xxx.resS` 完整成对；Convert 链路已产出 62 张 PNG（`exports/convert-all`），UnityPy 直读 4 个 CAB 全解出 712×348 | ①原先 `texture2d/` 停在 5 个是 timeout 掐断，已排除；②CAB `data_offset=4096` 是 bundle `flags:4` 的 padding-at-start 标准对齐，**不是 4KB 切分、不是元数据损坏**——能正常解析的 CAB 同样如此；③失败集中在少数 CAB 的 `EndOfStream`，Raw 导出对象字节自洽（128×128 BC7、16384 字节、resS 引用精确匹配），排除「格式不支持」；④新导出的 10 个 AnimationClip、4 个 prefab 组件（41/29/175/199 条索引命中）已证实对象存在 | 人：优先修 `ResourceReader.GetReader()` 的 `archive:/` 路径映射；或接受 UI 贴图 62.9%。详见 `docs/素材缺口说明.md` |
+| 54 个 sprite 无法像素校验 | 与上一行同一根因：`archive:/` 虚拟 resS 路径映射，非「CAB 不完整」。原始 block 的 resS 实测 247776 字节完整成对 | `size == declaredTotal` 逐字节核对通过；`data_offset=4096` 是对齐不是切分（已能解析的 CAB 同样值）；`metadataSize` 129~389 是轻 CAB 的正常值；不是引用缺失（missingOnDisk=0） | 人：修路径映射后重跑像素校验；或接受 181/235 = 77.0% 覆盖（147 identical + 34 visualIdentical） |
+| 214 个 ACL-only clip 未比对曲线 | 同上：`archive:/` 路径映射。带 TypeTree 的完整 CAB 已在原始 block；`metadataSize` 189~209 是 bundle 内轻 CAB，装不下 AnimationClip 字段定义属正常 | 已有 39/54 个 enriched clip 的 Hermite 采样比对；`meta=101813` 的正常 CAB 可读出完整 typetree；`m_ACLClip` 解码器不是根因 | 人：修路径映射后补全；或接受 39/54 的曲线验证范围 |
+| wikiDialog prefab 未导出 | 无。`tarotbookwikidialog` 索引命中 199 条（AnimationClip/MonoBehaviour），所在 block `0c3c1fe8...` / `09cae973...` 均在原始目录；`--types GameObject+MonoBehaviour --group_assets ByContainer` 已实测导出 1429/7157 assets，含 `assets/asbres/ui/tarotbook/` 层级 | 旧「`read_str out of bounds` 不可降级 / 无可用 CAB」作废：明文 `grep` 找不到是因为 block 是 LZ4HC 压缩容器，字符串不是明文；改用 AnimeStudio.CLI 按索引 block 直读即可 | 人：确认是否接受由已导出组件重建 `wikiDialog.json` |
 | `DevUI_Page0`–`DevUI_Page7` 逐字正文 | 运行时叙事文本（静态 prefab 中只有占位符） | 已检查静态 prefab 与导出 JSON；正文不在解包范围内，**不自行编造** | 人：提供运行时文本 dump，或接受占位符呈现 |
 | `bookletPage → wikiDialog` / `bookletPage → talk` 迁移边不可达 | Lua binder 或 prefab 按钮组件中的显式绑定 | 已按节点名与 `states/_trace.json` 双向核对；按名字猜边违反 R-AMP-07，故不补 | 人：提供 binder 导出，或接受 `declaredButUnreachable` 标记 |
 | `click:term` / `click:mimi` 的 BLOCKED 状态 | 两个 click 事件的源码绑定点 | 已在 prefab 按钮组件与 Lua binder 中检索，无命中 | 人：确认是否接受标为 `declaredButUnreachable` |
+
+## 2026-12-10 素材根因修订（实测证据）
+
+旧结论「原始 block 只剩 4 个 / CAB 元数据损坏 / 4KB 切分 / 全盘无 global-metadata.dat」已被推翻。
+两个真源目录：`/Users/ntars/Temp/hsr-export-full`、`/Users/ntars/Temp/hsr-ui-extract-all`。
+
+| 项 | 实测值 |
+|---|---|
+| 原始 block | `StarRailGame-full/StarRail_Data/StreamingAssets/Asb/Windows/` 下 **9893 个 `.block` / 59 GB**；`asset_index.json` 涉及 83 个 block，**全部存在、0 缺失** |
+| block 结构 | `.block` = 多个 ENCR bundle 串联；每个 bundle 内含 `CAB-xxx` + `CAB-xxx.resS`（完整成对，resS 实测 0x3C7E0 = 247776 字节） |
+| DataOffset | `0x1000` 是 bundle 头 `flags:4` 的 padding-at-start **标准对齐**，不是切分——能正常解析的 CAB 同样如此 |
+| `global-metadata.dat` | `StarRail_Data/il2cpp_data/Metadata/global-metadata.dat`，**106 MB，已找到**（同目录另有 `startup-metadata.dat`） |
+| 出图链路 | AnimeStudio.CLI（本地编译 `AnimeStudio-src-35036/.../net10.0/AnimeStudio.CLI.dll`）Convert 已从原始 block 导出 **62 张 PNG**（`exports/convert-all`）；UnityPy 直读 4 个 CAB 全解出 **712×348** |
+| 贴图字节 | Raw 导出对象自洽：`128×128 BC7`、`m_CompleteImageSize=16384`、`m_StreamData.path=archive:/CAB-xxx/CAB-xxx.resS`、`size=16384` 精确匹配 |
+| 4 个 prefab | 索引命中 41/29/175/199 条，位于 `0c3c1fe8...` / `09cae973...`；`--types GameObject+MonoBehaviour --group_assets ByContainer` 已导出 1429/7157 assets |
+| 剩余卡点 | `archive:/CAB-xxx/CAB-xxx.resS` 虚拟路径未映射到 block 内存 stream → `Unable to read beyond the end of the stream`。**工具链 bug，非素材缺失** |
+
+```bash
+CLI=/Users/ntars/Temp/hsr-ui-extract-all/AnimeStudio-src-35036/AnimeStudio.CLI/bin/Release/net10.0/AnimeStudio.CLI.dll
+BLK=/Users/ntars/Temp/hsr-ui-extract-all/StarRailGame-full/StarRail_Data/StreamingAssets/Asb/Windows
+ls -1 "$BLK"/*.block | wc -l                       # 9893
+ls -lh /Users/ntars/Temp/hsr-ui-extract-all/StarRailGame-full/StarRail_Data/il2cpp_data/Metadata/global-metadata.dat
+dotnet "$CLI" "$BLK/a3886639b9f09fe9468ff7bfc2b02266.block" /tmp/blk-verify \
+  --game SR --export_type Convert --logger_flags Verbose 2>&1 | grep "Directory .* Info"
+```
 
 ## 复现命令
 

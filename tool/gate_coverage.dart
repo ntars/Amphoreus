@@ -272,7 +272,7 @@ void main(List<String> args) {
             'Texture2D $textureNum/$textureDenReal（${texturePct.toStringAsFixed(1)}%，差集见 texture_coverage.json）；'
             '材质定义 $materialNum/$materialDen（$materialPctStr%），'
             '材质**绑定** ${materialBound.$1}/${materialBound.$2}（$materialBoundStr%，'
-            '已知阻塞：m_Material 是 IL2CPP 脚本字段，缺 global-metadata.dat）'
+            '已知阻塞：m_Material 是 IL2CPP 脚本字段；global-metadata.dat 已找到，待转 typetree/dummy）'
         : '§0.4 #13 覆盖率低于声明值：${failures.join(',')}',
   );
 }

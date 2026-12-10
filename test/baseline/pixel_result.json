@@ -1,6 +1,6 @@
 {
  "schema": "amphoreus/pixel-baseline@2",
- "chromeVersion": "158.0.8127.89",
+ "chromeVersion": "158.0.8127.108",
  "viewport": [
   1920,
   1080
@@ -9,62 +9,62 @@
  "frozen": true,
  "states": {
   "entrance": {
-   "sha256": "f5158a2ffd4b733b24453004d436ca9114332a61609fd631a656c328775b6ecc",
-   "bytes": 848789,
+   "sha256": "bcb288450002978f55dc12afc5c6ce1ba8ee65380bc9ada20951ca0161bcfd2f",
+   "bytes": 822180,
    "width": 1920,
    "height": 1080
   },
   "catalog": {
-   "sha256": "6dfd4dc4ce583edeaaac8c8e454f559f69a722a4403e930dbad44eaac2b9ca54",
-   "bytes": 1068874,
+   "sha256": "a002cad4f1d324073380073f604e21bd1d1717416f58bcd39cb4337778f137da",
+   "bytes": 1154113,
    "width": 1920,
    "height": 1080
   },
   "bookletCover": {
-   "sha256": "0698eb50b3a815ec2d0286aee5bd2cbc55b0a7880e375cbb2fd060ff8aede231",
-   "bytes": 1233745,
+   "sha256": "37b4a98a0a3e8ea6e75471c3e1d575e5a547b4993bdb9bdd24d93442214409c6",
+   "bytes": 505547,
    "width": 1920,
    "height": 1080
   },
   "bookletPage": {
-   "sha256": "11a4db7540837b12f5c27c923f9ad8d596ed26954c52798c4872c56343986d67",
-   "bytes": 1233959,
+   "sha256": "3ca14c86a4669d4bbf6f556a5df46f6fde306677a13e8cd2fa874d71bc6fe664",
+   "bytes": 505876,
    "width": 1920,
    "height": 1080
   },
   "star": {
-   "sha256": "a51a13c38411c5ec68cdfa80f96ef7e8714c3a4f41668384d6c5927ed3794b0d",
-   "bytes": 736100,
+   "sha256": "5b07db2a2c12f3a464f9e319259242e33787d9e74ff13dc9d7d2b4f6a9dd69af",
+   "bytes": 224870,
    "width": 1920,
    "height": 1080
   },
   "talk": {
-   "sha256": "622de0220c09da4b2ac5cffa064be908d5655ba4cf2769dbe2b927af532a8839",
-   "bytes": 1677717,
+   "sha256": "a38cf877c24bec78fc9d7232023b93c2bc173a3529270b9c909daf5c9132432d",
+   "bytes": 920594,
    "width": 1920,
    "height": 1080
   },
   "wikiDialog": {
-   "sha256": "85cf6d953b104eb777f4142ad2d519301ebc1cb1f2869b59f3459263306d32db",
-   "bytes": 378125,
+   "sha256": "aecdcdd81aeef023f64fca33cd7ed7200493406128c9bbe623920c900736d39e",
+   "bytes": 271809,
    "width": 1920,
    "height": 1080
   },
   "wikiError": {
-   "sha256": "7041152a085a7587e23d6948c917032ec5ff07ddd622d73fad2c7f7280949532",
-   "bytes": 378112,
+   "sha256": "5d27992d9823e3bb819247688101e9c4702fdcadae587d1c506d48e6328a07f5",
+   "bytes": 271855,
    "width": 1920,
    "height": 1080
   },
   "mail": {
-   "sha256": "3b29665024313ebd9316530c90727709e4c7f0501abadf9727110eda6a76d7af",
-   "bytes": 868915,
+   "sha256": "961041a14ab384acf7d3de29ee819d7e67c9e514f216f58f84e7d09e9a340798",
+   "bytes": 301552,
    "width": 1920,
    "height": 1080
   },
   "reward": {
-   "sha256": "6390e458bab9617d5ce80a77fc26d79f8d9ab19db12ab4e6d31eb6deb7931c51",
-   "bytes": 1856035,
+   "sha256": "de546f0cb2b1a52a90181cc9a7878eda93e6db17306f0dee26dc464f622beffc",
+   "bytes": 1089578,
    "width": 1920,
    "height": 1080
   }

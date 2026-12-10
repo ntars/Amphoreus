@@ -56,11 +56,17 @@
 | ui/038c68…（34 材质 manifest） | 1220 | 0（纯素材包） | 0 | 0 |
 
 `UnityPy.load(path)` 与 `load_file(bytes)` 两种加载方式结果相同；
-放宽到 `read(check_read=False)` 后仍无脚本字段；全盘无 `global-metadata.dat`、
-无 typetree/dummy 目录；原始 block 只剩 4 个（目标 block 不在）。
+放宽到 `read(check_read=False)` 后仍无脚本字段。旧记录「全盘无 `global-metadata.dat`、
+原始 block 只剩 4 个」已于 2026-12-10 推翻（见下）。
 
-结论已登记 `docs/BLOCKED.md`：要补这层关联，需要 `global-metadata.dat`
-或 AssetRipper 导出的完整游戏目录。
+### 2026-12-10 修订：素材已找到
+
+- **`global-metadata.dat` 已找到**：`/Users/ntars/Temp/hsr-ui-extract-all/StarRailGame-full/StarRail_Data/il2cpp_data/Metadata/global-metadata.dat`（106 MB，同目录另有 `startup-metadata.dat`）。
+- **原始 block 9893 个 / 59 GB**：`StarRailGame-full/StarRail_Data/StreamingAssets/Asb/Windows/`，`asset_index.json` 涉及 83 个 block 全部存在、0 缺失。
+- 剩余缺口不是文件，而是把 metadata 转成 UnityPy 可读 typetree/dummy DLL 的步骤（如 Il2CppDumper）。
+  `img.material` 仍为 0 直到这一步完成。
+
+结论已登记 `docs/BLOCKED.md`：要补这层关联，先把已找到的 `global-metadata.dat` 转成 typetree/dummy。
 
 ### 为什么还不是 A 级
 

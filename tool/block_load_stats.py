@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 """逐 block 统计 CAB 加载成功率，把 243 个 UI 贴图缺口分成两类。
 
-上一轮定位到根因是「部分 CAB 元数据损坏」（`read_str out of bounds`），但只有 3 个
-block 有实测数。这脚本跑满全部 block，产出两类口径：
+2026-12-10 修订：旧结论「部分 CAB 元数据损坏 / 需要完整 bundle」已被推翻。
+`data_offset=4096` 是 bundle 头 `flags:4` 的 padding-at-start 标准对齐，不是切分；
+完整素材在 `Asb/Windows`（9893 block / 59 GB），每个 bundle 内含 CAB + 完整 resS。
+实际卡点是 `archive:/CAB-xxx/CAB-xxx.resS` 虚拟路径未映射到 block 内存 stream。
+
+本脚本仍按当前 SRC（`hsr-export-full`，已切分残留）统计，用于维持既有覆盖率口径；
+统计结果不再作为「素材损坏」的证据。
 
 - `loadFail`：CAB 加载失败数。这些 CAB 里装了什么看不到，是「可能补回」的部分。
 - `pidNotInOk`：目标 pathId 在**所有能加载的 CAB** 里都找不到。这说明对象要么在失败的
   CAB 里，要么本地这批 CAB 跟 `asset_index`（来自 sqlite）压根不是同一版本。
 
-两者处置不同：前者需要完整 bundle 重新导出，后者说明索引与本地素材错版。
+两者处置不同：`loadFail` 多为 `archive:/` 路径映射问题（原始 bundle 素材完整），
+`pidNotInOk` 需核对索引与当前导出集是否同版。
 
 输出 `build/block_load_stats.json`。
 """
