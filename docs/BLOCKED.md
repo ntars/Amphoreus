@@ -20,6 +20,7 @@
 | `DevUI_Page0`–`DevUI_Page7` 逐字正文 | 运行时叙事文本（静态 prefab 中只有占位符） | 已检查静态 prefab 与导出 JSON；正文不在解包范围内，**不自行编造** | 人：提供运行时文本 dump，或接受占位符呈现 |
 | `bookletPage → wikiDialog` / `bookletPage → talk` 迁移边不可达 | Lua binder 或 prefab 按钮组件中的显式绑定 | 已按节点名与 `states/_trace.json` 双向核对；按名字猜边违反 R-AMP-07，故不补 | 人：提供 binder 导出，或接受 `declaredButUnreachable` 标记 |
 | `click:term` / `click:mimi` 的 BLOCKED 状态 | 两个 click 事件的源码绑定点 | 已在 prefab 按钮组件与 Lua binder 中检索，无命中 | 人：确认是否接受标为 `declaredButUnreachable` |
+| 39 个 clip 的源头曲线交叉验证 | `build/clips/*.json`（导出产物，不入库）在本机为空；源头是压缩 block 容器，需整条解包链才能重建 | 已排除「数据被改成 `verified`」：`anim_clips.json` 的 39 条与本文档 enriched 记录一致；`app/data/anim/clips/*.json` 仍带 Hermite 切线（`inSlope/outSlope`）；把状态降级成 `noSource` 能让 `gate_anim` 变绿但会抹掉已验记录，故不做 | 人：解包原始 block 后重跑 `tool/export_mhy_clip.py` + `tool/verify_anim_curves.py --write`，或接受 `gate_anim` 长期 ENV |
 
 ## 2026-12-10 素材根因修订（实测证据）
 

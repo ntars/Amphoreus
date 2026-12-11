@@ -64,6 +64,20 @@ void main(List<String> args) {
 
   final String only = cli.option('clip');
   final double threshold = double.tryParse(cli.option('threshold', '0.1')) ?? 0.1;
+  // `build/clips` 是导出产物（`.gitignore` 里，只活在解包完成的机器上）。
+  // 整个目录为空说明源头还没解包；这种时候任何 `verified` 都找不到源文件，
+  // 那是**环境缺口**，不是「39 个 clip 伪造」。旧逻辑把他们全算进 `forged`，
+  // 于是 `build/` 被清一次就会印出一条「标了 verified 但源头算不出」的假指控
+  // ——真正伪造和「机器上没解包」被压成同一个结论。
+  // 这里改成退出码 2（gate_all 有第三态：环境未就绪），不会变成 PASS：
+  // 删掉 `build/clips` 依旧拿不到绿灯，只是措辞如实。
+  final Directory srcDir = Directory('${root.path}/build/clips');
+  final bool srcEmpty = !srcDir.existsSync() ||
+      srcDir
+          .listSync()
+          .whereType<File>()
+          .where((File f) => f.path.endsWith('.json'))
+          .isEmpty;
   double worst = 0;
   int compared = 0;
   int missingSource = 0;
@@ -115,6 +129,14 @@ void main(List<String> args) {
       // 所以 `verified` 必须能被源头交叉验证——`build/clips/<name>.json`
       // 真的存在，且真的有 `floatCurves`。
       final File srcFile = File('${root.path}/build/clips/$clip.json');
+      // 目录整体为空 → 环境缺口，交给退出码 2；只有「目录在、这个 clip 的源不在」
+      // 才算伪造（那才是数据被改过的证据）。
+      if (srcEmpty) {
+        cli.environmentError(
+            'build/clips 为空：源头导出产物不在本机（需先解包原始 block 再跑 '
+            'tool/export_mhy_clip.py），$clip 等 verifyStatus=verified 的条目'
+            '无从交叉验证；这不是伪造');
+      }
       // 用文本判据而不是 `jsonDecode`：这些源文件动辄几十万字符，
       // 逐个解析既慢又容易在大文件上出岔子（第一版用 jsonDecode，
       // 12 个明明有 83 条 floatCurves 的 clip 被判成「源头算不出」）。

@@ -325,11 +325,18 @@ class NodePainter extends CustomPainter {
     }
 
     if (usable) {
+      // alpha 归零的节点（`inactive` / `alpha=0`）直接不画。贴图自 `cd94850` 之后
+      // 改回 `srcOver` + 不透明白入层，没有哪一层再替它乘 0，必须在这里挡掉，
+      // 否则隐藏节点会整片画出来。
+      if (alpha <= 0.004) return;
       final Color tintColor = _parseColor(img.color, alpha);
+      // 贴图本身必须用 `srcOver` + 不透明白：`saveLayer` 之后层内 dest 是透明的，
+      // `modulate`（= 源 × 目标）在这里等于「贴图 × 透明」，整张图算成透明，
+      // 十态探针只剩文字。着色与最终 alpha 一律交给层末那个着色矩形。
       final Paint p = Paint()
         ..filterQuality = FilterQuality.medium
-        ..color = tintColor
-        ..blendMode = BlendMode.modulate;
+        ..color = const Color(0xFFFFFFFF)
+        ..blendMode = BlendMode.srcOver;
       // 着色必须和贴图待在**同一个隔离层**里：`saveLayer` 之后层内 dest 是这张贴图，
       // 此时 `srcIn`（mask：用贴图 alpha 当遮罩填色）与 `modulate`（color：顶点色 ×
       // 贴图 RGB）才等价于 Unity `Image.color`。此前 saveLayer 只包了 drawRect，
@@ -364,7 +371,9 @@ class NodePainter extends CustomPainter {
           canvas.drawRect(
               rect,
               Paint()
-                ..color = _parseColor(img.color, 1.0)
+                // 着色矩形必须带上 alpha：贴图按不透明入层，透明度只剩这一处能乘。
+                // 这里曾写死 1.0，等于把 `Image.color.a` 丢掉。
+                ..color = tintColor
                 ..blendMode =
                     img.tint == 'mask' ? BlendMode.srcIn : BlendMode.modulate);
           canvas.restore();
@@ -457,11 +466,13 @@ class NodePainter extends CustomPainter {
         );
       }
       if (needsTint) {
-        final Color tintRgb = _parseColor(img.color, 1.0);
+        // 同上：alpha 只能由这个着色矩形承担，贴图本身是不透明入层的。
+        // 曾经在这里再乘一次 `img.color` 的 RGB（`modulate` 已经乘过一遍），
+        // 有色着色会被平方，颜色偏暗；用同一份 `tintColor` 只乘一次。
         canvas.drawRect(
           rect,
           Paint()
-            ..color = tintRgb
+            ..color = tintColor
             ..blendMode =
                 img.tint == 'mask' ? BlendMode.srcIn : BlendMode.modulate,
         );

@@ -136,6 +136,10 @@ Future<void> main(List<String> args) async {
 
     // --fail-fast：遇到第一个 FAIL 立即退出。
     if (failFast && !ok) {
+      // 环境未就绪（退出码 2）不是断言失败：`gate_anim` 在源头未解包时就是这一态。
+      // 以前这里一律打印 `FAIL` 且丢掉 `detail`，于是「缺素材」和「数据造假」
+      // 在终端上长得一模一样，排障全靠猜。
+      final bool isEnv = result.exitCode == 2;
       final String err = (result.stderr as String).trim();
       if (err.isNotEmpty) stderr.writeln('  stderr: $err');
       final String body = metrics.entries
@@ -143,7 +147,12 @@ Future<void> main(List<String> args) async {
           .join(' ');
       // 同名脚本带不同参数时打上参数，否则两行 gate_seed 无法区分。
       final String label = extra.isEmpty ? gate : '$gate ${extra.join(' ')}';
-      stdout.writeln('${ok ? 'PASS' : 'FAIL'} $label${body.isEmpty ? '' : ' $body'}');
+      final String? hitDetail = payload?['detail'] as String?;
+      stdout.writeln(
+        '${isEnv ? 'ENV' : 'FAIL'} $label'
+        '${body.isEmpty ? '' : ' $body'}'
+        '${hitDetail == null ? '' : ' detail=$hitDetail'}',
+      );
       if (json) {
         stdout.writeln(jsonEncode(<String, Object?>{
           'gate': 'gate_all',
@@ -153,11 +162,14 @@ Future<void> main(List<String> args) async {
           'environmentFailures': envFailed,
           'results': rows,
           'failFast': true,
+          'environment': isEnv,
         }));
       } else {
-        stdout.writeln('FAILED (fail-fast) gates=${_order.length} failed=1');
+        stdout.writeln(isEnv
+            ? 'ENV (fail-fast) gates=${_order.length} env=$envFailed'
+            : 'FAILED (fail-fast) gates=${_order.length} failed=1');
       }
-      exit(1);
+      exit(isEnv ? 2 : 1);
     }
 
     final String? detail = payload?['detail'] as String?;
@@ -188,15 +200,18 @@ Future<void> main(List<String> args) async {
   if (json) {
     stdout.writeln(jsonEncode(<String, Object?>{
       'gate': 'gate_all',
-      'ok': failed == 0,
+      'ok': failed == 0 && envFailed == 0,
       'gates': _order.length,
       'failed': failed,
       'environmentFailures': envFailed,
       'results': rows,
     }));
   } else {
+    // 全绿才算 `ALL PASS`；有环境缺口时打 `ENV`（此前会印 `ALL PASS … env=1`
+    // 然后退出 2——文字说通过、退出码说没通过）。
     stdout.writeln(
-      '${failed == 0 ? 'ALL PASS' : 'FAILED'} gates=${_order.length} failed=$failed'
+      '${failed > 0 ? 'FAILED' : (envFailed > 0 ? 'ENV' : 'ALL PASS')} '
+      'gates=${_order.length} failed=$failed'
       '${envFailed > 0 ? ' env=$envFailed' : ''}',
     );
   }
