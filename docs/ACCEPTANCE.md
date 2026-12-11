@@ -45,7 +45,7 @@ M6 的 12.1% 贴着下限。这不是「达标就完事」——手册 §0.6.2 �
 | `gate_acceptance` | 0A.6 防改门禁 | `files=66 gateScripts=26 problems=0` |
 | `gate_assets` | R-AMP-04 | `manifests=250 missing=0` |
 | `gate_screenshots` | R-AMP-14 / R-AMP-03 | `traced=235 violations=0 trackedAssets=0` |
-| `gate_version` | R-AMP-02 | `version=0.0.1 checkedFiles=3 problems=0` |
+| `gate_version` | R-AMP-02 | `version=1.0.0 checkedFiles=3 problems=0` |
 | `gate_canon` | R-AMP-22 | `collections=18 canon=5 wiki=7 design=6 sources=10` |
 | `gate_handoff` | R-AMP-20 | `sections=4 commands=2 quantified=true` |
 | `gate_lint` | §16.1 | `prints=0 todoUnregistered=0 analyze=clean` |

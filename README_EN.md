@@ -1,6 +1,6 @@
 # Amphoreus · "As I Have Written"
 
-![version](https://img.shields.io/badge/version-0.0.1-blue)
+![version](https://img.shields.io/badge/version-1.0.0-blue)
 ![platform](https://img.shields.io/badge/platform-Web%20(Flutter)-blue)
 
 A Web recreation of the "As I Have Written" interface (the "ten states"), plus a seedable,
