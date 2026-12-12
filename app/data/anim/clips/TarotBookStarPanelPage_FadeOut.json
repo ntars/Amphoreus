@@ -1,223 +1,267 @@
 {
- "name": "TarotBookStarPanelPage_FadeOut",
- "source": "TarotBookStarPanelPage_FadeOut.anim",
- "duration": 1,
- "sampleRate": 60,
- "loop": false,
- "curves": [
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent",
-   "classId": 225,
-   "keyframes": [
+  "name": "TarotBookStarPanelPage_FadeOut",
+  "source": "TarotBookStarPanelPage_FadeOut.anim",
+  "duration": 1,
+  "sampleRate": 60,
+  "loop": false,
+  "curves": [
     {
-     "t": 0.23333333,
-     "v": 1
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.23333333,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.36666667,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.36666667,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel1/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel10/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel11/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel12/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel2/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel3/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel4/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel5/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel6/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel7/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel8/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel9/Progress",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_IsActive",
-   "path": "Root/CenterPanel/Content/StarContentEff/ParticleOpen",
-   "classId": 1,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_IsActive",
-   "path": "Root/CenterPanel/Content/StarContent",
-   "classId": 1,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Outside/BtnBack",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel1/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.21666667,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Outside/PageInfo",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel10/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.21666667,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_AnchoredPosition.x",
-   "path": "Outside/PageInfo",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 0
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel11/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.21666667,
-     "v": -10
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel12/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel2/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel3/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel4/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel5/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel6/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel7/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel8/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/CenterPanel/Content/StarContent/StoryStarPanel9/Progress",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_IsActive",
+      "path": "Root/CenterPanel/Content/StarContentEff/ParticleOpen",
+      "classId": 1,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 0,
+          "inSlope": 0,
+          "outSlope": 0
+        }
+      ]
+    },
+    {
+      "attribute": "m_IsActive",
+      "path": "Root/CenterPanel/Content/StarContent",
+      "classId": 1,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0,
+          "outSlope": 0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Outside/BtnBack",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.21666667,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Outside/PageInfo",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.21666667,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_AnchoredPosition.x",
+      "path": "Outside/PageInfo",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.21666667,
+          "v": -10,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }

@@ -1,413 +1,531 @@
 {
- "name": "TarotBookBookletPage_FadeIn3",
- "source": "TarotBookBookletPage_FadeIn3.anim",
- "duration": 3.8,
- "sampleRate": 60,
- "loop": false,
- "curves": [
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/FunctionPanel",
-   "classId": 225,
-   "keyframes": [
+  "name": "TarotBookBookletPage_FadeIn3",
+  "source": "TarotBookBookletPage_FadeIn3.anim",
+  "duration": 3.8,
+  "sampleRate": 60,
+  "loop": false,
+  "curves": [
     {
-     "t": 1.6333333,
-     "v": 0
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/FunctionPanel",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.6333333,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.2833333,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 2.2833333,
-     "v": 1
+      "attribute": "m_AnchoredPosition.x",
+      "path": "Root/PanelContent/FunctionPanel/Root",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 1.1,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.0833333,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 3.5166667,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_SizeDelta.x",
+      "path": "Root/PanelContent/FunctionPanel/Root",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 1.1,
+          "v": -64,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.0833333,
+          "v": -32.323578,
+          "inSlope": 26.48276,
+          "outSlope": 26.48276
+        },
+        {
+          "t": 3.5166667,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.4166666,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.7166667,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_AnchoredPosition.y",
+      "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 0.98333335,
+          "v": -77,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.0333333,
+          "v": -5.2750854,
+          "inSlope": 8.85329,
+          "outSlope": 8.85329
+        },
+        {
+          "t": 3.3666666,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/BtnPanel",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.4,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.25,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.6,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.6166666,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_AnchoredPosition.x",
+      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 0.85,
+          "v": -100,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.1666666,
+          "v": -20,
+          "inSlope": 74.9991,
+          "outSlope": 74.9991
+        },
+        {
+          "t": 1.3833333,
+          "v": -10.000122,
+          "inSlope": 43.125107,
+          "outSlope": 43.125107
+        },
+        {
+          "t": 1.7,
+          "v": 3.000061,
+          "inSlope": 8.275694,
+          "outSlope": 8.275694
+        },
+        {
+          "t": 2.8333333,
+          "v": 6,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_AnchoredPosition.y",
+      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 5.000124,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.4,
+          "v": 5.000124,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.1666666,
+          "v": 5.0001183,
+          "inSlope": -2.3e-05,
+          "outSlope": -2.3e-05
+        },
+        {
+          "t": 1.3833333,
+          "v": 5.0000496,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.7,
+          "v": 5.000101,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Color.a",
+      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
+      "classId": 114,
+      "keyframes": [
+        {
+          "t": 1.1666666,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.3833333,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.1666666,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.8666666,
+          "v": 0.2,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/AbovePage",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.5,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2,
+          "v": 0.2642669,
+          "inSlope": 0.606061,
+          "outSlope": 0.606061
+        },
+        {
+          "t": 3.15,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.5,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.9833333,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/BookShadow",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.48333332,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 3.5166667,
+          "v": 0.15,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.4,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.41666666,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 3.15,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 3.8,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Color.a",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
+      "classId": 114,
+      "keyframes": [
+        {
+          "t": 1.1333333,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Color.a",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
+      "classId": 114,
+      "keyframes": [
+        {
+          "t": 1.1333333,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Color.a",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
+      "classId": 114,
+      "keyframes": [
+        {
+          "t": 0.48333332,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 1.6666666,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.7,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Enabled",
+      "path": "Root/PanelContent/MainBookPanel",
+      "classId": 320,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 0,
+          "inSlope": 0,
+          "outSlope": 0
+        },
+        {
+          "t": 0.3,
+          "v": 1,
+          "inSlope": 0,
+          "outSlope": 0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Outside/BtnBack",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.85,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.4333333,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Outside/BtnClose",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.85,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.4333333,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "Outside/PageInfo",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.8666667,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.4166666,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_AnchoredPosition.x",
+      "path": "Outside/PageInfo",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 0.8833333,
+          "v": -80,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 1.6,
+          "v": -10.180716,
+          "inSlope": 23.722061,
+          "outSlope": 23.722061
+        },
+        {
+          "t": 2.6,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     }
-   ]
-  },
-  {
-   "attribute": "m_AnchoredPosition.x",
-   "path": "Root/PanelContent/FunctionPanel/Root",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 1.1,
-     "v": 0
-    },
-    {
-     "t": 2.0833333,
-     "v": 0
-    },
-    {
-     "t": 3.5166667,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_SizeDelta.x",
-   "path": "Root/PanelContent/FunctionPanel/Root",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 1.1,
-     "v": -64
-    },
-    {
-     "t": 2.0833333,
-     "v": -32.323578
-    },
-    {
-     "t": 3.5166667,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 1.4166666,
-     "v": 0
-    },
-    {
-     "t": 1.7166667,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_AnchoredPosition.y",
-   "path": "Root/PanelContent/MainBookPanel/BookTabPanel",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 0.98333335,
-     "v": -77
-    },
-    {
-     "t": 2.0333333,
-     "v": -5.2750854
-    },
-    {
-     "t": 3.3666666,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/BtnPanel",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 1.4,
-     "v": 0
-    },
-    {
-     "t": 2.25,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/BtnPanel/BtnReset",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 1.6,
-     "v": 0
-    },
-    {
-     "t": 2.6166666,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_AnchoredPosition.x",
-   "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 0.85,
-     "v": -100
-    },
-    {
-     "t": 1.1666666,
-     "v": -20
-    },
-    {
-     "t": 1.3833333,
-     "v": -10.000122
-    },
-    {
-     "t": 1.7,
-     "v": 3.000061
-    },
-    {
-     "t": 2.8333333,
-     "v": 6
-    }
-   ]
-  },
-  {
-   "attribute": "m_AnchoredPosition.y",
-   "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 5.000124
-    },
-    {
-     "t": 0.4,
-     "v": 5.000124
-    },
-    {
-     "t": 1.1666666,
-     "v": 5.0001183
-    },
-    {
-     "t": 1.3833333,
-     "v": 5.0000496
-    },
-    {
-     "t": 1.7,
-     "v": 5.000101
-    }
-   ]
-  },
-  {
-   "attribute": "m_Color.a",
-   "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco",
-   "classId": 114,
-   "keyframes": [
-    {
-     "t": 1.1666666,
-     "v": 0
-    },
-    {
-     "t": 1.3833333,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/Frame/BackItemDeco/Shadow",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 1.1666666,
-     "v": 0
-    },
-    {
-     "t": 2.8666666,
-     "v": 0.2
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/AbovePage",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 1.5,
-     "v": 0
-    },
-    {
-     "t": 2,
-     "v": 0.2642669
-    },
-    {
-     "t": 3.15,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/BookPage",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 1.5,
-     "v": 0
-    },
-    {
-     "t": 2,
-     "v": 0
-    },
-    {
-     "t": 2.9833333,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/BookShadow",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.48333332,
-     "v": 0
-    },
-    {
-     "t": 3.5166667,
-     "v": 0.15
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.4,
-     "v": 0
-    },
-    {
-     "t": 0.41666666,
-     "v": 1
-    },
-    {
-     "t": 3.15,
-     "v": 1
-    },
-    {
-     "t": 3.8,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_Color.a",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Left/Pattern",
-   "classId": 114,
-   "keyframes": [
-    {
-     "t": 1.1333333,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_Color.a",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/Pattern",
-   "classId": 114,
-   "keyframes": [
-    {
-     "t": 1.1333333,
-     "v": 0
-    }
-   ]
-  },
-  {
-   "attribute": "m_Color.a",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Right/SpinePge",
-   "classId": 114,
-   "keyframes": [
-    {
-     "t": 0.48333332,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Root/PanelContent/MainBookPanel/PagePanel/PageFrame/Shadow",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 1.6666666,
-     "v": 0
-    },
-    {
-     "t": 2.7,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Enabled",
-   "path": "Root/PanelContent/MainBookPanel",
-   "classId": 320,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 0
-    },
-    {
-     "t": 0.3,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Outside/BtnBack",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.85,
-     "v": 0
-    },
-    {
-     "t": 1.4333333,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Outside/BtnClose",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.85,
-     "v": 0
-    },
-    {
-     "t": 1.4333333,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "Outside/PageInfo",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.8666667,
-     "v": 0
-    },
-    {
-     "t": 1.4166666,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_AnchoredPosition.x",
-   "path": "Outside/PageInfo",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 0.8833333,
-     "v": -80
-    },
-    {
-     "t": 1.6,
-     "v": -10.180716
-    },
-    {
-     "t": 2.6,
-     "v": 0
-    }
-   ]
-  }
- ]
+  ]
 }

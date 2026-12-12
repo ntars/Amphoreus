@@ -145,8 +145,10 @@ void main(List<String> args) {
       bool sourceComputable = false;
       if (srcFile.existsSync()) {
         final String body = srcFile.readAsStringSync();
+        // AnimeStudio CLI 导出用 `m_FloatCurves`（带 m_ 前缀），
+        // 旧 export_mhy_clip.py 用 `floatCurves`。两种格式都认。
         sourceComputable =
-            RegExp(r'"floatCurves"\s*:\s*\[\s*\{').hasMatch(body);
+            RegExp(r'"(m_)?[Ff]loatCurves"\s*:\s*\[\s*\{').hasMatch(body);
       }
       if (!sourceComputable) {
         forged.add(clip);

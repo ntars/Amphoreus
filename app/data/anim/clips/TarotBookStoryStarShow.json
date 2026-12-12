@@ -1,39 +1,47 @@
 {
- "name": "TarotBookStoryStarShow",
- "source": "TarotBookStoryStarShow.anim",
- "duration": 2,
- "sampleRate": 60,
- "loop": false,
- "curves": [
-  {
-   "attribute": "m_Alpha",
-   "path": "Frame",
-   "classId": 225,
-   "keyframes": [
+  "name": "TarotBookStoryStarShow",
+  "source": "TarotBookStoryStarShow.anim",
+  "duration": 2,
+  "sampleRate": 60,
+  "loop": false,
+  "curves": [
     {
-     "t": 0,
-     "v": 0
+      "attribute": "m_Alpha",
+      "path": "Frame",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.15,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.15,
-     "v": 1
+      "attribute": "m_IsActive",
+      "path": "Eff",
+      "classId": 1,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 1,
+          "inSlope": 0,
+          "outSlope": 0
+        },
+        {
+          "t": 2,
+          "v": 0,
+          "inSlope": 0,
+          "outSlope": 0
+        }
+      ]
     }
-   ]
-  },
-  {
-   "attribute": "m_IsActive",
-   "path": "Eff",
-   "classId": 1,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 1
-    },
-    {
-     "t": 2,
-     "v": 0
-    }
-   ]
-  }
- ]
+  ]
 }

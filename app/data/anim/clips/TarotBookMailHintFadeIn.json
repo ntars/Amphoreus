@@ -1,54 +1,66 @@
 {
- "name": "TarotBookMailHintFadeIn",
- "source": "TarotBookMailHintFadeIn.anim",
- "duration": 1,
- "sampleRate": 60,
- "loop": false,
- "curves": [
-  {
-   "attribute": "m_Alpha",
-   "path": "IconPanel",
-   "classId": 225,
-   "keyframes": [
+  "name": "TarotBookMailHintFadeIn",
+  "source": "TarotBookMailHintFadeIn.anim",
+  "duration": 1,
+  "sampleRate": 60,
+  "loop": false,
+  "curves": [
     {
-     "t": 0,
-     "v": 0
+      "attribute": "m_Alpha",
+      "path": "IconPanel",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.18333334,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.18333334,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "BtnGo",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.18333334,
-     "v": 0
+      "attribute": "m_Alpha",
+      "path": "BtnGo",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.18333334,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.4,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.4,
-     "v": 1
+      "attribute": "_TargetAlpha",
+      "path": "IconPanel/EffLoop",
+      "classId": 114,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.11666667,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     }
-   ]
-  },
-  {
-   "attribute": "_TargetAlpha",
-   "path": "IconPanel/EffLoop",
-   "classId": 114,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": 0
-    },
-    {
-     "t": 0.11666667,
-     "v": 1
-    }
-   ]
-  }
- ]
+  ]
 }

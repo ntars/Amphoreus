@@ -1,79 +1,107 @@
 {
- "name": "TarotBookRealMainPageIcon_Loop5",
- "source": "TarotBookRealMainPageIcon_Loop5.anim",
- "duration": 5.5,
- "sampleRate": 60,
- "loop": true,
- "curves": [
-  {
-   "attribute": "m_AnchoredPosition.x",
-   "path": "Icon2",
-   "classId": 224,
-   "keyframes": [
+  "name": "TarotBookRealMainPageIcon_Loop5",
+  "source": "TarotBookRealMainPageIcon_Loop5.anim",
+  "duration": 5.5,
+  "sampleRate": 60,
+  "loop": true,
+  "curves": [
     {
-     "t": 0,
-     "v": 2.7398639
+      "attribute": "m_AnchoredPosition.x",
+      "path": "Icon2",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": 2.7398639,
+          "inSlope": -0.109409,
+          "outSlope": -0.109409
+        },
+        {
+          "t": 1.1666666,
+          "v": -1.0936584,
+          "inSlope": -10.54615,
+          "outSlope": -10.54615
+        },
+        {
+          "t": 1.9,
+          "v": -4.7748375,
+          "inSlope": 2.132497,
+          "outSlope": 2.132497
+        },
+        {
+          "t": 2.6833334,
+          "v": 4.7105436,
+          "inSlope": 5.263042,
+          "outSlope": 5.263042
+        },
+        {
+          "t": 2.7666667,
+          "v": 5.5,
+          "inSlope": 14.17234,
+          "outSlope": 14.17234
+        },
+        {
+          "t": 3.7,
+          "v": 5.4036365,
+          "inSlope": -0.412987,
+          "outSlope": -0.412987
+        },
+        {
+          "t": 5.5,
+          "v": 2.7398639,
+          "inSlope": -0.109409,
+          "outSlope": -0.109409
+        }
+      ]
     },
     {
-     "t": 1.1666666,
-     "v": -1.0936584
-    },
-    {
-     "t": 1.9,
-     "v": -4.7748375
-    },
-    {
-     "t": 2.6833334,
-     "v": 4.7105436
-    },
-    {
-     "t": 2.7666667,
-     "v": 5.5
-    },
-    {
-     "t": 3.7,
-     "v": 5.4036365
-    },
-    {
-     "t": 5.5,
-     "v": 2.7398639
+      "attribute": "m_AnchoredPosition.y",
+      "path": "Icon2",
+      "classId": 224,
+      "keyframes": [
+        {
+          "t": 0,
+          "v": -0.57768303,
+          "inSlope": -0.272672,
+          "outSlope": -0.272672
+        },
+        {
+          "t": 1.1666666,
+          "v": -3.3,
+          "inSlope": 2.452406,
+          "outSlope": 2.452406
+        },
+        {
+          "t": 1.9,
+          "v": 1.8896224,
+          "inSlope": 10.552902,
+          "outSlope": 10.552902
+        },
+        {
+          "t": 2.6833334,
+          "v": 2.2689314,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 2.7666667,
+          "v": 2.1,
+          "inSlope": -3.160013,
+          "outSlope": -3.160013
+        },
+        {
+          "t": 3.7,
+          "v": 0.64039457,
+          "inSlope": -2.05884,
+          "outSlope": -2.05884
+        },
+        {
+          "t": 5.5,
+          "v": -0.57768303,
+          "inSlope": -0.272672,
+          "outSlope": -0.272672
+        }
+      ]
     }
-   ]
-  },
-  {
-   "attribute": "m_AnchoredPosition.y",
-   "path": "Icon2",
-   "classId": 224,
-   "keyframes": [
-    {
-     "t": 0,
-     "v": -0.57768303
-    },
-    {
-     "t": 1.1666666,
-     "v": -3.3
-    },
-    {
-     "t": 1.9,
-     "v": 1.8896224
-    },
-    {
-     "t": 2.6833334,
-     "v": 2.2689314
-    },
-    {
-     "t": 2.7666667,
-     "v": 2.1
-    },
-    {
-     "t": 3.7,
-     "v": 0.64039457
-    },
-    {
-     "t": 5.5,
-     "v": -0.57768303
-    }
-   ]
-  }
- ]
+  ]
 }

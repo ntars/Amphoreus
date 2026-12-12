@@ -152,8 +152,8 @@
   "sourceFile": "anim/clips/TarotBookBookletPage_FadeIn.json",
   "sourceHash": "9bd8c3047dc737302587a303b0f18a43a09d1eae6e093775dccd191545153f69",
   "frames": 57,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0001,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookBookletPage_FadeIn3",
@@ -164,8 +164,8 @@
   "sourceFile": "anim/clips/TarotBookBookletPage_FadeIn3.json",
   "sourceHash": "947919ca3b6146160fdb41499fb54cff632edb733453c01279bee2065bc692f8",
   "frames": 59,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0001,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookBookletPage_FadeOut",
@@ -176,8 +176,8 @@
   "sourceFile": "anim/clips/TarotBookBookletPage_FadeOut.json",
   "sourceHash": "ad522b6c0e4f77e12462af4ceaf3ab801241678062b0c937722e8d76c60a3476",
   "frames": 37,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookBookletTopBtn_FadeIn",
@@ -200,8 +200,8 @@
   "sourceFile": "anim/clips/TarotBookBottomGoToHintFadeIn.json",
   "sourceHash": "33cdef06c543e7803dc2b9f13db7d459f52a107f108179c7b7661c78961aefd6",
   "frames": 9,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookCardLevelUp0",
@@ -266,7 +266,7 @@
  {
   "name": "TarotBookCardLevelUp2to3",
   "curves": 94,
-  "keyframes": 252,
+  "keyframes": 276,
   "duration": 3.0,
   "loop": false,
   "sourceFile": "anim/clips/TarotBookCardLevelUp2to3.json",
@@ -290,7 +290,7 @@
  {
   "name": "TarotBookCardLevelUp3to4",
   "curves": 93,
-  "keyframes": 167,
+  "keyframes": 158,
   "duration": 3.0,
   "loop": false,
   "sourceFile": "anim/clips/TarotBookCardLevelUp3to4.json",
@@ -314,7 +314,7 @@
  {
   "name": "TarotBookCardLevelUp4to5",
   "curves": 95,
-  "keyframes": 219,
+  "keyframes": 187,
   "duration": 3.0,
   "loop": false,
   "sourceFile": "anim/clips/TarotBookCardLevelUp4to5.json",
@@ -476,8 +476,8 @@
   "sourceFile": "anim/clips/TarotBookMailHintFadeIn.json",
   "sourceHash": "8ced9a3f5d4b0a4262b0d97f2f9cb18f09166388540f27646eb5cb84d7c821a1",
   "frames": 6,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookMailHintLoop",
@@ -488,8 +488,8 @@
   "sourceFile": "anim/clips/TarotBookMailHintLoop.json",
   "sourceHash": "f00a495803c2187f37f714ef39a92fb72cd77458cca768f232b5416957aed2ce",
   "frames": 6,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookMainEntrancePage_FadeIn3",
@@ -536,8 +536,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainFunctionDownloadHint.json",
   "sourceHash": "1b619f1d132c18ad49950b2ceaa0cc9088ee1be93d4698a2b49a9064faa7d3a3",
   "frames": 8,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainFunctionSetupHint",
@@ -548,8 +548,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainFunctionSetupHint.json",
   "sourceHash": "05dc5c8aa79c85f7d46fdb530a9995f8a9eb7846e173038cdfe7fa762b2827f9",
   "frames": 17,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPageIcon_Loop1",
@@ -560,8 +560,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPageIcon_Loop1.json",
   "sourceHash": "99bdca6720b73c7ee511f41ad61b91e5f2d3e11b4180727c6c590d5aa5984c7e",
   "frames": 39,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPageIcon_Loop3",
@@ -572,8 +572,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPageIcon_Loop3.json",
   "sourceHash": "ee47432f3b0cede908874a173fa4afa4bb4e4607c0ccf28199994ad8165b27ae",
   "frames": 68,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPageIcon_Loop4",
@@ -584,8 +584,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPageIcon_Loop4.json",
   "sourceHash": "e5fdaaccb5bd2a8f46d092fd23ad2266098b28b9afa39959fa3a6dee4945e54f",
   "frames": 49,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPageIcon_Loop5",
@@ -596,8 +596,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPageIcon_Loop5.json",
   "sourceHash": "1c604c8f21b2ee1849cda16d23d78175d3b74c40729196c984349ffa811b555c",
   "frames": 14,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPageIcon_Loop6",
@@ -608,8 +608,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPageIcon_Loop6.json",
   "sourceHash": "317bb20d6805e68abd9ba110d0c358067760d4930e7733b86849e594720d411f",
   "frames": 21,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPage_FadeIn",
@@ -620,8 +620,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPage_FadeIn.json",
   "sourceHash": "9897deed98e4a96a10f1109d94a563eff3224c0900c4b9ce18cfa598f6b0183e",
   "frames": 115,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPage_FadeIn3",
@@ -632,8 +632,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPage_FadeIn3.json",
   "sourceHash": "6e03c40e6f1c095e8eacfdede8b8d0c0e29553f89a16c8127b946e2e594ded9e",
   "frames": 111,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPage_FadeIn_Error",
@@ -644,8 +644,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPage_FadeIn_Error.json",
   "sourceHash": "36c373e68784c7fde6d4a96efbd85a28b695eed2d8cf963e52dc4d5e3704a832",
   "frames": 544,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPage_FadeIn_FirstTime",
@@ -656,8 +656,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPage_FadeIn_FirstTime.json",
   "sourceHash": "377a0c496675766c55a7ee891e076cbe1692351e744c443ec2aae3c196234d76",
   "frames": 114,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPage_FadeIn_Switch",
@@ -668,8 +668,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPage_FadeIn_Switch.json",
   "sourceHash": "21c0cd775cb9648cb8369eb8e7f5f0e64947766396a4b7987fe45c5e8b79c27d",
   "frames": 122,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPage_FadeOut",
@@ -680,8 +680,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPage_FadeOut.json",
   "sourceHash": "289cd6a266f7c2919bc807f6f5cc9f4bf6381086ba6cc3f23094763106c4f184",
   "frames": 48,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRealMainPage_FadeOutAll",
@@ -692,8 +692,8 @@
   "sourceFile": "anim/clips/TarotBookRealMainPage_FadeOutAll.json",
   "sourceHash": "4b525e1f3e7ab9a5a34454c90b70b74bbcaf26410816ca65ca8f4925d2f0b917",
   "frames": 30,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookRewardInfoItem_SP_Loop",
@@ -777,7 +777,7 @@
   "sourceHash": "a0251f3cb0004e5d8a01738e262eadac80cb6f8abe1da5227f67802d7ccd3fae",
   "frames": 46,
   "maxError": null,
-  "verifyStatus": "noSource"
+  "verifyStatus": "noFloatCurves"
  },
  {
   "name": "TarotBookStarPanelPage_FadeIn",
@@ -788,8 +788,8 @@
   "sourceFile": "anim/clips/TarotBookStarPanelPage_FadeIn.json",
   "sourceHash": "7a53d012959323797832ed3047aca2b03a0b18c053d0f0afbc8a3a625f8946a2",
   "frames": 40,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0001,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookStarPanelPage_FadeOut",
@@ -800,8 +800,8 @@
   "sourceFile": "anim/clips/TarotBookStarPanelPage_FadeOut.json",
   "sourceHash": "fc6e259365759a608857e109b2deef3d0cc59e4ec8844ad8aad97c37647c8abd",
   "frames": 22,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookStoryStarShow",
@@ -812,8 +812,8 @@
   "sourceFile": "anim/clips/TarotBookStoryStarShow.json",
   "sourceHash": "39ef4699b395952128bcf5cef20538ffc0c69dbc5cedbfce053711940077ca53",
   "frames": 4,
-  "maxError": null,
-  "verifyStatus": "noSource"
+  "maxError": 0.0,
+  "verifyStatus": "verified"
  },
  {
   "name": "TarotBookTemplatePage1L_FadeIn",

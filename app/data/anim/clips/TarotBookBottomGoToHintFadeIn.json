@@ -1,73 +1,91 @@
 {
- "name": "TarotBookBottomGoToHintFadeIn",
- "source": "TarotBookBottomGoToHintFadeIn.anim",
- "duration": 1,
- "sampleRate": 60,
- "loop": false,
- "curves": [
-  {
-   "attribute": "m_Alpha",
-   "path": "HintPanel/Bg",
-   "classId": 225,
-   "keyframes": [
+  "name": "TarotBookBottomGoToHintFadeIn",
+  "source": "TarotBookBottomGoToHintFadeIn.anim",
+  "duration": 1,
+  "sampleRate": 60,
+  "loop": false,
+  "curves": [
     {
-     "t": 0.016666668,
-     "v": 0
+      "attribute": "m_Alpha",
+      "path": "HintPanel/Bg",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.016666668,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.18333334,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     },
     {
-     "t": 0.18333334,
-     "v": 1
+      "attribute": "m_Alpha",
+      "path": "HintPanel/TextPanel/HintText",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.16666667,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.48333332,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "HintPanel/BtnPanel",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.33333334,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.5833333,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
+    },
+    {
+      "attribute": "m_Alpha",
+      "path": "HintPanel/MultiBg",
+      "classId": 225,
+      "keyframes": [
+        {
+          "t": 0.083333336,
+          "v": 0,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.25,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        },
+        {
+          "t": 0.6166667,
+          "v": 1,
+          "inSlope": 0.0,
+          "outSlope": 0.0
+        }
+      ]
     }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "HintPanel/TextPanel/HintText",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.16666667,
-     "v": 0
-    },
-    {
-     "t": 0.48333332,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "HintPanel/BtnPanel",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.33333334,
-     "v": 0
-    },
-    {
-     "t": 0.5833333,
-     "v": 1
-    }
-   ]
-  },
-  {
-   "attribute": "m_Alpha",
-   "path": "HintPanel/MultiBg",
-   "classId": 225,
-   "keyframes": [
-    {
-     "t": 0.083333336,
-     "v": 0
-    },
-    {
-     "t": 0.25,
-     "v": 1
-    },
-    {
-     "t": 0.6166667,
-     "v": 1
-    }
-   ]
-  }
- ]
+  ]
 }

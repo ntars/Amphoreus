@@ -95,9 +95,21 @@ def clip_error(src: dict, proj: dict) -> tuple[float, int]:
     for i, sc in enumerate(curves):
         if i >= len(pcurves):
             continue
+        # Match by (attribute, path) rather than index: AnimeStudio CLI
+        # export may include extra PPtr/integer curves not in the project
+        # transcode, shifting index alignment.
         skeys = sc.get('keys') or []
-        pkeys = pcurves[i].get('keyframes') or []
         if len(skeys) < 2:
+            continue
+        sattr = sc.get('attribute', '')
+        spath = sc.get('path', '')
+        # Find matching project curve
+        pkeys = []
+        for pc in pcurves:
+            if pc.get('attribute') == sattr and pc.get('path') == spath:
+                pkeys = pc.get('keyframes') or []
+                break
+        if not pkeys:
             continue
         for j in range(len(skeys) - 1):
             k0, k1 = skeys[j], skeys[j + 1]
